@@ -6,9 +6,8 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  # Site-ul principal (la lansare: https://www.cabanova.com)
-  # până la lansare: site-ul nu apare în Google (la lansare: noindex = false)
-  noindex = true
+  # Site-ul principal: rămâne cabnew26 până când site-ul nou e pe www.cabanova.com, apoi: https://www.cabanova.com
+  noindex = false
   main = "https://cabnew26.cabanova.com"
   account = "https://www.cabanova.com/p/ro/conecteaza-te.html"
 
