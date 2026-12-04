@@ -6,10 +6,10 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  # Site-ul principal (la lansare: https://www.cabanova.com)
   # până la lansare: site-ul nu apare în Google (la lansare: noindex = false)
   noindex = true
-  main = "https://cabnew26.cabanova.com"
+  # Site-ul principal
+  main = "https://www.cabanova.com"
   account = "https://www.cabanova.com/p/ro/conecteaza-te.html"
   # Google Tag Manager (același container ca pe cabanova.com); gol = fără tag
   gtm = "GTM-TJWN5GZ"
