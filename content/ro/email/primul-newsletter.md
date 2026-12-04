@@ -2,6 +2,7 @@
 title: "Cum trimiți primul newsletter cu NewsMAN"
 description: "Pașii de bază: cont NewsMAN, listă de abonați, primul newsletter și rapoartele."
 weight: 11
+translationKey: "email/primul-newsletter"
 ---
 [NewsMAN](https://www.newsman.com/) este partenerul de email marketing recomandat de Cabanova. Iată pașii pentru prima campanie.
 

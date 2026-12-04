@@ -2,6 +2,8 @@
 title: "Cum editezi site-ul din Claude, ChatGPT sau Grok (MCP)"
 description: "Editorul PRO are server MCP: îți conectezi asistentul AI preferat și îi scrii în chat ce să schimbe pe site."
 weight: 1
+news: true
+translationKey: "editorul-pro/mcp-ai"
 ---
 **Nou:** editorul PRO are **server MCP**. Pe scurt, îți conectezi asistentul AI (Claude, ChatGPT, Grok sau altul compatibil cu MCP) la site și îi scrii în chat ce vrei să schimbi. Asistentul face modificările direct în editor, iar tu verifici și publici.
 

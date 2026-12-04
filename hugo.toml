@@ -9,10 +9,9 @@ disableKinds = ["taxonomy", "term", "RSS"]
   noindex = false
   # Site-ul principal
   main = "https://www.cabanova.com"
-  account = "https://www.cabanova.com/p/ro/conecteaza-te.html"
   # Google Tag Manager (același container ca pe cabanova.com); gol = fără tag
   gtm = "GTM-TJWN5GZ"
-  # Butonul de limbă: limbile site-ului principal. Cele fără help propriu duc la site-ul principal în limba lor.
+  # Butonul de limbă (ordinea și numele limbilor)
   langs = [
     { code = "ro", name = "Română" },
     { code = "en", name = "English" },
@@ -25,6 +24,37 @@ disableKinds = ["taxonomy", "term", "RSS"]
   label = "Română"
   weight = 1
   contentDir = "content/ro"
+  title = "Ajutor Cabanova"
+  [languages.ro.params]
+    account = "https://www.cabanova.com/p/ro/conecteaza-te.html"
+[languages.en]
+  label = "English"
+  weight = 2
+  contentDir = "content/en"
+  title = "Cabanova Help"
+  [languages.en.params]
+    account = "https://www.cabanova.com/p/en/login.html"
+[languages.de]
+  label = "Deutsch"
+  weight = 3
+  contentDir = "content/de"
+  title = "Cabanova Hilfe"
+  [languages.de.params]
+    account = "https://www.cabanova.com/p/de/login.html"
+[languages.fr]
+  label = "Français"
+  weight = 4
+  contentDir = "content/fr"
+  title = "Aide Cabanova"
+  [languages.fr.params]
+    account = "https://www.cabanova.com/p/fr/connexion.html"
+[languages.pt]
+  label = "Português"
+  weight = 5
+  contentDir = "content/pt"
+  title = "Ajuda Cabanova"
+  [languages.pt.params]
+    account = "https://www.cabanova.com/p/pt/login.html"
 
 [markup.goldmark.renderer]
   unsafe = false

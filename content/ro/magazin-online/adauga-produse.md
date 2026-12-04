@@ -2,6 +2,7 @@
 title: "Cum adaugi produse, variante și cupoane"
 description: "Creezi fișe de produs care vând: poze, preț, descriere, variante (mărime, culoare) și coduri de reducere."
 weight: 2
+translationKey: "magazin-online/adauga-produse"
 ---
 ## Adaugă un produs
 

@@ -2,6 +2,7 @@
 title: "Cum creezi o adresă de email pe domeniul tău"
 description: "Creezi o adresă profesională, de tipul nume@firma-ta.ro, și o folosești din webmail."
 weight: 1
+translationKey: "email/creeaza-cont-email"
 ---
 O adresă de email pe propriul domeniu (de exemplu `contact@firma-ta.ro`) arată mai profesionist decât una gratuită și le arată clienților că firma e reală.
 

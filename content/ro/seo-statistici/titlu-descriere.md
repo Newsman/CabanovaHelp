@@ -2,6 +2,7 @@
 title: "Cum setezi titlul și descrierea paginilor pentru Google"
 description: "Titlul și descrierea fiecărei pagini decid cum apare site-ul tău în rezultatele Google."
 weight: 1
+translationKey: "seo-statistici/titlu-descriere"
 ---
 Google afișează pentru fiecare pagină un **titlu** (linkul albastru) și o **descriere** (textul de sub el). Le setezi pentru fiecare pagină în editorul PRO: **Setări → Pagini**, alegi pagina, apoi fila **SEO**.
 
