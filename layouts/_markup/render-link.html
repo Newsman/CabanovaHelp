@@ -1,5 +1,5 @@
 {{- $u := .Destination -}}
-{{- if strings.HasPrefix $u "main:" }}{{ $u = printf "%s%s" site.Params.main (strings.TrimPrefix "main:" $u) }}{{ end -}}
+{{- if strings.HasPrefix $u "main:" }}{{ $p := strings.TrimPrefix "main:" $u }}{{ if site.Params.main_live }}{{ $u = printf "%s%s" site.Params.main $p }}{{ else }}{{ $u = printf "%s/p/%s/" site.Params.main (index (split (strings.TrimPrefix "/" $p) "/") 0) }}{{ end }}{{ end -}}
 {{- if not (or (strings.Contains $u ":") (strings.HasPrefix $u "#") (strings.HasPrefix $u ".") (strings.HasPrefix $u "/")) -}}
   {{- $p := cond (strings.Contains $u "/") (site.GetPage (printf "/%s" $u)) (.Page.CurrentSection.GetPage $u) -}}
   {{- with $p }}{{ $u = .RelPermalink }}{{ else }}{{ errorf "Link inexistent %q în %s" $u $.Page.File.Path }}{{ end -}}
