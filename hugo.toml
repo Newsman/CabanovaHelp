@@ -12,6 +12,14 @@ disableKinds = ["taxonomy", "term", "RSS"]
   account = "https://www.cabanova.com/p/ro/conecteaza-te.html"
   # Google Tag Manager (același container ca pe cabanova.com); gol = fără tag
   gtm = "GTM-TJWN5GZ"
+  # Butonul de limbă: limbile site-ului principal. Cele fără help propriu duc la site-ul principal în limba lor.
+  langs = [
+    { code = "ro", name = "Română" },
+    { code = "en", name = "English" },
+    { code = "de", name = "Deutsch" },
+    { code = "fr", name = "Français" },
+    { code = "pt", name = "Português" },
+  ]
 
 [languages.ro]
   label = "Română"
