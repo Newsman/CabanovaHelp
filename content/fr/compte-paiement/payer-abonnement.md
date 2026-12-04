@@ -12,7 +12,7 @@ Moyens de paiement : **carte bancaire** (Visa, Mastercard), traitée par Stripe 
 
 ## Prix et TVA
 
-Les prix sont affichés en euros, par mois, hors TVA. La TVA s'ajoute au paiement, selon votre pays. Voir les [tarifs actuels](main:/fr/tarifs).
+Les prix sont affichés en euros, par mois, hors TVA. La TVA s'ajoute au paiement, selon votre pays. Voir les [tarifs actuels](main:prices).
 
 ## Ce que comprend toute offre payante
 

@@ -10,7 +10,7 @@ Poți trece oricând pe un pachet superior, de exemplu de la site de prezentare 
 
 ## Dreptul de retragere
 
-Dacă ești consumator, ai dreptul să te retragi din contract în **14 zile**, fără să justifici decizia (OUG 34/2014). Trimite-ne decizia la info@cabanova.com. Detaliile sunt în [termenii și condițiile Cabanova](main:/ro/termeni).
+Dacă ești consumator, ai dreptul să te retragi din contract în **14 zile**, fără să justifici decizia (OUG 34/2014). Trimite-ne decizia la info@cabanova.com. Detaliile sunt în [termenii și condițiile Cabanova](main:terms).
 
 ## Întrebări despre facturare
 

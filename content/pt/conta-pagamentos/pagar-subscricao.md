@@ -12,7 +12,7 @@ Métodos de pagamento: **cartão bancário** (Visa, Mastercard), processado pela
 
 ## Preços e IVA
 
-Os preços são apresentados em euros, por mês, sem IVA. O IVA é adicionado no pagamento, conforme o seu país. Veja os [preços atuais](main:/pt/precos).
+Os preços são apresentados em euros, por mês, sem IVA. O IVA é adicionado no pagamento, conforme o seu país. Veja os [preços atuais](main:prices).
 
 ## O que recebe em qualquer plano pago
 
