@@ -2,8 +2,9 @@
 <html lang="{{ site.Language.Lang }}">
 <head>
 <meta charset="utf-8">
+{{ with site.Params.gtm }}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(w,d,s,l,i){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer',{{ . }});</script>{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ i18n "help" }} | Cabanova{{ else }}{{ .Title }} | {{ i18n "help" }} Cabanova{{ end }}</title>
+<title>{{ if .IsHome }}{{ i18n "home_title" }}{{ else }}{{ .Title }} | {{ i18n "help" }} Cabanova{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 155 }}{{ end }}">
 {{ if site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
@@ -11,9 +12,15 @@
 <link rel="preload" href="{{ "fonts/figtree-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "fonts/plus-jakarta-sans-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 {{ with resources.Get "help.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
-<meta property="og:title" content="{{ .Title }}"><meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}"><meta property="og:url" content="{{ .Permalink }}">
+{{ $desc := .Description | default (.Summary | plainify | truncate 155) }}{{ $title := cond .IsHome (i18n "home_title") .Title }}
+{{ $img := "img/og.png" | absURL }}{{ with findRESubmatch `<img src="([^"]+)"` .Content 1 }}{{ $img = index (index . 0) 1 | absURL }}{{ end }}
+<meta property="og:site_name" content="{{ i18n "help" }} Cabanova"><meta property="og:locale" content="ro_RO">
+<meta property="og:title" content="{{ $title }}"><meta property="og:description" content="{{ $desc }}"><meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}"><meta property="og:url" content="{{ .Permalink }}"><meta property="og:image" content="{{ $img }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ partial "schema.html" . }}
 </head>
 <body class="{{ if .IsHome }}is-home{{ else if .IsPage }}is-article{{ else }}is-list{{ end }}">
+{{ with site.Params.gtm }}<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ . }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>{{ end }}
 {{ partial "header.html" . }}
 <main>{{ block "main" . }}{{ end }}</main>
 {{ partial "footer.html" . }}
