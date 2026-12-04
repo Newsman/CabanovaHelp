@@ -1,6 +1,6 @@
 ---
 title: "Cum publici site-ul și cum vezi modificările online"
-description: "Ce face butonul Publică, cât durează până apar modificările și ce faci dacă nu le vezi."
+description: "Ce face butonul Publica, cât durează până apar modificările și ce faci dacă nu le vezi."
 weight: 3
 ---
 Modificările din editor se salvează pe parcurs, dar vizitatorii le văd abia după ce publici site-ul.
@@ -8,8 +8,14 @@ Modificările din editor se salvează pe parcurs, dar vizitatorii le văd abia d
 ## Publicarea
 
 1. Verifică pagina în editor, pe calculator și pe telefon.
-2. Apasă **Publică** din bara de sus.
+2. Apasă **Publica**, butonul verde din dreapta sus.
 3. Așteaptă mesajul de confirmare. Site-ul e actualizat pentru toți vizitatorii.
+
+Săgeata de lângă **Publica** deschide un meniu cu **Salvează** (salvezi fără să publici) și **Backup/Restaurare**.
+
+![Meniul de lângă butonul Publica](img/editor/publica.png)
+
+> Dacă ai lucrat cu un asistent AI prin [MCP](editorul-pro/mcp-ai), modificările lui apar în editor, dar vizitatorii le văd abia după ce apeși **Publica**.
 
 ## Nu văd modificările pe site
 
@@ -17,7 +23,7 @@ Cel mai des, browserul îți arată încă versiunea veche din memoria lui (cach
 
 - Reîncarcă pagina forțat: **Ctrl + F5** pe Windows sau **Cmd + Shift + R** pe Mac.
 - Pe telefon, deschide site-ul într-o fereastră privată (incognito).
-- Verifică dacă ai apăsat **Publică** după ultima modificare.
+- Verifică dacă ai apăsat **Publica** după ultima modificare.
 
 > Dacă tot nu vezi modificările după câteva minute, scrie-ne și îți răspundem cât mai repede.
 

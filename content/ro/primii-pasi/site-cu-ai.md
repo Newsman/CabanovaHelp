@@ -8,9 +8,11 @@ Nu știi cu ce să începi? Lasă inteligența artificială să-ți facă prima 
 ## Pașii
 
 1. Deschide lista de șabloane din editorul PRO.
-2. Alege fila **Creează cu AI**.
+2. Alege fila **Creați cu AI**.
 3. Descrie site-ul pe care îl vrei: ce faci, pentru cine, ce stil și ce culori preferi.
-4. Apasă **Generează (AI)**.
+4. Apasă **Generează (IA)**.
+
+![Fila Creați cu AI: descrii site-ul și apeși Generează (IA)](img/editor/sabloane-ai.png)
 5. Poți începe să editezi site-ul chiar în timp ce AI-ul încă îl construiește.
 
 ## Cum scrii o descriere bună
@@ -26,3 +28,8 @@ Cu cât dai mai multe detalii, cu atât rezultatul e mai aproape de ce ai în mi
 ## După generare
 
 Verifică toate textele: AI-ul scrie texte generale, iar tu îți cunoști cel mai bine afacerea. Înlocuiește pozele generice cu fotografii proprii, verifică [versiunea de mobil](creeaza-primul-site) și apoi [publică site-ul](publica-site).
+
+## Continuă cu AI-ul, după generare
+
+- În editor, fila **Asistent AI** din panoul din dreapta îți face modificări la cerere.
+- Dacă lucrezi deja cu Claude, ChatGPT sau Grok, le poți da acces la site prin MCP și le scrii direct lor ce să schimbe. Vezi [cum editezi site-ul din Claude, ChatGPT sau Grok](editorul-pro/mcp-ai).

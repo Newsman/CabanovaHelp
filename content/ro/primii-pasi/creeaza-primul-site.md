@@ -11,21 +11,31 @@ Mergi pe cabanova.com și apasă **Contul meu**. Dacă nu ai încă un cont, îl
 
 ## 2. Alege un șablon
 
-Alege un șablon apropiat de domeniul tău sau lasă AI-ul să-ți [creeze site-ul](site-cu-ai). Dacă alegi un șablon, caută unul apropiat de domeniul tău (restaurant, servicii, magazin, portofoliu). Poți schimba ulterior culorile, fonturile și orice element, deci nu trebuie să fie perfect de la început.
+Alege un șablon din lista din stânga (pe categorii: restaurant, servicii, magazin, portofoliu și altele) sau lasă AI-ul să-ți [creeze site-ul](site-cu-ai) din fila **Creați cu AI**.
+
+![Alegerea șablonului: fila Creați cu AI și lista de șabloane](img/editor/sabloane-ai.png)
+
+Pune mouse-ul pe șablonul dorit și apasă **Selectează** (sau **Previzualizare**, ca să-l vezi întâi). Poți schimba ulterior culorile, fonturile și orice element, deci nu trebuie să fie perfect de la început.
 
 > Sfat: alege șablonul după structură (câte secțiuni are, unde sunt pozele), nu după culori. Culorile se schimbă în câteva secunde.
 
 ## 3. Înlocuiește textele și imaginile
 
+![Editorul PRO: bara de sus, elementele care se pot adăuga și structura paginii în dreapta](img/editor/editor.png)
+
 - Dă click pe un text ca să-l editezi direct în pagină.
 - Dă click pe o imagine și alege **Schimbă imaginea** ca să încarci una de-a ta.
-- Șterge secțiunile de care nu ai nevoie și adaugă altele din panoul de elemente.
+- Șterge secțiunile de care nu ai nevoie și adaugă altele din bara de elemente (Text, Imagine, Galerie, Buton, Formă și celelalte).
 
 ## 4. Verifică versiunea de mobil
 
-Cei mai mulți vizitatori vin de pe telefon. Comută pe vizualizarea pentru telefon din bara de sus a editorului și verifică dacă textele și imaginile arată bine.
+Cei mai mulți vizitatori vin de pe telefon. Apasă iconița de telefon din rigla de deasupra paginii și verifică dacă textele și imaginile arată bine. Iconițele de lângă ea arată pagina pe tabletă, laptop și desktop.
+
+![Pagina văzută pe telefon în editor](img/editor/mobil.png)
 
 ## 5. Publică site-ul
 
-Când ești mulțumit, apasă **Publică**. Site-ul devine vizibil online imediat. Poți face modificări oricând și le publici din nou.
+Când ești mulțumit, apasă **Publica** (butonul verde din dreapta sus). Site-ul devine vizibil online imediat. Poți face modificări oricând și le publici din nou.
 
+
+> Nou: poți lucra la site și din asistentul tău AI. Vezi [cum editezi site-ul din Claude, ChatGPT sau Grok](editorul-pro/mcp-ai).

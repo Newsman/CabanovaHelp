@@ -57,6 +57,9 @@ h1,h2,h3,.card-t,.cta-q{font-family:"Plus Jakarta Sans",Figtree,sans-serif;color
 .list-d li{display:block}.list-d span{display:block;text-align:left;margin-top:4px;font-size:15px;color:var(--mu)}
 .cols{columns:2 280px;column-gap:32px}.cols li{break-inside:avoid;padding:9px 2px}.cols a{font-weight:500;font-size:16px}
 .lead{font-size:19px;line-height:1.6;color:var(--mu);margin:0 0 28px}
+.news{display:flex;align-items:center;gap:14px;margin:0 0 28px;padding:16px 20px;border:1px solid #C9DCF0;border-radius:14px;background:#F7FAFE;color:var(--tx);text-decoration:none;font-size:16px;line-height:1.5;transition:border-color .2s,box-shadow .2s}.news:hover{border-color:var(--b);box-shadow:0 8px 22px rgba(30,60,100,.08)}
+.news-b{flex:none;padding:3px 10px;border-radius:20px;background:var(--b);color:#fff;font-size:13px;font-weight:700;letter-spacing:.02em}
+.news-t{flex:1}.news-t strong{color:var(--ink)}.news-a{flex:none;color:var(--b);font-weight:700;font-size:20px}
 .soon{color:var(--mu);font-style:italic;margin-bottom:48px}
 .art{font-size:17px;line-height:1.75}
 .art h2{font-size:24px;margin:40px 0 10px}.art h3{font-size:19px;margin:28px 0 8px}
