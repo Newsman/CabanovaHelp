@@ -22,6 +22,9 @@ Publicarea rămâne la tine: asistentul nu publică site-ul. După ce verifici m
 
 1. Deschide site-ul în editorul PRO.
 2. Apasă **Partajează accesul** în bara de sus a editorului.
+
+   ![Butonul Partajează accesul din bara de sus a editorului](img/editor/bara-partajeaza.png)
+
 3. Alege fila **MCP (AI)** și bifează **Adăugați un conector MCP personalizat în setările AI**.
 4. Editorul îți arată tot ce ai nevoie, fiecare cu buton de copiere:
    - **adresa serverului MCP**: `https://bldr.cabanova.com/mcp`;
@@ -79,6 +82,6 @@ Linkul din mesaj dă acces de editare la site oricui îl are, la fel ca [accesul
 
 ## Preferi să rămâi în editor?
 
-Editorul PRO are și un asistent AI propriu, fără nicio configurare: fila **Asistent AI** din panoul din dreapta. Butonul cu steluțe din bara de sus deschide un chat în care îl întrebi cum se face un anumit lucru în editor.
+Editorul PRO are și un asistent AI propriu, fără nicio configurare: fila **Asistent AI** din panoul din dreapta. Butonul **Pune o întrebare (IA)** din bara de sus deschide un chat în care îl întrebi cum se face un anumit lucru în editor.
 
 ![Fila Asistent AI din panoul din dreapta al editorului](img/editor/asistent-ai.png)

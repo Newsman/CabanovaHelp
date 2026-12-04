@@ -8,6 +8,9 @@ Nu-ți împărți niciodată parola contului. Editorul PRO îți permite să dai
 ## Din editor
 
 1. Apasă **Partajează accesul** în bara de sus a editorului.
+
+   ![Butonul Partajează accesul din bara de sus a editorului](img/editor/bara-partajeaza.png)
+
 2. În fila **Link**, bifează **Activați linkul pentru a partaja accesul pentru toată lumea**.
 3. Copiază linkul afișat (sau arată codul QR) și trimite-l persoanei care te ajută.
 
