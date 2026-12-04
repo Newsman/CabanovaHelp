@@ -9,6 +9,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
   noindex = false
   # Site-ul principal
   main = "https://www.cabanova.com"
+  # false până la lansarea cabanova.com nou: toate linkurile spre site duc la www.cabanova.com/p/<limbă>/ (fără „notfound”); true = linkuri spre paginile site-ului nou (/<limbă>/contact etc.)
+  main_live = false
   # Google Tag Manager (același container ca pe cabanova.com); gol = fără tag
   gtm = "GTM-TJWN5GZ"
   # Butonul de limbă (ordinea și numele limbilor)

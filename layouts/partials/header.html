@@ -3,7 +3,7 @@
   <a class="logo" href="{{ site.Home.RelPermalink }}" aria-label="Cabanova {{ i18n "help" }}"><span class="logo-img"></span><span class="logo-tag">{{ i18n "help" }}</span></a>
   <nav class="hd-nav">
     <details class="lng"><summary aria-label="{{ i18n "language" }}"><img class="flag" src="{{ printf "img/flags/%s.svg" $cur | relURL }}" alt="" width="20" height="14">{{ upper $cur }}<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <ul>{{ range site.Params.langs }}{{ $l := . }}{{ $href := printf "%s/%s" site.Params.main .code }}{{ range site.Home.AllTranslations }}{{ if eq .Lang $l.code }}{{ $href = .RelPermalink }}{{ end }}{{ end }}{{ if $.IsTranslated }}{{ range $.Translations }}{{ if eq .Lang $l.code }}{{ $href = .RelPermalink }}{{ end }}{{ end }}{{ end }}
+      <ul>{{ range site.Params.langs }}{{ $l := . }}{{ $href := printf "%s/p/%s/" site.Params.main .code }}{{ range site.Home.AllTranslations }}{{ if eq .Lang $l.code }}{{ $href = .RelPermalink }}{{ end }}{{ end }}{{ if $.IsTranslated }}{{ range $.Translations }}{{ if eq .Lang $l.code }}{{ $href = .RelPermalink }}{{ end }}{{ end }}{{ end }}
         <li><a href="{{ if eq .code $cur }}{{ $.RelPermalink }}{{ else }}{{ $href }}{{ end }}" hreflang="{{ .code }}" lang="{{ .code }}"{{ if eq .code $cur }} aria-current="true"{{ end }}><img class="flag" src="{{ printf "img/flags/%s.svg" .code | relURL }}" alt="" width="20" height="14" loading="lazy">{{ .name }}</a></li>{{ end }}
       </ul>
     </details>
