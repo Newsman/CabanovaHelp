@@ -27,4 +27,4 @@ Sie brauchen die E-Mail-Adresse, ihr Passwort und die [E-Mail-Einstellungen](ema
 
 Die Bezeichnungen können je nach Handymodell und App-Version etwas abweichen.
 
-> Wenn das Handy meldet, dass keine Verbindung möglich ist, prüfen Sie zuerst das Passwort: Probieren Sie es unter [webmail.cabanova.com](https://webmail.cabanova.com).
+> Wenn das Handy meldet, dass keine Verbindung möglich ist, prüfen Sie zuerst das Passwort: Probieren Sie es im **Webmail** aus (unter **Mein Konto** › **Meine E-Mail-Konten**).

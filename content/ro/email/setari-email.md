@@ -26,7 +26,7 @@ Alege **IMAP** dacă citești emailul pe mai multe dispozitive: mesajele rămân
 
 ## Webmail
 
-Poți citi emailul și direct din browser, fără nicio setare, pe [webmail.cabanova.com](https://webmail.cabanova.com).
+Poți citi emailul și direct din browser, fără nicio setare: în **Contul meu** › **Conturile mele de e-mail**, apasă **Webmail** lângă adresă.
 
 > Primești emailuri, dar nu poți trimite? Aproape mereu lipsește bifa de autentificare la serverul de trimitere (SMTP).
 
