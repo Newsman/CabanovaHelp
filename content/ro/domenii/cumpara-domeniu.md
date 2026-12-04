@@ -2,6 +2,7 @@
 title: "Cum cumperi un domeniu"
 description: "Cauți un nume liber pentru site, îl cumperi și îl conectezi la site-ul tău Cabanova."
 weight: 1
+translationKey: "domenii/cumpara-domeniu"
 ---
 Domeniul este adresa site-ului tău, de exemplu `firma-ta.ro`. Îl poți cumpăra direct din contul Cabanova, iar site-ul, domeniul și emailul rămân în același loc.
 

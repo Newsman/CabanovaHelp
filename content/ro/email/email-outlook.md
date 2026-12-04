@@ -2,6 +2,7 @@
 title: "Cum îți pui emailul în Outlook"
 description: "Adaugi adresa de email Cabanova în Outlook pentru Windows sau Mac."
 weight: 4
+translationKey: "email/email-outlook"
 ---
 Ai nevoie de adresa de email, parola ei și [setările de email](setari-email).
 

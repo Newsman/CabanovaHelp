@@ -2,6 +2,7 @@
 title: "Cum îți pui emailul pe telefon (iPhone și Android)"
 description: "Adaugi adresa de email Cabanova în aplicația de email de pe iPhone sau Android."
 weight: 3
+translationKey: "email/email-telefon"
 ---
 Ai nevoie de adresa de email, parola ei și [setările de email](setari-email).
 

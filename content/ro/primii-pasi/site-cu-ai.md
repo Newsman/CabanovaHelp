@@ -2,6 +2,7 @@
 title: "Cum creezi un site cu ajutorul AI"
 description: "Descrii în câteva cuvinte ce site vrei, iar editorul PRO îl generează pentru tine: pagini, texte, imagini și culori."
 weight: 2
+translationKey: "primii-pasi/site-cu-ai"
 ---
 Nu știi cu ce să începi? Lasă inteligența artificială să-ți facă prima variantă a site-ului, apoi o ajustezi după gustul tău.
 
@@ -11,9 +12,9 @@ Nu știi cu ce să începi? Lasă inteligența artificială să-ți facă prima 
 2. Alege fila **Creați cu AI**.
 3. Descrie site-ul pe care îl vrei: ce faci, pentru cine, ce stil și ce culori preferi.
 4. Apasă **Generează (IA)**.
+5. Poți începe să editezi site-ul chiar în timp ce AI-ul încă îl construiește.
 
 ![Fila Creați cu AI: descrii site-ul și apeși Generează (IA)](img/editor/sabloane-ai.png)
-5. Poți începe să editezi site-ul chiar în timp ce AI-ul încă îl construiește.
 
 ## Cum scrii o descriere bună
 

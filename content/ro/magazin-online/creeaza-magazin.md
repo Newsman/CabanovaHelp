@@ -2,6 +2,7 @@
 title: "Cum îți deschizi magazinul online"
 description: "Pașii de la site la magazin: adaugi produsele, setezi plata și livrarea, apoi publici."
 weight: 1
+translationKey: "magazin-online/creeaza-magazin"
 ---
 Cu pachetul **Magazin** transformi site-ul într-un magazin online cu până la 10.000 de produse. Cabanova nu ia comision din vânzări.
 
