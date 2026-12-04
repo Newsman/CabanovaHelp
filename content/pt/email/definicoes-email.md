@@ -26,7 +26,7 @@ Escolha **IMAP** se lê o e-mail em vários dispositivos: as mensagens ficam no 
 
 ## Webmail
 
-Também pode ler o e-mail diretamente no navegador, sem nenhuma definição, em [webmail.cabanova.com](https://webmail.cabanova.com).
+Também pode ler o e-mail diretamente no navegador, sem nenhuma definição: em **A minha conta** › **As minhas contas de e-mail**, clique em **Webmail** ao lado do endereço.
 
 > Recebe e-mails mas não consegue enviar? Quase sempre falta marcar a autenticação no servidor de envio (SMTP).
 

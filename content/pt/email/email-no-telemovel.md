@@ -27,4 +27,4 @@ Precisa do endereço de e-mail, da respetiva palavra-passe e das [definições d
 
 Os nomes podem variar um pouco conforme o modelo do telemóvel e a versão da aplicação.
 
-> Se o telemóvel disser que não consegue ligar-se, verifique primeiro a palavra-passe: experimente-a em [webmail.cabanova.com](https://webmail.cabanova.com).
+> Se o telemóvel disser que não consegue ligar-se, verifique primeiro a palavra-passe: experimente-a no **Webmail** (em **A minha conta** › **As minhas contas de e-mail**).

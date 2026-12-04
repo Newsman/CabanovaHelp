@@ -27,4 +27,4 @@ You need your email address, its password and the [email settings](email/email-s
 
 Names may differ slightly depending on your phone model and app version.
 
-> If your phone says it can't connect, check your password first: try it at [webmail.cabanova.com](https://webmail.cabanova.com).
+> If your phone says it can't connect, check your password first: try it in **Webmail** (from **My account** › **My email accounts**).

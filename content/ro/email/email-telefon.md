@@ -27,4 +27,4 @@ Ai nevoie de adresa de email, parola ei și [setările de email](setari-email).
 
 Denumirile pot diferi puțin în funcție de modelul telefonului și de versiunea aplicației.
 
-> Dacă telefonul spune că nu se poate conecta, verifică întâi parola: încearc-o pe [webmail.cabanova.com](https://webmail.cabanova.com).
+> Dacă telefonul spune că nu se poate conecta, verifică întâi parola: încearc-o în **Webmail** (din **Contul meu** › **Conturile mele de e-mail**).
