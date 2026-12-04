@@ -2,6 +2,7 @@
 title: "Am șters site-ul sau am stricat ceva. Se poate recupera?"
 description: "Ce poți face dacă ai șters din greșeală site-ul sau o parte din el."
 weight: 4
+translationKey: "editorul-pro/site-sters"
 ---
 Se întâmplă oricui. Important e să acționezi repede și să nu mai faci alte modificări până nu afli dacă se poate recupera.
 

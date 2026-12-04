@@ -2,6 +2,7 @@
 title: "Setările de email pentru telefon și programe de email"
 description: "Serverele, porturile și securitatea de care ai nevoie ca să citești emailul Cabanova pe telefon, în Outlook sau în alt program."
 weight: 2
+translationKey: "email/setari-email"
 ---
 Folosește aceste setări în orice aplicație de email: iPhone, Android, Outlook, Thunderbird sau altele.
 

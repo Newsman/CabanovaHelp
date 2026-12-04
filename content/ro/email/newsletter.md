@@ -2,6 +2,7 @@
 title: "De ce să trimiți newsletter clienților tăi"
 description: "Emailul rămâne cel mai ieftin mod de a-ți aduce clienții înapoi pe site. Îți recomandăm NewsMAN, partenerul nostru de email marketing."
 weight: 10
+translationKey: "email/newsletter"
 ---
 Un site bun aduce vizitatori. Un newsletter îi face să revină: oferte, produse noi, articole sau noutăți, trimise direct în căsuța lor de email.
 

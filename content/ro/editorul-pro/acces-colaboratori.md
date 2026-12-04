@@ -2,6 +2,7 @@
 title: "Cum dai acces altei persoane să editeze site-ul"
 description: "Lucrezi la site împreună cu un coleg, un designer, o agenție sau un asistent AI? Le dai acces de editare fără să le dai parola contului tău."
 weight: 3
+translationKey: "editorul-pro/acces-colaboratori"
 ---
 Nu-ți împărți niciodată parola contului. Editorul PRO îți permite să dai acces de editare altor persoane, în siguranță.
 

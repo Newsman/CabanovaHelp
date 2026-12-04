@@ -2,6 +2,7 @@
 title: "Cum adaugi, redenumești și ascunzi pagini"
 description: "Gestionezi paginile site-ului: pagini noi, ordinea din meniu, adresa paginii și pagini ascunse."
 weight: 2
+translationKey: "editorul-pro/pagini"
 ---
 Toate paginile site-ului se gestionează din fereastra **Pagini** a editorului PRO: deschide meniul **Setări** din bara de sus și alege **Pagini**.
 
