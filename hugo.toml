@@ -6,8 +6,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-  # până la lansare: site-ul nu apare în Google (la lansare: noindex = false)
-  noindex = true
+  noindex = false
   # Site-ul principal
   main = "https://www.cabanova.com"
   # false până la lansarea cabanova.com nou: toate linkurile spre site duc la www.cabanova.com/p/<limbă>/ (fără „notfound”); true = linkuri spre paginile site-ului nou (/<limbă>/contact etc.)

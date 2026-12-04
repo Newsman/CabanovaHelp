@@ -22,7 +22,8 @@ jobs:
           extended: true
       - id: pages
         uses: actions/configure-pages@v5
-      - run: hugo --minify --gc --baseURL "${{ steps.pages.outputs.base_url }}/"
+      # help.cabanova.com e servit prin reverse proxy de la Cabanova (vezi CLAUDE.md)
+      - run: hugo --minify --gc --baseURL "https://help.cabanova.com/"
       - run: cp public/ro/404.html public/404.html && npx -y pagefind@1.6.0 --site public
       - name: Verificare white label
         run: "! grep -rIil 'site\\.pro' public content layouts assets"
