@@ -1,2 +1,3 @@
-{{- /* Link spre site-ul principal. Până la lansarea site-ului nou (params.main_live = false), totul duce la prima pagină a site-ului actual, pe limba vizitatorului. */ -}}
-{{- if site.Params.main_live -}}{{ return printf "%s/%s/%s" site.Params.main site.Language.Lang . }}{{- else -}}{{ return printf "%s/p/%s/" site.Params.main site.Language.Lang }}{{- end -}}
+{{- /* Link spre o pagină a site-ului principal: contact, terms, privacy, prices. Până la lansarea site-ului nou (params.main_live = false) duce la pagina echivalentă de pe site-ul actual (www.cabanova.com/p/<limbă>/…html). */ -}}
+{{- $l := site.Language.Lang -}}
+{{- if site.Params.main_live -}}{{ return printf "%s/%s/%s" site.Params.main $l (i18n (printf "page_%s" .)) }}{{- else -}}{{ return printf "%s/p/%s/%s.html" site.Params.main $l (i18n (printf "old_%s" .)) }}{{- end -}}

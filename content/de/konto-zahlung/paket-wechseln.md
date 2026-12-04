@@ -10,7 +10,7 @@ Sie können jederzeit in ein höheres Paket wechseln, zum Beispiel von der Firme
 
 ## Widerrufsrecht
 
-Als Verbraucher haben Sie das Recht, innerhalb von **14 Tagen** ohne Angabe von Gründen vom Vertrag zurückzutreten (EU-Richtlinie 2011/83/EU, in Rumänien umgesetzt durch die Dringlichkeitsverordnung 34/2014). Senden Sie uns Ihre Entscheidung an info@cabanova.com. Details finden Sie in den [AGB von Cabanova](main:/de/agb).
+Als Verbraucher haben Sie das Recht, innerhalb von **14 Tagen** ohne Angabe von Gründen vom Vertrag zurückzutreten (EU-Richtlinie 2011/83/EU, in Rumänien umgesetzt durch die Dringlichkeitsverordnung 34/2014). Senden Sie uns Ihre Entscheidung an info@cabanova.com. Details finden Sie in den [AGB von Cabanova](main:terms).
 
 ## Fragen zur Abrechnung
 

@@ -10,7 +10,7 @@ Pode mudar a qualquer momento para um plano superior, por exemplo de site instit
 
 ## Direito de livre resolução
 
-Se for consumidor, tem o direito de resolver o contrato no prazo de **14 dias**, sem indicar o motivo (Diretiva Europeia 2011/83/UE, transposta na Roménia pelo Decreto de Emergência do Governo n.º 34/2014). Envie-nos a sua decisão para info@cabanova.com. Os detalhes estão nos [termos e condições da Cabanova](main:/pt/termos).
+Se for consumidor, tem o direito de resolver o contrato no prazo de **14 dias**, sem indicar o motivo (Diretiva Europeia 2011/83/UE, transposta na Roménia pelo Decreto de Emergência do Governo n.º 34/2014). Envie-nos a sua decisão para info@cabanova.com. Os detalhes estão nos [termos e condições da Cabanova](main:terms).
 
 ## Questões de faturação
 
