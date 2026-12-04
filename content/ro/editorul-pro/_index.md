@@ -1,6 +1,6 @@
 ---
 title: "Editorul PRO"
-description: "Pagini, elemente, texte, imagini și versiunea de mobil."
+description: "Pagini, texte, imagini, colaboratori și MCP pentru asistenți AI."
 icon: pen
 weight: 2
 ---

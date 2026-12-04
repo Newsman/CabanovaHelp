@@ -3,7 +3,11 @@ title: "Cum setezi titlul și descrierea paginilor pentru Google"
 description: "Titlul și descrierea fiecărei pagini decid cum apare site-ul tău în rezultatele Google."
 weight: 1
 ---
-Google afișează pentru fiecare pagină un **titlu** (linkul albastru) și o **descriere** (textul de sub el). Le setezi din setările fiecărei pagini în editorul PRO.
+Google afișează pentru fiecare pagină un **titlu** (linkul albastru) și o **descriere** (textul de sub el). Le setezi pentru fiecare pagină în editorul PRO: **Setări → Pagini**, alegi pagina, apoi fila **SEO**.
+
+![Fila SEO a unei pagini: titlu, descriere, cuvinte cheie și adresa URL](img/editor/seo-pagina.png)
+
+Butonul **AI** din dreptul câmpurilor îți propune un titlu și o descriere. Citește-le și ajustează-le înainte să apeși **Aplică**.
 
 ## Titlul paginii
 
@@ -19,6 +23,6 @@ Google afișează pentru fiecare pagină un **titlu** (linkul albastru) și o **
 
 ## Adresa paginii (URL)
 
-Folosește adrese scurte, cu cuvinte, fără diacritice: `/cazare`, `/meniu`, `/contact`. Vezi și [cum redenumești paginile](editorul-pro/pagini).
+Folosește adrese scurte, cu cuvinte, fără diacritice: `/cazare`, `/meniu`, `/contact`. Le scrii în aceeași filă **SEO**, la **Adresa URL simplă**. Vezi și [cum redenumești paginile](editorul-pro/pagini).
 
 > Rezultatele în Google nu apar imediat: pot trece câteva zile sau săptămâni până când Google citește din nou paginile.

@@ -8,6 +8,7 @@ Centrul de ajutor Cabanova (help.cabanova.com): Hugo + Pagefind, publicat automa
 - Design: aceleași culori/fonturi ca site-ul nou (Figtree, Plus Jakarta Sans, #4376AB, hero #F2F6FB), header/footer minimale. Linkurile spre site-ul principal folosesc `params.main` (la lansarea cabanova.com nou: `https://www.cabanova.com`).
 - Căutarea: Pagefind (`assets/help.js`); conținutul indexat e doar `<article data-pagefind-body>`. URL-urile vechi `/<slug>.html` sunt redirecționate din `layouts/404.html`.
 - Toate URL-urile prin `relURL`/`RelPermalink` (site-ul poate rula într-un subfolder pe GitHub Pages).
+- Imagini: doar poze (fără video), PNG în `static/img/editor/`, capturi din demo-ul editorului (`https://bldr.cabanova.com/v4.2/brand/1105840/?hosting_plan=shop`, limba Română, 1440×900). Linkurile de acces și codurile QR se blurează. MCP: dialogul **Partajează accesul → MCP (AI)**, server `https://bldr.cabanova.com/mcp`; articolul `editorul-pro/mcp-ai.md`, anunțat pe prima pagină (`layouts/partials/news.html`).
 - Test local: `hugo --minify -b http://localhost:8099/ -d /tmp/hp && npx pagefind --site /tmp/hp`, apoi Playwright (Chrome desktop + mobil). Capturi doar când contează aspectul.
 - Commit-uri cu autorul utilizatorului (Florian Cosmin Mircea).
 

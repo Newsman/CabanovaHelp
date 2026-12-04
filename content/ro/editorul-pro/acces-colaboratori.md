@@ -1,9 +1,19 @@
 ---
 title: "Cum dai acces altei persoane să editeze site-ul"
-description: "Lucrezi la site împreună cu un coleg, un designer sau o agenție? Le dai acces de editare fără să le dai parola contului tău."
-weight: 2
+description: "Lucrezi la site împreună cu un coleg, un designer, o agenție sau un asistent AI? Le dai acces de editare fără să le dai parola contului tău."
+weight: 3
 ---
 Nu-ți împărți niciodată parola contului. Editorul PRO îți permite să dai acces de editare altor persoane, în siguranță.
+
+## Din editor
+
+1. Apasă **Partajează accesul** în bara de sus a editorului.
+2. În fila **Link**, bifează **Activați linkul pentru a partaja accesul pentru toată lumea**.
+3. Copiază linkul afișat (sau arată codul QR) și trimite-l persoanei care te ajută.
+
+![Fila Link din fereastra Partajează accesul](img/editor/acces-link.png)
+
+> Atenție: linkul de acces funcționează pentru oricine îl primește. Trimite-l doar persoanelor de încredere.
 
 ## Din lista de site-uri
 
@@ -12,15 +22,10 @@ Nu-ți împărți niciodată parola contului. Editorul PRO îți permite să dai
 3. Apasă **Partajează accesul**.
 4. Scrie adresa de email a persoanei și apasă **Adaugă**.
 
-## Direct din editor
+## Acces pentru un asistent AI (MCP)
 
-1. Apasă butonul **Partajează accesul** din bara de sus a editorului.
-2. Alege cum dai accesul:
-   - **prin email**, pentru o anumită persoană (recomandat);
-   - **prin link**: oricine are linkul poate edita site-ul.
-
-> Atenție: un link de acces funcționează pentru oricine îl primește. Trimite-l doar persoanelor de încredere și preferă accesul prin email.
+În aceeași fereastră, fila **MCP (AI)** îți dă adresa serverului MCP și mesajul pe care îl lipești în Claude, ChatGPT sau Grok. Asistentul editează apoi site-ul la cererea ta, din chat. Pașii completi: [Cum editezi site-ul din Claude, ChatGPT sau Grok](mcp-ai).
 
 ## Retragerea accesului
 
-Când colaborarea s-a încheiat, scoate persoana din lista de acces, din același loc. Dacă nu găsești opțiunea, scrie-ne și te ajutăm.
+Când colaborarea s-a încheiat, debifează opțiunea din **Partajează accesul**. Linkul nu mai funcționează, nici pentru persoane, nici pentru asistenții AI. Dacă nu găsești opțiunea, scrie-ne și te ajutăm.
