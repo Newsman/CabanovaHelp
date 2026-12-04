@@ -27,4 +27,4 @@ Vous avez besoin de l'adresse e-mail, de son mot de passe et des [paramètres e-
 
 Les intitulés peuvent varier légèrement selon le modèle de téléphone et la version de l'application.
 
-> Si le téléphone indique qu'il ne peut pas se connecter, vérifiez d'abord le mot de passe : essayez-le sur [webmail.cabanova.com](https://webmail.cabanova.com).
+> Si le téléphone indique qu'il ne peut pas se connecter, vérifiez d'abord le mot de passe : essayez-le dans le **Webmail** (depuis **Mon compte** › **Mes comptes e-mail**).
