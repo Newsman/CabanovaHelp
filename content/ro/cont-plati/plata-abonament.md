@@ -12,7 +12,7 @@ Metode de plată: **card bancar** (Visa, Mastercard), procesat prin Stripe pe co
 
 ## Prețuri și TVA
 
-Prețurile sunt afișate în euro, pe lună, fără TVA. TVA-ul se adaugă la plată, în funcție de țara ta. Vezi [prețurile actuale](main:/ro/preturi).
+Prețurile sunt afișate în euro, pe lună, fără TVA. TVA-ul se adaugă la plată, în funcție de țara ta. Vezi [prețurile actuale](main:prices).
 
 ## Ce primești în orice pachet plătit
 

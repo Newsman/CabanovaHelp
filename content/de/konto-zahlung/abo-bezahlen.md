@@ -12,7 +12,7 @@ Zahlungsarten: **Bankkarte** (Visa, Mastercard), abgewickelt über Stripe mit ve
 
 ## Preise und MwSt.
 
-Die Preise werden in Euro pro Monat ohne MwSt. angezeigt. Die MwSt. wird beim Bezahlen je nach Land hinzugefügt. Siehe [aktuelle Preise](main:/de/preise).
+Die Preise werden in Euro pro Monat ohne MwSt. angezeigt. Die MwSt. wird beim Bezahlen je nach Land hinzugefügt. Siehe [aktuelle Preise](main:prices).
 
 ## Was jedes kostenpflichtige Paket enthält
 

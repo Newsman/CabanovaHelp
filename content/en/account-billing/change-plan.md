@@ -10,7 +10,7 @@ You can upgrade at any time, for example from a business website to **Store**, w
 
 ## Right of withdrawal
 
-If you are a consumer, you have the right to withdraw from the contract within **14 days**, without giving any reason (EU Directive 2011/83/EU, implemented in Romania by GEO 34/2014). Send us your decision at info@cabanova.com. The details are in the [Cabanova terms and conditions](main:/en/terms).
+If you are a consumer, you have the right to withdraw from the contract within **14 days**, without giving any reason (EU Directive 2011/83/EU, implemented in Romania by GEO 34/2014). Send us your decision at info@cabanova.com. The details are in the [Cabanova terms and conditions](main:terms).
 
 ## Billing questions
 

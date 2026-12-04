@@ -10,7 +10,7 @@ Vous pouvez passer à tout moment à une offre supérieure, par exemple d'un sit
 
 ## Droit de rétractation
 
-Si vous êtes un consommateur, vous avez le droit de vous rétracter du contrat dans un délai de **14 jours**, sans avoir à justifier votre décision (directive européenne 2011/83/UE, transposée en Roumanie par l'ordonnance d'urgence 34/2014). Envoyez-nous votre décision à info@cabanova.com. Les détails figurent dans les [conditions générales de Cabanova](main:/fr/conditions).
+Si vous êtes un consommateur, vous avez le droit de vous rétracter du contrat dans un délai de **14 jours**, sans avoir à justifier votre décision (directive européenne 2011/83/UE, transposée en Roumanie par l'ordonnance d'urgence 34/2014). Envoyez-nous votre décision à info@cabanova.com. Les détails figurent dans les [conditions générales de Cabanova](main:terms).
 
 ## Questions de facturation
 

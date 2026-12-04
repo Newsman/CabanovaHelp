@@ -12,7 +12,7 @@ Payment methods: **bank card** (Visa, Mastercard), processed by Stripe over an e
 
 ## Prices and VAT
 
-Prices are shown in euros, per month, excluding VAT. VAT is added at checkout, depending on your country. See [current prices](main:/en/pricing).
+Prices are shown in euros, per month, excluding VAT. VAT is added at checkout, depending on your country. See [current prices](main:prices).
 
 ## What you get with any paid plan
 
