@@ -2,6 +2,7 @@
 title: "Cum apare site-ul tău în Google mai repede"
 description: "Îți adaugi site-ul în Google Search Console și trimiți harta site-ului, ca Google să-l găsească mai repede."
 weight: 2
+translationKey: "seo-statistici/google-search-console"
 ---
 Google găsește singur site-urile noi, dar procesul poate dura. Cu **Google Search Console** (gratuit) îl ajuți să-ți descopere site-ul mai repede și vezi după ce cuvinte te găsesc oamenii.
 

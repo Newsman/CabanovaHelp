@@ -2,6 +2,7 @@
 title: "Cum treci pe alt pachet sau renunți la abonament"
 description: "Treci oricând pe un pachet superior. Ai și drept de retragere în 14 zile."
 weight: 3
+translationKey: "cont-plati/schimba-pachetul"
 ---
 ## Treci pe un pachet superior
 

@@ -2,6 +2,7 @@
 title: "Cum publici site-ul și cum vezi modificările online"
 description: "Ce face butonul Publica, cât durează până apar modificările și ce faci dacă nu le vezi."
 weight: 3
+translationKey: "primii-pasi/publica-site"
 ---
 Modificările din editor se salvează pe parcurs, dar vizitatorii le văd abia după ce publici site-ul.
 

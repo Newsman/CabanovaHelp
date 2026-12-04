@@ -2,6 +2,7 @@
 title: "Ce se întâmplă când îți expiră abonamentul"
 description: "Abonamentele Cabanova nu se reînnoiesc automat. Primești un reminder și prelungești când vrei."
 weight: 2
+translationKey: "cont-plati/reinnoire"
 ---
 Abonamentele Cabanova **nu se prelungesc automat** și nu îți retragem niciodată bani fără acordul tău.
 

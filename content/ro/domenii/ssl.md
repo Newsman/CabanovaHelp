@@ -2,6 +2,7 @@
 title: "Certificatul SSL (https) pentru site"
 description: "De ce contează lacătul din browser și cum îl obții pe site-ul tău Cabanova."
 weight: 5
+translationKey: "domenii/ssl"
 ---
 Certificatul SSL face ca site-ul să se deschidă pe `https://`, cu lacătul din bara browserului. Datele trimise de vizitatori (formulare, comenzi) sunt criptate, iar Google preferă site-urile cu SSL.
 

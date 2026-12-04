@@ -2,6 +2,7 @@
 title: "Cum îți creezi primul site cu editorul PRO"
 description: "Pașii de la cont nou la primul site: alegi un șablon, îți pui textele și imaginile, apoi publici."
 weight: 1
+translationKey: "primii-pasi/creeaza-primul-site"
 ---
 În câțiva pași ai un site gata de publicat. Nu ai nevoie de cunoștințe tehnice: editorul PRO funcționează direct în browser, pe calculator sau pe tabletă.
 

@@ -2,6 +2,7 @@
 title: "Cum conectezi domeniul la site"
 description: "Faci ca site-ul tău să se deschidă pe adresa domeniului tău."
 weight: 4
+translationKey: "domenii/conecteaza-domeniu"
 ---
 După ce ai un domeniu în cont (cumpărat sau [transferat](transfera-domeniu)), trebuie să-l legi de site.
 

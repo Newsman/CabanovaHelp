@@ -2,6 +2,7 @@
 title: "Cum vezi câți vizitatori are site-ul"
 description: "Conectezi Google Analytics ca să vezi vizitele, de unde vin vizitatorii și ce pagini citesc."
 weight: 3
+translationKey: "seo-statistici/statistici-vizite"
 ---
 Cel mai folosit instrument gratuit pentru statistici este **Google Analytics**.
 

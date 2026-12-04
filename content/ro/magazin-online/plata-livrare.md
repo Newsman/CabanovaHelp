@@ -2,6 +2,7 @@
 title: "Cum setezi plata și livrarea"
 description: "Metodele de plată acceptate în magazin (card, PayPal, transfer, ramburs) și costurile de transport."
 weight: 3
+translationKey: "magazin-online/plata-livrare"
 ---
 ## Metode de plată
 
