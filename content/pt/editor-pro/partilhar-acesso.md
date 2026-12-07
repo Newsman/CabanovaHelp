@@ -9,6 +9,9 @@ Nunca partilhe a palavra-passe da sua conta. O editor PRO permite dar acesso de 
 ## A partir do editor
 
 1. Clique em **Partilhar acesso** na barra de cima do editor.
+
+   ![O botão Partilhar acesso na barra de cima do editor (interface em inglês)](img/editor/en/bara-partajeaza.png)
+
 2. No separador **Ligação**, marque **Ativar link para partilhar acesso com todos**.
 3. Copie a ligação apresentada (ou mostre o código QR) e envie-a à pessoa que o está a ajudar.
 
