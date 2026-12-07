@@ -1,7 +1,7 @@
 ---
 title: "How to create a website with AI"
 description: "Describe the website you want in a few words and the PRO editor builds it for you: pages, texts, images and colors."
-weight: 2
+weight: 3
 translationKey: "primii-pasi/site-cu-ai"
 ---
 Not sure where to start? Let artificial intelligence make the first version of your website, then adjust it to your taste.

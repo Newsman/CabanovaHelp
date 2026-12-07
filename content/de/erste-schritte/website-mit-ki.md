@@ -1,7 +1,7 @@
 ---
 title: "So erstellen Sie eine Website mit KI"
 description: "Beschreiben Sie in wenigen Worten, welche Website Sie möchten, und der PRO-Editor erstellt sie: Seiten, Texte, Bilder und Farben."
-weight: 2
+weight: 3
 translationKey: "primii-pasi/site-cu-ai"
 ---
 Sie wissen nicht, wo Sie anfangen sollen? Lassen Sie die künstliche Intelligenz die erste Version Ihrer Website erstellen und passen Sie sie dann nach Ihrem Geschmack an.

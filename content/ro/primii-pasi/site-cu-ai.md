@@ -1,7 +1,7 @@
 ---
 title: "Cum creezi un site cu ajutorul AI"
 description: "Descrii în câteva cuvinte ce site vrei, iar editorul PRO îl generează pentru tine: pagini, texte, imagini și culori."
-weight: 2
+weight: 3
 translationKey: "primii-pasi/site-cu-ai"
 ---
 Nu știi cu ce să începi? Lasă inteligența artificială să-ți facă prima variantă a site-ului, apoi o ajustezi după gustul tău.

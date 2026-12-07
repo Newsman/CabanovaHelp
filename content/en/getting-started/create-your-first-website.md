@@ -1,10 +1,12 @@
 ---
 title: "How to create your first website with the PRO editor"
 description: "From a new account to your first website: choose a template, add your texts and images, then publish."
-weight: 1
+weight: 2
 translationKey: "primii-pasi/creeaza-primul-site"
 ---
 A few steps are all it takes to have a website ready to publish. No technical skills needed: the PRO editor runs right in your browser, on a computer or a tablet.
+
+> Want to try it first? Open the [demo editor](try-the-editor), no account needed.
 
 ## 1. Sign in
 

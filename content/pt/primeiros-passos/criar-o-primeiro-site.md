@@ -1,10 +1,12 @@
 ---
 title: "Como criar o seu primeiro site com o editor PRO"
 description: "Da conta nova ao primeiro site: escolha um modelo, coloque os seus textos e imagens e publique."
-weight: 1
+weight: 2
 translationKey: "primii-pasi/creeaza-primul-site"
 ---
 Em poucos passos tem um site pronto a publicar. Não precisa de conhecimentos técnicos: o editor PRO funciona diretamente no navegador, no computador ou no tablet.
+
+> Quer experimentar primeiro? Abra o [editor de demonstração](experimentar-editor), sem conta.
 
 ## 1. Entre na conta
 

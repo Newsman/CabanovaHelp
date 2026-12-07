@@ -1,7 +1,7 @@
 ---
 title: "Comment publier votre site et voir les modifications en ligne"
 description: "Ce que fait le bouton Publier, combien de temps les modifications mettent à apparaître et que faire si vous ne les voyez pas."
-weight: 3
+weight: 4
 translationKey: "primii-pasi/publica-site"
 ---
 Les modifications dans l'éditeur sont enregistrées au fur et à mesure, mais les visiteurs ne les voient qu'après la publication du site.
