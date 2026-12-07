@@ -26,7 +26,7 @@ Choose **IMAP** if you read your email on several devices: messages stay on the 
 
 ## Webmail
 
-You can also read your email directly in the browser, with no setup: in **My account** › **My email accounts**, click **Webmail** next to the address.
+You can also read your email directly in the browser, with no setup, from **My account** › **My email accounts**.
 
 > Receiving emails but can't send? The authentication tick for the outgoing server (SMTP) is almost always missing.
 
