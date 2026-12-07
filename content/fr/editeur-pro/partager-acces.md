@@ -9,6 +9,9 @@ Ne partagez jamais le mot de passe de votre compte. L'éditeur PRO vous permet d
 ## Depuis l'éditeur
 
 1. Cliquez sur **Partager l’accès** dans la barre du haut de l'éditeur.
+
+   ![Le bouton Partager l’accès dans la barre du haut de l'éditeur (interface en anglais)](img/editor/en/bara-partajeaza.png)
+
 2. Dans l'onglet **Lien**, cochez **Activer le lien pour partager l'accès pour tout le monde**.
 3. Copiez le lien affiché (ou montrez le code QR) et envoyez-le à la personne qui vous aide.
 
