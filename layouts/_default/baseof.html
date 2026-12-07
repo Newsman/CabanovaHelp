@@ -2,7 +2,7 @@
 <html lang="{{ site.Language.Lang }}">
 <head>
 <meta charset="utf-8">
-{{ with site.Params.gtm }}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(w,d,s,l,i){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer',{{ . }});</script>{{ end }}
+{{ with and (strings.Contains site.BaseURL "help.cabanova.com") site.Params.gtm }}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(w,d,s,l,i){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer',{{ . }});</script>{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ i18n "home_title" }}{{ else }}{{ .Title }} | {{ i18n "help" }} Cabanova{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 155 }}{{ end }}">
@@ -21,7 +21,7 @@
 {{ partial "schema.html" . }}
 </head>
 <body class="{{ if .IsHome }}is-home{{ else if .IsPage }}is-article{{ else }}is-list{{ end }}">
-{{ with site.Params.gtm }}<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ . }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>{{ end }}
+{{ with and (strings.Contains site.BaseURL "help.cabanova.com") site.Params.gtm }}<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ . }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>{{ end }}
 {{ partial "header.html" . }}
 <main>{{ block "main" . }}{{ end }}</main>
 {{ partial "footer.html" . }}
