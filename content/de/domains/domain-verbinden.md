@@ -8,9 +8,11 @@ Sobald eine Domain in Ihrem Konto ist (gekauft oder [übertragen](domains/domain
 
 ## Schritte
 
-1. Gehen Sie zu **Mein Konto** und öffnen Sie **Meine Domains**.
-2. Öffnen Sie das Einstellungsmenü der Domain und wählen Sie **Mit Website verknüpfen**.
-3. Wählen Sie die Website und bestätigen Sie.
+**Über Meine Domains:** Gehen Sie zu **Mein Konto** › **Meine Domains** und wählen Sie in der Spalte **Mit Website verknüpft** neben der Domain die Website aus der Liste.
+
+**Über Meine Websites:** Klicken Sie bei der gewünschten Website auf **Domain hinzufügen**.
+
+Hat eine Website mehrere Domains, wählen Sie die Hauptdomain unter **Domain für Suchmaschinen** › **ändern**. Diese sieht Google; die anderen Domains leiten Besucher automatisch dorthin weiter.
 
 Das Sicherheitszertifikat (SSL, die Adresse mit `https://` und das Schloss im Browser) wird automatisch installiert, Sie müssen nichts tun. Siehe [Das SSL-Zertifikat](domains/ssl).
 

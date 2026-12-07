@@ -8,7 +8,7 @@ Abonamentele Cabanova **nu se prelungesc automat** și nu îți retragem nicioda
 
 ## Înainte de expirare
 
-Primești un **reminder pe email**, ca să poți prelungi la timp. Prelungești din **Contul meu**, alegând din nou perioada (1, 2 sau 5 ani) și plătind online.
+Primești un **reminder pe email**, ca să poți prelungi la timp. Prelungești din **Contul meu** › **Site-urile mele**: la site-ul dorit apasă **prelungește**, lângă data de expirare, alegi din nou perioada (1, 2 sau 5 ani) și plătești online. Domeniile le prelungești din **Domeniile mele**, cu **Extinde**.
 
 ## Dacă nu prelungești
 

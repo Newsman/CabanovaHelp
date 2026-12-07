@@ -6,7 +6,7 @@ translationKey: "cont-plati/schimba-pachetul"
 ---
 ## Mudar para um plano superior
 
-Pode mudar a qualquer momento para um plano superior, por exemplo de site institucional para **Loja**, quando quiser vender online. A mudança faz-se em **A minha conta**.
+Pode mudar a qualquer momento para um plano superior, por exemplo de site institucional para **Loja**, quando quiser vender online. A mudança faz-se em **A minha conta** › **Os meus sites**: no site pretendido, clique em **melhorar** ao lado do nome do plano.
 
 ## Direito de livre resolução
 

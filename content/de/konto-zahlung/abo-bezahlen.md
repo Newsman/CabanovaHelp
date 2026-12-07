@@ -20,4 +20,4 @@ Kostenlose Domain für 24 Monate, bis zu 50 E-Mail-Adressen, SSL-Zertifikat, unb
 
 ## Rechnungen
 
-Die Rechnung für jede Zahlung finden Sie unter **Mein Konto** als PDF. Wenn Sie sie nicht finden, schreiben Sie uns.
+Ihre Rechnungen finden Sie unter **Mein Konto** › **Meine Bestellungen**: Klicken Sie neben der Bestellung auf **PDF anzeigen**. Sie können die Bestellungen nach Status filtern: bezahlt, Zahlung ausstehend oder unbezahlt. Wenn Sie eine Rechnung nicht finden, schreiben Sie uns.

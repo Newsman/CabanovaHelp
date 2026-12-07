@@ -20,4 +20,4 @@ Domaine gratuit pendant 24 mois, jusqu'à 50 adresses e-mail, certificat SSL, tr
 
 ## Factures
 
-Vous trouvez la facture de chaque paiement dans **Mon compte**, au format PDF. Si vous ne la trouvez pas, écrivez-nous.
+Vos factures se trouvent dans **Mon compte** › **Mes commandes** : cliquez sur **Voir le PDF** en face de la commande. Vous pouvez filtrer les commandes par statut : payées, paiement en attente ou impayées. Si vous ne trouvez pas une facture, écrivez-nous.

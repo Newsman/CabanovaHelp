@@ -19,13 +19,6 @@ Teilen Sie niemals das Passwort Ihres Kontos. Mit dem PRO-Editor können Sie and
 
 > Achtung: Der Zugangslink funktioniert für jeden, der ihn erhält. Senden Sie ihn nur an Personen, denen Sie vertrauen.
 
-## In der Liste Ihrer Websites
-
-1. Gehen Sie zu **Mein Konto** und öffnen Sie **Meine Websites**.
-2. Wählen Sie die Website, für die Sie Zugriff geben möchten.
-3. Klicken Sie auf **Zugriff teilen**.
-4. Geben Sie die E-Mail-Adresse der Person ein und klicken Sie auf **Hinzufügen**.
-
 ## Zugriff für einen KI-Assistenten (MCP)
 
 Im selben Fenster finden Sie im Tab **MCP (KI)** die MCP-Serveradresse und die Nachricht, die Sie in Claude, ChatGPT oder Grok einfügen. Der Assistent bearbeitet die Website dann auf Ihre Anweisung im Chat. Alle Schritte: [So bearbeiten Sie Ihre Website mit Claude, ChatGPT oder Grok](pro-editor/mcp-ki).
