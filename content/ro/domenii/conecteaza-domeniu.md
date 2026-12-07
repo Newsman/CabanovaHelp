@@ -8,11 +8,13 @@ După ce ai un domeniu în cont (cumpărat sau [transferat](transfera-domeniu)),
 
 ## Pașii
 
-1. Intră în **Contul meu** și deschide **Domeniile mele**.
-2. Deschide meniul de setări al domeniului și alege **Leagă de site**.
-3. Alege site-ul și confirmă.
+**Din Domeniile mele:** intră în **Contul meu** › **Domeniile mele** și, în coloana **Atașat la site-ul web**, alege site-ul din listă, în dreptul domeniului.
 
-Certificatul de securitate (SSL, adresa cu `https://` și lacătul din browser) se instalează automat, nu trebuie să faci nimic. Vezi [Certificatul SSL](ssl).
+**Din Site-urile mele:** la site-ul dorit, apasă **Adaugă domeniu**.
+
+Dacă un site are mai multe domenii, alege-l pe cel principal la **Domeniu pentru motoarele de căutare** › **schimbă**. Pe el îl vede Google; celelalte domenii trimit automat vizitatorii către el.
+
+Certificatul de securitate (SSL, adresa cu `https://` și lacătul din browser) se instalează automat, nu trebuie să faci nimic. Vezi [Certificatul SSL](domenii/ssl).
 
 ## Apare mesajul „Domeniul inactiv nu poate fi legat”
 

@@ -19,13 +19,6 @@ Nunca partilhe a palavra-passe da sua conta. O editor PRO permite dar acesso de 
 
 > Atenção: a ligação de acesso funciona para qualquer pessoa que a receba. Envie-a apenas a pessoas de confiança.
 
-## A partir da lista de sites
-
-1. Entre em **A minha conta** e abra **Os meus sites**.
-2. Escolha o site a que quer dar acesso.
-3. Clique em **Partilhar acesso**.
-4. Escreva o endereço de e-mail da pessoa e clique em **Adicionar**.
-
 ## Acesso para um assistente de IA (MCP)
 
 Na mesma janela, o separador **MCP (IA)** dá-lhe o endereço do servidor MCP e a mensagem que cola no Claude, no ChatGPT ou no Grok. O assistente edita depois o site a seu pedido, a partir do chat. Todos os passos: [Como editar o site a partir do Claude, do ChatGPT ou do Grok](editor-pro/mcp-ia).

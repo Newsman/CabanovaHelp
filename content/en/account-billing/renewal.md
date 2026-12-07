@@ -8,7 +8,7 @@ Cabanova subscriptions **don't renew automatically** and we never take money wit
 
 ## Before it expires
 
-You'll receive an **email reminder** so you can renew in time. You renew from **My account**, by choosing the period again (1, 2 or 5 years) and paying online.
+You'll receive an **email reminder** so you can renew in time. You renew from **My account** › **My websites**: for the website you want, click **extend** next to the expiry date, choose the period again (1, 2 or 5 years) and pay online. You renew domains from **My domains**, with **Extend**.
 
 ## If you don't renew
 

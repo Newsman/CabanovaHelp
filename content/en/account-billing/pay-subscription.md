@@ -20,4 +20,4 @@ Free domain for 24 months, up to 50 email addresses, SSL certificate, unlimited 
 
 ## Invoices
 
-You'll find the invoice for each payment in **My account**, as a PDF. If you can't find it, write to us.
+You'll find your invoices in **My account** › **My orders**: click **View PDF** next to the order. You can filter orders by status: paid, payment pending or unpaid. If you can't find an invoice, write to us.

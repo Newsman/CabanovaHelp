@@ -14,9 +14,9 @@ Le transfert déplace la gestion du domaine de votre société actuelle vers Cab
 ## Étapes
 
 1. Allez dans **Mon compte** et ouvrez **Mes domaines**.
-2. Choisissez **Ajouter un domaine**, puis **Transférer le domaine**.
-3. Saisissez le nom du domaine et cliquez sur **Transférer**. Le transfert a un coût, affiché avant le paiement.
-4. Saisissez le code d'autorisation et cliquez sur **Continuer**.
+2. Cliquez sur le lien **Transférer un domaine existant chez Cabanova**, sous la liste des domaines.
+3. Saisissez le nom du domaine, choisissez l'extension et cliquez sur **Vérifier**. Le transfert a un coût, affiché avant le paiement.
+4. Saisissez le code d'autorisation.
 5. Renseignez les coordonnées du titulaire (et, si nécessaire, des contacts administratif, de facturation et technique).
 6. Envoyez la demande.
 

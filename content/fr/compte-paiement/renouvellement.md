@@ -8,7 +8,7 @@ Les abonnements Cabanova **ne se renouvellent pas automatiquement** et nous ne p
 
 ## Avant l'expiration
 
-Vous recevez un **rappel par e-mail** pour pouvoir renouveler à temps. Vous renouvelez depuis **Mon compte**, en choisissant à nouveau la durée (1, 2 ou 5 ans) et en payant en ligne.
+Vous recevez un **rappel par e-mail** pour pouvoir renouveler à temps. Vous renouvelez depuis **Mon compte** › **Mes sites** : pour le site voulu, cliquez sur **prolonger** à côté de la date d'expiration, choisissez à nouveau la durée (1, 2 ou 5 ans) et payez en ligne. Les domaines se renouvellent dans **Mes domaines**, avec **Prolonger**.
 
 ## Si vous ne renouvelez pas
 

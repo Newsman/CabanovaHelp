@@ -8,10 +8,15 @@ Le domaine est l'adresse de votre site, par exemple `votre-entreprise.fr`. Vous 
 
 ## Étapes
 
-1. Allez dans **Mon compte** et ouvrez **Mes domaines** (ou, depuis **Mes sites**, choisissez l'option pour ajouter un domaine au site).
-2. Saisissez le nom souhaité. Vous voyez immédiatement s'il est libre et avec quelles extensions (.fr, .com, .eu…).
-3. Ajoutez le domaine choisi au panier et finalisez le paiement.
-4. [Connectez le domaine à votre site](domaines/connecter-domaine).
+1. Allez dans **Mon compte** et ouvrez **Mes domaines**.
+2. Cliquez sur **Nouveau domaine**, en haut à droite.
+3. Saisissez le nom souhaité, choisissez l'extension dans la liste (.fr, .com, .eu…) et cliquez sur **Vérifier**. Vous voyez immédiatement si le domaine est libre.
+4. Ajoutez le domaine au panier et finalisez le paiement.
+5. [Liez le domaine à votre site](domaines/connecter-domaine).
+
+Chaque domaine comprend jusqu'à 50 comptes e-mail et 25 Go d'espace de stockage.
+
+Dans **Mes domaines**, vous voyez tous vos domaines, le site auquel chacun est lié et sa date d'expiration.
 
 ## Combien de temps cela prend
 

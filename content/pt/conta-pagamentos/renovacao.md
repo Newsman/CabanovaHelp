@@ -8,7 +8,7 @@ As subscrições Cabanova **não se renovam automaticamente** e nunca cobramos d
 
 ## Antes de expirar
 
-Recebe um **lembrete por e-mail** para poder renovar a tempo. Renova em **A minha conta**, escolhendo de novo o período (1, 2 ou 5 anos) e pagando online.
+Recebe um **lembrete por e-mail** para poder renovar a tempo. Renova em **A minha conta** › **Os meus sites**: no site pretendido, clique em **prolongar** ao lado da data de expiração, escolha de novo o período (1, 2 ou 5 anos) e pague online. Os domínios renovam-se em **Os meus domínios**, com **Prolongar**.
 
 ## Se não renovar
 

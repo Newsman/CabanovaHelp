@@ -10,7 +10,7 @@ En quelques étapes, vous avez un site prêt à être publié. Aucune compétenc
 
 ## 1. Connectez-vous
 
-Allez sur cabanova.com et cliquez sur **Mon compte**. Si vous n'avez pas encore de compte, créez-le gratuitement avec votre adresse e-mail.
+Allez sur cabanova.com et cliquez sur **Mon compte**. Si vous n'avez pas encore de compte, créez-le gratuitement avec votre adresse e-mail. Ensuite, dans **Mes sites**, cliquez sur **Nouveau site**.
 
 ## 2. Choisissez un modèle
 

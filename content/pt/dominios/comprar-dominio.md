@@ -8,10 +8,15 @@ O domínio é o endereço do seu site, por exemplo `a-sua-empresa.pt`. Pode comp
 
 ## Passos
 
-1. Entre em **A minha conta** e abra **Os meus domínios** (ou, em **Os meus sites**, escolha a opção de adicionar um domínio ao site).
-2. Escreva o nome que quer. Vê logo se está livre e em que extensões (.pt, .com, .eu…).
-3. Adicione o domínio escolhido ao carrinho e conclua o pagamento.
-4. [Ligue o domínio ao site](dominios/ligar-dominio).
+1. Entre em **A minha conta** e abra **Os meus domínios**.
+2. Clique em **Novo domínio**, no canto superior direito.
+3. Escreva o nome que quer, escolha a extensão na lista (.pt, .com, .eu…) e clique em **Verificar**. Vê logo se o domínio está livre.
+4. Adicione o domínio ao carrinho e conclua o pagamento.
+5. [Ligue o domínio ao site](dominios/ligar-dominio).
+
+Cada domínio inclui até 50 contas de e-mail e 25 GB de armazenamento.
+
+Em **Os meus domínios** vê todos os seus domínios, o site a que cada um está ligado e a data em que expira.
 
 ## Quanto tempo demora
 

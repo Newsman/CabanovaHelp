@@ -14,9 +14,9 @@ A transferência muda a gestão do domínio da empresa atual para a Cabanova. O 
 ## Passos
 
 1. Entre em **A minha conta** e abra **Os meus domínios**.
-2. Escolha **Adicionar domínio** e depois **Transferir domínio**.
-3. Escreva o nome do domínio e clique em **Transferir**. A transferência tem um custo, mostrado antes do pagamento.
-4. Introduza o código de autorização e clique em **Continuar**.
+2. Clique na ligação **Transferir um domínio existente para a Cabanova**, por baixo da lista de domínios.
+3. Escreva o nome do domínio, escolha a extensão e clique em **Verificar**. A transferência tem um custo, mostrado antes do pagamento.
+4. Introduza o código de autorização.
 5. Preencha os dados de contacto do titular (e, se for o caso, dos contactos administrativo, de faturação e técnico).
 6. Envie o pedido.
 

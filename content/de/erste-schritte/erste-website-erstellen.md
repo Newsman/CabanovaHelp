@@ -10,7 +10,7 @@ In wenigen Schritten haben Sie eine Website, die bereit zur Veröffentlichung is
 
 ## 1. Anmelden
 
-Gehen Sie auf cabanova.com und klicken Sie auf **Mein Konto**. Wenn Sie noch kein Konto haben, legen Sie es kostenlos mit Ihrer E-Mail-Adresse an.
+Gehen Sie auf cabanova.com und klicken Sie auf **Mein Konto**. Wenn Sie noch kein Konto haben, legen Sie es kostenlos mit Ihrer E-Mail-Adresse an. Klicken Sie dann unter **Meine Websites** auf **Neue Website**.
 
 ## 2. Vorlage wählen
 

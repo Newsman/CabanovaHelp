@@ -8,9 +8,11 @@ Depois de ter um domínio na conta (comprado ou [transferido](dominios/transferi
 
 ## Passos
 
-1. Entre em **A minha conta** e abra **Os meus domínios**.
-2. Abra o menu de definições do domínio e escolha **Ligar ao site**.
-3. Escolha o site e confirme.
+**A partir de Os meus domínios:** entre em **A minha conta** › **Os meus domínios** e, na coluna **Ligado ao site**, escolha o site na lista, ao lado do domínio.
+
+**A partir de Os meus sites:** no site pretendido, clique em **Adicionar domínio**.
+
+Se um site tiver vários domínios, escolha o principal em **Domínio para os motores de pesquisa** › **mudar**. É esse que o Google vê; os outros domínios encaminham automaticamente os visitantes para ele.
 
 O certificado de segurança (SSL, o endereço com `https://` e o cadeado no navegador) é instalado automaticamente, não tem de fazer nada. Veja [O certificado SSL](dominios/ssl).
 
