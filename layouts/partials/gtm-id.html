@@ -1,0 +1,3 @@
+{{- /* ID-ul Google Tag Manager, doar pe help.cabanova.com (copia de test de pe GitHub Pages nu trimite date). */ -}}
+{{- $id := "" -}}{{- if strings.Contains site.BaseURL "help.cabanova.com" }}{{ $id = site.Params.gtm }}{{ end -}}
+{{- return $id -}}
