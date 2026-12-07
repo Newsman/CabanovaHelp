@@ -9,6 +9,9 @@ Teilen Sie niemals das Passwort Ihres Kontos. Mit dem PRO-Editor können Sie and
 ## Im Editor
 
 1. Klicken Sie in der oberen Leiste des Editors auf **Zugriff teilen**.
+
+   ![Der Button Zugriff teilen in der oberen Leiste des Editors (englische Oberfläche)](img/editor/en/bara-partajeaza.png)
+
 2. Setzen Sie im Tab **Verknüpfung** den Haken bei **Aktivieren Sie den Link, um den Zugriff für alle freizugeben**.
 3. Kopieren Sie den angezeigten Link (oder zeigen Sie den QR-Code) und senden Sie ihn der Person, die Ihnen hilft.
 

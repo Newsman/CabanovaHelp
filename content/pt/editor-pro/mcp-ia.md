@@ -22,6 +22,9 @@ A publicação fica consigo: o assistente não publica o site. Depois de verific
 
 1. Abra o site no editor PRO.
 2. Clique em **Partilhar acesso** na barra de cima do editor.
+
+   ![O botão Partilhar acesso na barra de cima do editor (interface em inglês)](img/editor/en/bara-partajeaza.png)
+
 3. Escolha o separador **MCP (IA)** e marque **Adicione um conector MCP personalizado nas suas definições de IA**.
 4. O editor mostra tudo o que precisa, cada item com um botão de cópia:
    - o **endereço do servidor MCP**: `https://bldr.cabanova.com/mcp`;
