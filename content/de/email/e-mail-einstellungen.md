@@ -26,7 +26,7 @@ Wählen Sie **IMAP**, wenn Sie Ihre E-Mails auf mehreren Geräten lesen: Die Nac
 
 ## Webmail
 
-Sie können Ihre E-Mails auch direkt im Browser lesen, ohne Einstellungen: Klicken Sie unter **Mein Konto** › **Meine E-Mail-Konten** neben der Adresse auf **Webmail**.
+Sie können Ihre E-Mails auch direkt im Browser lesen, ohne Einstellungen, über **Mein Konto** › **Meine E-Mail-Konten**.
 
 > Sie empfangen E-Mails, können aber nicht senden? Fast immer fehlt der Haken für die Authentifizierung beim Postausgangsserver (SMTP).
 
