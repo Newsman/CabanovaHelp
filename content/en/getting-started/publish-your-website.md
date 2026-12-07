@@ -1,7 +1,7 @@
 ---
 title: "How to publish your website and see your changes online"
 description: "What the Publish button does, how long changes take to appear and what to do if you don't see them."
-weight: 3
+weight: 4
 translationKey: "primii-pasi/publica-site"
 ---
 Changes in the editor are saved as you work, but visitors only see them after you publish your website.

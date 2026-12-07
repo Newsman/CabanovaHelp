@@ -1,7 +1,7 @@
 ---
 title: "Como publicar o site e ver as alterações online"
 description: "O que faz o botão Publicar, quanto tempo as alterações demoram a aparecer e o que fazer se não as vir."
-weight: 3
+weight: 4
 translationKey: "primii-pasi/publica-site"
 ---
 As alterações no editor são guardadas à medida que trabalha, mas os visitantes só as veem depois de publicar o site.

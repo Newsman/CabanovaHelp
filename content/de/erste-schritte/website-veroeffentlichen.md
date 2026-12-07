@@ -1,7 +1,7 @@
 ---
 title: "So veröffentlichen Sie Ihre Website und sehen die Änderungen online"
 description: "Was der Button Veröffentlichen macht, wie lange Änderungen brauchen und was Sie tun, wenn Sie sie nicht sehen."
-weight: 3
+weight: 4
 translationKey: "primii-pasi/publica-site"
 ---
 Änderungen im Editor werden laufend gespeichert, Besucher sehen sie aber erst, nachdem Sie die Website veröffentlicht haben.
