@@ -8,10 +8,15 @@ Domeniul este adresa site-ului tău, de exemplu `firma-ta.ro`. Îl poți cumpăr
 
 ## Pașii
 
-1. Intră în **Contul meu** și deschide **Domeniile mele** (sau, din **Site-urile mele**, alege opțiunea de a adăuga un domeniu site-ului).
-2. Scrie numele dorit. Vezi imediat dacă e liber și pe ce extensii (.ro, .com, .eu…).
-3. Adaugă domeniul ales în coș și finalizează plata.
-4. [Conectează domeniul la site](conecteaza-domeniu).
+1. Intră în **Contul meu** și deschide **Domeniile mele**.
+2. Apasă **Domeniu nou**, în dreapta sus.
+3. Scrie numele dorit, alege extensia din listă (.ro, .com, .eu…) și apasă **Verifică**. Vezi imediat dacă domeniul e liber.
+4. Adaugă domeniul în coș și finalizează plata.
+5. [Leagă domeniul de site](domenii/conecteaza-domeniu).
+
+Fiecare domeniu vine cu până la 50 de conturi de email și 25 GB de spațiu de stocare.
+
+În **Domeniile mele** vezi toate domeniile tale, site-ul de care e legat fiecare și data la care expiră.
 
 ## Cât durează
 

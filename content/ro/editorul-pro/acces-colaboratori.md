@@ -19,13 +19,6 @@ Nu-ți împărți niciodată parola contului. Editorul PRO îți permite să dai
 
 > Atenție: linkul de acces funcționează pentru oricine îl primește. Trimite-l doar persoanelor de încredere.
 
-## Din lista de site-uri
-
-1. Intră în **Contul meu** și deschide **Site-urile mele**.
-2. Alege site-ul la care vrei să dai acces.
-3. Apasă **Partajează accesul**.
-4. Scrie adresa de email a persoanei și apasă **Adaugă**.
-
 ## Acces pentru un asistent AI (MCP)
 
 În aceeași fereastră, fila **MCP (AI)** îți dă adresa serverului MCP și mesajul pe care îl lipești în Claude, ChatGPT sau Grok. Asistentul editează apoi site-ul la cererea ta, din chat. Pașii completi: [Cum editezi site-ul din Claude, ChatGPT sau Grok](mcp-ai).

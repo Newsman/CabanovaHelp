@@ -10,7 +10,7 @@ A few steps are all it takes to have a website ready to publish. No technical sk
 
 ## 1. Sign in
 
-Go to cabanova.com and click **My account**. If you don't have an account yet, create one for free with your email address.
+Go to cabanova.com and click **My account**. If you don't have an account yet, create one for free with your email address. Then, in **My websites**, click **New website**.
 
 ## 2. Choose a template
 

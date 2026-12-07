@@ -6,7 +6,7 @@ translationKey: "cont-plati/schimba-pachetul"
 ---
 ## Passer à une offre supérieure
 
-Vous pouvez passer à tout moment à une offre supérieure, par exemple d'un site vitrine à **Boutique**, quand vous voulez vendre en ligne. Le changement se fait depuis **Mon compte**.
+Vous pouvez passer à tout moment à une offre supérieure, par exemple d'un site vitrine à **Boutique**, quand vous voulez vendre en ligne. Le changement se fait depuis **Mon compte** › **Mes sites** : pour le site voulu, cliquez sur **améliorer** à côté du nom de l'offre.
 
 ## Droit de rétractation
 

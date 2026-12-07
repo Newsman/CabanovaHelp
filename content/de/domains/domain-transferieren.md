@@ -14,9 +14,9 @@ Beim Transfer wechselt die Verwaltung der Domain von Ihrem bisherigen Anbieter z
 ## Schritte
 
 1. Gehen Sie zu **Mein Konto** und öffnen Sie **Meine Domains**.
-2. Wählen Sie **Domain hinzufügen**, dann **Domain übertragen**.
-3. Geben Sie den Domainnamen ein und klicken Sie auf **Übertragen**. Der Transfer kostet etwas, der Preis wird vor der Zahlung angezeigt.
-4. Geben Sie den Autorisierungscode ein und klicken Sie auf **Weiter**.
+2. Klicken Sie unter der Domainliste auf den Link **Bestehende Domain zu Cabanova übertragen**.
+3. Geben Sie den Domainnamen ein, wählen Sie die Endung und klicken Sie auf **Prüfen**. Der Transfer kostet etwas, der Preis wird vor der Zahlung angezeigt.
+4. Geben Sie den Autorisierungscode ein.
 5. Füllen Sie die Kontaktdaten des Inhabers aus (und, falls nötig, der Admin-, Rechnungs- und Tech-Kontakte).
 6. Senden Sie den Antrag ab.
 

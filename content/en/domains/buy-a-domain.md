@@ -8,10 +8,15 @@ A domain is your website's address, for example `your-business.com`. You can buy
 
 ## Steps
 
-1. Go to **My account** and open **My domains** (or, from **My websites**, choose the option to add a domain to the website).
-2. Type the name you want. You'll see right away whether it's free and on which extensions (.com, .eu, .ro…).
-3. Add the domain you chose to the cart and complete the payment.
-4. [Connect the domain to your website](domains/connect-domain).
+1. Go to **My account** and open **My domains**.
+2. Click **New domain**, at the top right.
+3. Type the name you want, choose the extension from the list (.com, .eu, .ro…) and click **Check**. You'll see right away whether the domain is free.
+4. Add the domain to the cart and complete the payment.
+5. [Link the domain to your website](domains/connect-domain).
+
+Each domain comes with up to 50 email accounts and 25 GB of storage.
+
+In **My domains** you see all your domains, the website each one is linked to and the date it expires.
 
 ## How long it takes
 

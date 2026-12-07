@@ -8,10 +8,15 @@ Die Domain ist die Adresse Ihrer Website, zum Beispiel `ihre-firma.de`. Sie kön
 
 ## Schritte
 
-1. Gehen Sie zu **Mein Konto** und öffnen Sie **Meine Domains** (oder wählen Sie unter **Meine Websites** die Option, der Website eine Domain hinzuzufügen).
-2. Geben Sie den gewünschten Namen ein. Sie sehen sofort, ob er frei ist und mit welchen Endungen (.de, .com, .eu…).
-3. Legen Sie die gewählte Domain in den Warenkorb und schließen Sie die Zahlung ab.
-4. [Verbinden Sie die Domain mit Ihrer Website](domains/domain-verbinden).
+1. Gehen Sie zu **Mein Konto** und öffnen Sie **Meine Domains**.
+2. Klicken Sie oben rechts auf **Neue Domain**.
+3. Geben Sie den gewünschten Namen ein, wählen Sie die Endung aus der Liste (.de, .com, .eu…) und klicken Sie auf **Prüfen**. Sie sehen sofort, ob die Domain frei ist.
+4. Legen Sie die Domain in den Warenkorb und schließen Sie die Zahlung ab.
+5. [Verknüpfen Sie die Domain mit Ihrer Website](domains/domain-verbinden).
+
+Jede Domain enthält bis zu 50 E-Mail-Konten und 25 GB Speicherplatz.
+
+Unter **Meine Domains** sehen Sie alle Ihre Domains, die Website, mit der jede verknüpft ist, und das Ablaufdatum.
 
 ## Wie lange es dauert
 

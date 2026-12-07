@@ -8,9 +8,11 @@ Une fois que vous avez un domaine dans votre compte (acheté ou [transféré](do
 
 ## Étapes
 
-1. Allez dans **Mon compte** et ouvrez **Mes domaines**.
-2. Ouvrez le menu de paramètres du domaine et choisissez **Lier au site**.
-3. Choisissez le site et confirmez.
+**Depuis Mes domaines :** allez dans **Mon compte** › **Mes domaines** et, dans la colonne **Lié au site**, choisissez le site dans la liste, en face du domaine.
+
+**Depuis Mes sites :** pour le site voulu, cliquez sur **Ajouter un domaine**.
+
+Si un site a plusieurs domaines, choisissez le domaine principal sous **Domaine pour les moteurs de recherche** › **changer**. C'est celui que voit Google ; les autres domaines redirigent automatiquement les visiteurs vers lui.
 
 Le certificat de sécurité (SSL, l'adresse en `https://` et le cadenas dans le navigateur) s'installe automatiquement, vous n'avez rien à faire. Voir [Le certificat SSL](domaines/ssl).
 

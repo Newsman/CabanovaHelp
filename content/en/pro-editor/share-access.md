@@ -19,13 +19,6 @@ Never share your account password. The PRO editor lets you give other people edi
 
 > Note: the access link works for anyone who receives it. Send it only to people you trust.
 
-## From your list of websites
-
-1. Go to **My account** and open **My websites**.
-2. Choose the website you want to give access to.
-3. Click **Share access**.
-4. Enter the person's email address and click **Add**.
-
 ## Access for an AI assistant (MCP)
 
 In the same window, the **MCP (AI)** tab gives you the MCP server address and the message to paste into Claude, ChatGPT or Grok. The assistant then edits your website on request, from the chat. Full steps: [How to edit your website from Claude, ChatGPT or Grok](pro-editor/mcp-ai).

@@ -6,7 +6,7 @@ translationKey: "cont-plati/schimba-pachetul"
 ---
 ## In ein höheres Paket wechseln
 
-Sie können jederzeit in ein höheres Paket wechseln, zum Beispiel von der Firmenwebsite zu **Shop**, wenn Sie online verkaufen möchten. Der Wechsel erfolgt unter **Mein Konto**.
+Sie können jederzeit in ein höheres Paket wechseln, zum Beispiel von der Firmenwebsite zu **Shop**, wenn Sie online verkaufen möchten. Der Wechsel erfolgt unter **Mein Konto** › **Meine Websites**: Klicken Sie bei der gewünschten Website neben dem Paketnamen auf **upgraden**.
 
 ## Widerrufsrecht
 

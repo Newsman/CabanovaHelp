@@ -8,9 +8,11 @@ Once you have a domain in your account (bought or [transferred](domains/transfer
 
 ## Steps
 
-1. Go to **My account** and open **My domains**.
-2. Open the domain's settings menu and choose **Link to website**.
-3. Choose the website and confirm.
+**From My domains:** go to **My account** › **My domains** and, in the **Attached to website** column, choose the website from the list next to the domain.
+
+**From My websites:** for the website you want, click **Add domain**.
+
+If a website has several domains, choose the main one under **Domain for search engines** › **change**. That's the one Google sees; the other domains automatically send visitors to it.
 
 The security certificate (SSL, the `https://` address and the padlock in the browser) is installed automatically; you don't have to do anything. See [The SSL certificate](domains/ssl).
 
