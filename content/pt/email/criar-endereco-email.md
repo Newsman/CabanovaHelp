@@ -13,7 +13,7 @@ O domínio tem de ser gerido pela Cabanova (comprado ou [transferido](dominios/t
 ## Passos
 
 1. Entre em **A minha conta** e abra **As minhas contas de e-mail**.
-2. Clique em **Adicionar caixa de e-mail**.
+2. Clique em **Adicionar conta de e-mail**, por baixo da lista de endereços.
 3. Escreva o nome do endereço (a parte antes do @, por exemplo `contacto`).
 4. Escolha o domínio na lista.
 5. Escolha uma palavra-passe segura. É com ela que entra na caixa de e-mail.
@@ -23,6 +23,10 @@ Se o seu plano ainda não incluir e-mail, ser-lhe-á pedido que escolha um plano
 
 ## Ler os e-mails
 
-Clique em **Webmail** ao lado do endereço criado para abrir a caixa diretamente no navegador.
+O webmail, para ler o e-mail diretamente no navegador, abre-se a partir da mesma página **As minhas contas de e-mail**.
+
+## Reencaminhamento
+
+Um endereço também pode ser apenas um reencaminhamento: tudo o que recebe segue automaticamente para outro endereço (por exemplo `faturas@a-sua-empresa.pt` → o endereço do seu contabilista). Na lista aparece como reencaminhamento. Pode alterá-lo a qualquer momento em **Editar**.
 
 > Dica: escolha endereços fáceis de memorizar e de soletrar ao telefone, por exemplo `contacto@`, `reservas@` ou `nome@`.

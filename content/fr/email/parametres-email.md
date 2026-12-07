@@ -26,7 +26,7 @@ Choisissez **IMAP** si vous lisez vos e-mails sur plusieurs appareils : les mess
 
 ## Webmail
 
-Vous pouvez aussi lire vos e-mails directement dans le navigateur, sans aucun réglage : dans **Mon compte** › **Mes comptes e-mail**, cliquez sur **Webmail** à côté de l'adresse.
+Vous pouvez aussi lire vos e-mails directement dans le navigateur, sans aucun réglage, depuis **Mon compte** › **Mes comptes e-mail**.
 
 > Vous recevez des e-mails mais ne pouvez pas en envoyer ? Il manque presque toujours la case d'authentification du serveur d'envoi (SMTP).
 
