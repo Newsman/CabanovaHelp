@@ -1,10 +1,12 @@
 ---
 title: "So erstellen Sie Ihre erste Website mit dem PRO-Editor"
 description: "Vom neuen Konto zur ersten Website: Vorlage wählen, Texte und Bilder einfügen, veröffentlichen."
-weight: 1
+weight: 2
 translationKey: "primii-pasi/creeaza-primul-site"
 ---
 In wenigen Schritten haben Sie eine Website, die bereit zur Veröffentlichung ist. Technische Kenntnisse brauchen Sie nicht: Der PRO-Editor läuft direkt im Browser, am Computer oder auf dem Tablet.
+
+> Möchten Sie ihn zuerst ausprobieren? Öffnen Sie den [Demo-Editor](editor-testen), ohne Konto.
 
 ## 1. Anmelden
 

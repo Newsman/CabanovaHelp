@@ -1,10 +1,12 @@
 ---
 title: "Comment créer votre premier site avec l'éditeur PRO"
 description: "Du nouveau compte au premier site : choisissez un modèle, ajoutez vos textes et images, puis publiez."
-weight: 1
+weight: 2
 translationKey: "primii-pasi/creeaza-primul-site"
 ---
 En quelques étapes, vous avez un site prêt à être publié. Aucune compétence technique n'est nécessaire : l'éditeur PRO fonctionne directement dans le navigateur, sur ordinateur ou sur tablette.
+
+> Vous voulez d'abord l'essayer ? Ouvrez l'[éditeur de démonstration](essayer-editeur), sans compte.
 
 ## 1. Connectez-vous
 
