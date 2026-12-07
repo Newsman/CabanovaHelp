@@ -10,7 +10,7 @@ Em poucos passos tem um site pronto a publicar. Não precisa de conhecimentos t�
 
 ## 1. Entre na conta
 
-Vá a cabanova.com e clique em **A minha conta**. Se ainda não tem conta, crie-a gratuitamente com o seu endereço de e-mail.
+Vá a cabanova.com e clique em **A minha conta**. Se ainda não tem conta, crie-a gratuitamente com o seu endereço de e-mail. Depois, em **Os meus sites**, clique em **Novo site**.
 
 ## 2. Escolha um modelo
 

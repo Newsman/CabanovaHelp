@@ -6,7 +6,7 @@ translationKey: "cont-plati/schimba-pachetul"
 ---
 ## Upgrade to a higher plan
 
-You can upgrade at any time, for example from a business website to **Store**, when you want to sell online. You change plans from **My account**.
+You can upgrade at any time, for example from a business website to **Store**, when you want to sell online. You change plans from **My account** › **My websites**: for the website you want, click **upgrade** next to the plan name.
 
 ## Right of withdrawal
 

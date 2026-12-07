@@ -14,9 +14,9 @@ A transfer moves the management of your domain from your current company to Caba
 ## Steps
 
 1. Go to **My account** and open **My domains**.
-2. Choose **Add domain**, then **Transfer domain**.
-3. Type the domain name and click **Transfer**. The transfer has a cost, shown before payment.
-4. Enter the authorization code and click **Continue**.
+2. Click the link **Transfer an existing domain to Cabanova**, below the list of domains.
+3. Type the domain name, choose the extension and click **Check**. The transfer has a cost, shown before payment.
+4. Enter the authorization code.
 5. Fill in the owner's contact details (and, if needed, the administrative, billing and technical contacts).
 6. Submit the request.
 

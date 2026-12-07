@@ -20,4 +20,4 @@ Domeniu gratuit 24 de luni, până la 50 de adrese de email, certificat SSL, tra
 
 ## Facturi
 
-Factura pentru fiecare plată o găsești în **Contul meu**, în format PDF. Dacă nu o găsești, scrie-ne.
+Facturile le găsești în **Contul meu** › **Comenzile mele**: apasă **Vizualizează PDF** în dreptul comenzii. Poți filtra comenzile după status: plătite, cu plata în așteptare sau neplătite. Dacă nu găsești o factură, scrie-ne.

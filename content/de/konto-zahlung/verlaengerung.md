@@ -8,7 +8,7 @@ Cabanova-Abonnements **verlängern sich nicht automatisch**, und wir buchen nie 
 
 ## Vor dem Ablauf
 
-Sie erhalten eine **Erinnerung per E-Mail**, damit Sie rechtzeitig verlängern können. Sie verlängern unter **Mein Konto**, indem Sie erneut die Laufzeit wählen (1, 2 oder 5 Jahre) und online bezahlen.
+Sie erhalten eine **Erinnerung per E-Mail**, damit Sie rechtzeitig verlängern können. Sie verlängern unter **Mein Konto** › **Meine Websites**: Klicken Sie bei der gewünschten Website neben dem Ablaufdatum auf **verlängern**, wählen Sie erneut die Laufzeit (1, 2 oder 5 Jahre) und bezahlen Sie online. Domains verlängern Sie unter **Meine Domains** mit **Verlängern**.
 
 ## Wenn Sie nicht verlängern
 

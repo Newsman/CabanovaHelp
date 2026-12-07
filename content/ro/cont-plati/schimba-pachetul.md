@@ -6,7 +6,7 @@ translationKey: "cont-plati/schimba-pachetul"
 ---
 ## Treci pe un pachet superior
 
-Poți trece oricând pe un pachet superior, de exemplu de la site de prezentare la **Magazin**, atunci când vrei să vinzi online. Schimbarea se face din **Contul meu**.
+Poți trece oricând pe un pachet superior, de exemplu de la site de prezentare la **Magazin**, atunci când vrei să vinzi online. Schimbarea se face din **Contul meu** › **Site-urile mele**: la site-ul dorit, apasă **îmbunătățește** lângă numele pachetului.
 
 ## Dreptul de retragere
 

@@ -10,7 +10,7 @@ translationKey: "primii-pasi/creeaza-primul-site"
 
 ## 1. Intră în cont
 
-Mergi pe cabanova.com și apasă **Contul meu**. Dacă nu ai încă un cont, îl creezi gratuit cu adresa de email.
+Mergi pe cabanova.com și apasă **Contul meu**. Dacă nu ai încă un cont, îl creezi gratuit cu adresa de email. Apoi, în **Site-urile mele**, apasă **Site nou**.
 
 ## 2. Alege un șablon
 

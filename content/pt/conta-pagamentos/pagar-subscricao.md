@@ -20,4 +20,4 @@ Domínio gratuito durante 24 meses, até 50 endereços de e-mail, certificado SS
 
 ## Faturas
 
-Encontra a fatura de cada pagamento em **A minha conta**, em formato PDF. Se não a encontrar, escreva-nos.
+As faturas estão em **A minha conta** › **As minhas encomendas**: clique em **Ver PDF** ao lado da encomenda. Pode filtrar as encomendas por estado: pagas, pagamento pendente ou por pagar. Se não encontrar uma fatura, escreva-nos.

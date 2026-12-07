@@ -14,9 +14,9 @@ Transferul mută administrarea domeniului de la firma actuală la Cabanova. Site
 ## Pașii
 
 1. Intră în **Contul meu** și deschide **Domeniile mele**.
-2. Alege **Adaugă domeniu**, apoi **Transferă domeniul**.
-3. Scrie numele domeniului și apasă **Transferă**. Transferul are un cost, afișat înainte de plată.
-4. Introdu codul de autorizare și apasă **Continuă**.
+2. Apasă linkul **Transferați un domeniu deja existent la Cabanova**, sub lista de domenii.
+3. Scrie numele domeniului, alege extensia și apasă **Verifică**. Transferul are un cost, afișat înainte de plată.
+4. Introdu codul de autorizare.
 5. Completează datele de contact ale titularului (și, dacă e cazul, ale persoanelor de contact administrative, de facturare și tehnice).
 6. Trimite cererea.
 
