@@ -1,7 +1,7 @@
 ---
 title: "Como criar um site com IA"
 description: "Descreva em poucas palavras o site que quer e o editor PRO cria-o por si: páginas, textos, imagens e cores."
-weight: 2
+weight: 3
 translationKey: "primii-pasi/site-cu-ai"
 ---
 Não sabe por onde começar? Deixe a inteligência artificial fazer a primeira versão do seu site e depois ajuste-a ao seu gosto.
