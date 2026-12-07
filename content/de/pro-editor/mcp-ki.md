@@ -22,6 +22,9 @@ Das Veröffentlichen bleibt bei Ihnen: Der Assistent veröffentlicht die Website
 
 1. Öffnen Sie Ihre Website im PRO-Editor.
 2. Klicken Sie in der oberen Leiste des Editors auf **Zugriff teilen**.
+
+   ![Der Button Zugriff teilen in der oberen Leiste des Editors (englische Oberfläche)](img/editor/en/bara-partajeaza.png)
+
 3. Wählen Sie den Tab **MCP (KI)** und setzen Sie den Haken bei **Fügen Sie in Ihren KI-Einstellungen einen benutzerdefinierten MCP-Anschluss hinzu**.
 4. Der Editor zeigt alles, was Sie brauchen, jeweils mit einem Kopier-Button:
    - die **MCP-Serveradresse**: `https://bldr.cabanova.com/mcp`;
