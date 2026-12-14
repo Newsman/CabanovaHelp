@@ -35,7 +35,7 @@ Imaginile se pun în `static/img/`. Categoriile sunt folderele din `content/ro/`
 ## Reguli
 
 - Editorul se numește **editorul PRO** / **Cabanova**. Nu menționa furnizorul editorului (verificarea automată oprește publicarea).
-- `content/ro/editorul-vechi/` are articolele pentru editorul clasic (în engleză), importate de pe vechiul help.
+- `content/ro/editorul-clasic/` are articolele pentru editorul clasic (în engleză), importate de pe vechiul help.
 - Textele de interfață (butoane, mesaje) sunt în `i18n/ro.toml`.
 
 ## Local (opțional)

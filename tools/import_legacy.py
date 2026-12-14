@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Importă o singură dată articolele vechi de pe help.cabanova.com (editorul clasic, EN) în content/ro/editorul-vechi/."""
+"""Importă o singură dată articolele vechi de pe help.cabanova.com (editorul clasic, EN) în content/ro/editorul-clasic/."""
 import re, sys, time, urllib.request, html
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
 R = Path(__file__).resolve().parent.parent
 SRC = "https://help.cabanova.com/"
-OUT = R / "content/ro/editorul-vechi"; IMG = R / "static/legacy"
+OUT = R / "content/ro/editorul-clasic"; IMG = R / "static/legacy"
 OUT.mkdir(parents=True, exist_ok=True); IMG.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 Chrome/130"}
 def get(u):

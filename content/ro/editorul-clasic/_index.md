@@ -1,5 +1,5 @@
 ---
-title: "Editorul vechi"
+title: "Editorul clasic"
 description: "Articolele pentru editorul clasic Cabanova (în engleză)."
 icon: archive
 weight: 99
