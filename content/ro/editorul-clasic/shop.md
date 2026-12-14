@@ -1,133 +1,124 @@
 ---
-title: "Shop"
-group: "Create a website"
+title: "Magazin online"
+group: "Creează un site"
 weight: 29
 legacy: true
+translationKey: "editorul-clasic/shop"
 ---
-You can now start your own online **shop** . To do that,**Insert[1]**  the **Shop [2]**  element to your site and follow the instructions.
+Îți poți deschide propriul **magazin** online. **Adaugă [1]** elementul **Shop [2]** în site și urmează instrucțiunile.
 
 ![add shop](legacy/iulv-4zagbizrrtzk-9685u.jpg)
 
-To edit the shop click on **Manage Shop [1]**  on edit tool bar.
+Ca să editezi magazinul, apasă **Manage Shop [1]** în bara de editare.
 
 ![manage shop](legacy/iulv-43gco7zn2oue-iaral.jpg)
 
-In **Shop Manager**  you have 3 categories:
+În **Shop Manager** ai 3 secțiuni:
 
-**[1] Orders -**  Shows a detalied list with all orders made with your shop
+**[1] Orders** – lista detaliată a comenzilor primite prin magazin.
 
-**[2] Catalog -**  Here you have all your **categories** , **products**  and **attributes[3] Settings -**  These are the settings for your shop: **General**  settings, **Terms**  and conditions, **Payment**  settings, **Taxes** , **Shipping** .
+**[2] Catalog** – toate **categoriile**, **produsele** și **atributele**.
 
-In the **Catalog**  menu you have **Categories [4]** , **Products [5]**  and **Attributes [6]** .
+**[3] Settings** – setările magazinului: **General**, **Terms** (termeni și condiții), **Payment** (plăți), **Taxes** (taxe), **Shipping** (livrare).
+
+În meniul **Catalog** ai **Categories [4]**, **Products [5]** și **Attributes [6]**.
 
 ![shop category](legacy/iulv-49dgh4xhdh6u-zb771.jpg)
 
-The **Categories**  menu is to classify your products. You can add **Category**  and **Subcategory** , unlike the pages here is no such thing as Sub-Subcategory.
+**Categoriile** grupează produsele. Poți adăuga **categorii** și **subcategorii**; spre deosebire de pagini, nu există sub-subcategorii.
 
-You can edit the **Name[1]** , the **Stats**  ( Visible or Hidden ) **[2]** , the **Description [3]**  of the category and you can also **Set an image [4]** .
+Poți edita **numele [1]**, **starea** (vizibilă sau ascunsă) **[2]** și **descrierea [3]** categoriei și îi poți **pune o imagine [4]**.
 
 ![category edit](legacy/iulv-y47xiry6tfj-dq47h.jpg)
 
-You can add products in **Catalog**  and **Products** , remember that you must have a category to insert a product. Next click to **Add Product [1]** .
+Produsele le adaugi din **Catalog**, secțiunea **Products**. Ca să adaugi un produs, trebuie să ai cel puțin o categorie. Apoi apasă **Add Product [1]**.
 
-To edit the product click on the **marker [2]**  next to the "**New Product** " and you will open the setting for that product.
+Ca să editezi produsul, apasă **marcajul [2]** de lângă **New Product** și se deschid setările produsului.
 
 ![add product](legacy/iulv-12rd2e4codxb-do8x1.jpg)
 
-Here you can edit:
+Aici editezi:
 
-**Product name [1] -**  change the name of the product
+**Product name [1]** – numele produsului.
 
-**Status [2] -**  Make the product Visible or Hidden (if you have more to eddit to that product and don't want it to be diplayed on the shop yet)
+**Status [2]** – produs vizibil sau ascuns (de exemplu, dacă mai ai de lucrat la el și nu vrei să apară încă în magazin).
 
-**Short Description [3] -**  A shord description about the product with max. 400 characters
+**Short Description [3]** – o descriere scurtă, de maximum 400 de caractere.
 
-**Description [4] -**  A detalied description about the product.
+**Description [4]** – descrierea detaliată.
 
-**Price without tax [5] -**  here you put the price and the shop will set the price with your set Sales tax.
+**Price without tax [5]** – prețul fără taxe; magazinul calculează prețul final cu taxa setată.
 
-**Sales Tax [6] -**  This is the tax rate you set in your shop.
+**Sales Tax [6]** – cota de taxă setată în magazin.
 
-**Weight [7] -**  The weight of your product
+**Weight [7]** – greutatea produsului.
 
-**Article-Number [8] -**  The number of your article.
+**Article-Number [8]** – codul produsului.
 
-![shop produc edit](legacy/iulv-17msnyxbdb3z-iw8qm.jpg)
+![shop product edit](legacy/iulv-17msnyxbdb3z-iw8qm.jpg)
 
-**Images -**  You can **add images [1]**  to your product.
+**Images** – **adaugi imagini [1]** produsului.
 
 ![product image](legacy/iulv-19myxmfsdlz3-42ifj.jpg)
 
-**Attributes -Add atributes [1]**  if your customers will want a similar product(for eg: T-shirts with different sizes)
+**Attributes** – **adaugi atribute [1]** pentru variante ale aceluiași produs (de exemplu tricouri în mărimi diferite).
 
 ![product attributes](legacy/iulv-1ktz1xgswwhr-f1vc2.jpg)
 
-**Inventory -**  Here you add the quantity **[1]**  of the product you have in your inventory.
+**Inventory** – cantitatea **[1]** pe care o ai în stoc.
 
 ![product inventory](legacy/iulv-1lzrfc5g2x6n-uy36w.jpg)
 
-**Categories -**  Here you can put your product in a **category [1]** . A product can be put in multiple categories.
+**Categories** – pui produsul într-o **categorie [1]**. Un produs poate fi în mai multe categorii.
 
 ![product category](legacy/iulv-1s8dyjo5vjb3-b70v6.jpg)
 
-You can set your list of **Attributes**  in **Catalog**  menu and **Attributes**  section. To do that create a **Group [1]**  (for eg: **Color [2]** ) and **add attributes [3]**  for that group (**Black** , **White** , **Blue** , **Red** , **Green**  ... **[4]** ).
+Lista de **atribute** o creezi din meniul **Catalog**, secțiunea **Attributes**. Creează un **grup [1]** (de exemplu **Color [2]**) și **adaugă atribute [3]** în el (**Black**, **White**, **Blue**, **Red**, **Green**… **[4]**).
 
 ![Shop Attributes](legacy/iulv-7g6dj7jlr79b-pu31x.jpg)
 
-In **Shop Manager**  you will find **Settings**  menu, here you can edit the following: **Shop Name [1]** , **Shop email [2]** , **Shop address [3]** , **ZIP [4]** , **City [5]** , **Country [6]** , **Phone [7]** , **Fax [8]** , **Products visible per page [9]** , **Shop Currency [10]**  and **Minimum order value [11]** .
+În **Shop Manager**, meniul **Settings** îți permite să editezi: **Shop Name [1]**, **Shop email [2]**, **Shop address [3]**, **ZIP [4]**, **City [5]**, **Country [6]**, **Phone [7]**, **Fax [8]**, **Products visible per page [9]**, **Shop Currency [10]** și **Minimum order value [11]**.
 
 ![new shop](legacy/iulv-m3ki1g17tw5-iio9d.jpg)
 
-These are the **General Settings** , you can also edit the **Terms**  and conditions.
+Acestea sunt setările generale (**General Settings**). Tot aici editezi și termenii și condițiile (**Terms**).
 
 ![shop terms](legacy/iulv-moou8u8wetj-ckvwu.jpg)
 
-In **Settings**  menu you also find the **Payment**  options :
+În meniul **Settings** găsești și metodele de plată (**Payment**):
 
-**Bank wire [1] -**  Accept payment by bank transfer, here you need to insert the Account owner and the Bank details
+**Bank wire [1]** – plata prin transfer bancar; introduci titularul contului și datele băncii.
 
-**Cash on delivery [2] -**  Accept payment when goods are delivered.
+**Cash on delivery [2]** – plata la livrare.
 
-**Payment on pickup [3] -**  Payment is done when the client picks up the products personally.
+**Payment on pickup [3]** – plata când clientul ridică personal produsele.
 
-**Paypal [4] -**  Accept payments through Paypal. In order to accept payments through Paypal using this platform, you need to:
+**PayPal [4]** – plata prin PayPal. Ca să primești plăți prin PayPal pe această platformă, trebuie:
 
-1. Have a Business or Premier Paypal account. If you don't, please go to [**www.paypal.com**](https://www.paypal.com/ro/webapps/mpp/home#Close) and create one.
-
-2. Configure your Paypal account to allow API access. Login to your Paypal account and go to
-
-Profile -> My selling tools -> API access -> Option 1 (Add or edit API permissions)
-
-Click "Add New Third Party" and add this address: **paypal_api2.cabanova.com**
-
-Grant permission for Express Checkout.
+1. Să ai un cont PayPal Business sau Premier. Dacă nu ai, intră pe [**www.paypal.com**](https://www.paypal.com/) și creează-ți unul.
+2. Să permiți accesul API în contul PayPal. Intră în contul PayPal și deschide Profile → My selling tools → API access → Option 1 (Add or edit API permissions). Apasă **Add New Third Party**, adaugă adresa **paypal_api2.cabanova.com** și acordă permisiunea pentru Express Checkout.
 
 ![Shop payments](legacy/iulv-u6ie590ma08-t76jt.jpg)
 
-You can have all payment options active at the same time if you so choose.
+Poți avea toate metodele de plată active în același timp.
 
-In the **settings**  menu you can edit the **Taxes** . Change the **Sales Tax Label [1]**  and **add [2]**  or remove **tax rates** .
+În meniul **Settings** editezi și taxele (**Taxes**): schimbi **Sales Tax Label [1]** și **adaugi [2]** sau ștergi **cote de taxă**.
 
 ![Shop taxes](legacy/iulv-6e7329eock11-2i5yr.jpg)
 
-To edit the **Shipping**  go to **Settings**  and click on **Shipping** .
+Livrarea o editezi din **Settings**, secțiunea **Shipping**.
 
-Here you have **Sales Tax Rate For Shipping Costs [1]** , **Handling Fees [2]** , the **Free shipping [3]**  conditions and **Additional shipping information [4].**
+Aici ai **Sales Tax Rate For Shipping Costs [1]** (taxa pentru costul livrării), **Handling Fees [2]** (costuri de procesare), condițiile pentru **Free shipping [3]** (livrare gratuită) și **Additional shipping information [4]** (informații suplimentare).
 
 ![Shop shipping](legacy/iulv-3gxdfc4wx9zq-swv4n.jpg)
 
-You can presonalize your shop by changing the colors. You can edit the **Text Color:**
+Poți personaliza magazinul schimbându-i culorile. Poți edita **Text Color** și:
 
 - **Item Color**
-
 - **Separator Color**
-
 - **Button Border**
-
 - **Button Fill**
-
 - **Category Fill**
-
 - **Subcategory Fill**
 
 ![Shop colors](legacy/iulv-6f5tzlmk22mp-fw05m.jpg)

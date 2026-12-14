@@ -1,10 +1,11 @@
 ---
-title: "Link Elements"
-group: "Create a website"
+title: "Linkuri pe elemente"
+group: "Creează un site"
 weight: 44
 legacy: true
+translationKey: "editorul-clasic/link-elements"
 ---
-You can acces the **Link**  option from almos all elements, you can even [**link pages**](../link-your-pages/). To acces the **Link**  option click on this icon ( ) in the editing tool bar, or click on page settings and Link page.
+Opțiunea **Link** e disponibilă la aproape toate elementele; poți chiar [**lega pagini**](../link-your-pages/). O găsești la iconița de link din bara de editare sau în setările paginii, la Link page.
 
 ![link icon](legacy/iulv-2ld8i3ij9fte-xkmf8.jpg)
 

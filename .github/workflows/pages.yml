@@ -39,3 +39,17 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  curatenie:
+    # Păstrează doar ultimul deployment și ultimele 5 rulări din Actions (istoria modificărilor e în commit-uri).
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      deployments: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - run: |
+          for id in $(gh api "repos/$R/deployments?per_page=100" -q '.[1:][].id'); do gh api -X DELETE "repos/$R/deployments/$id" >/dev/null || true; done
+          for id in $(gh api "repos/$R/actions/runs?per_page=100&status=completed" -q '.workflow_runs[5:][].id'); do gh api -X DELETE "repos/$R/actions/runs/$id" >/dev/null || true; done

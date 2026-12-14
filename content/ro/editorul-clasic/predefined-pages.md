@@ -1,10 +1,11 @@
 ---
-title: "Predefined Pages"
-group: "Create a website"
+title: "Pagini predefinite"
+group: "Creează un site"
 weight: 5
 legacy: true
+translationKey: "editorul-clasic/predefined-pages"
 ---
-From this menu you can add a "**Predefined Page** " **[1]**  from the **Template [2]**  you are working on.
+Din acest meniu adaugi o **Predefined Page** **[1]** din **șablonul [2]** cu care lucrezi.
 
 ![predefined-pages](legacy/iulv-1b0y8v1hctj-fdz7y.jpg)
 

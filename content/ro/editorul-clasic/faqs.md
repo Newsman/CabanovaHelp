@@ -1,115 +1,107 @@
 ---
-title: "FAQs"
-group: "FAQs"
+title: "Întrebări frecvente"
+group: "Întrebări frecvente"
 weight: 80
 legacy: true
+translationKey: "editorul-clasic/faqs"
 ---
-**Free websitesHow many websites am I allowed to build?**
+## Site-uri gratuite
 
-You can build as many free websites as you want. There is no limit at all!
+**Câte site-uri pot construi?**
 
-**Is the free website package really free, or is there a catch?**
+Câte vrei, nu există nicio limită.
 
-When we say you can build your HTML5 website for free, we really mean just that, and nothing else. There are no catches, or strings attached.
+**Pachetul gratuit e chiar gratuit sau are vreo capcană?**
 
-If you choose to, you can upgrade to our premium services, such as a personalize domain or website packages with more power and options, but that is purely optional.
+Când spunem că îți poți face gratuit site-ul HTML5, exact asta înseamnă. Nu există capcane sau condiții ascunse.
 
-You are under absolutely no obligation to purchase any products or services from us!
+Dacă vrei, poți trece la serviciile premium, cum ar fi un domeniu propriu sau pachete de site cu mai multe opțiuni, dar e complet opțional.
 
-**What happens if I don't confirm my membership by clicking the link in the email I received after signing up?**
+Nu ai nicio obligație să cumperi produse sau servicii de la noi.
 
-It is very important to us that you confirm your membership by clicking the link we send you in your registration email. The reason for this is the only means we have of communicating with you, and we may have important information for you regarding your website or membership.
+**Ce se întâmplă dacă nu îmi confirm contul prin linkul din emailul primit la înregistrare?**
 
-If you don't confirm your registration within 14 days, and have only free website(s), your account will be automatically deleted.
+E foarte important să îți confirmi contul prin linkul din emailul de înregistrare. Este singurul mod prin care putem comunica cu tine, iar uneori avem informații importante despre site sau cont.
 
-**What happens if I don't log in to my account for at least 3 months?**
+Dacă nu îți confirmi înregistrarea în 14 zile și ai doar site-uri gratuite, contul se șterge automat.
 
-We get a lot of people who simply sign up and never actually create a websie, for whatever reason. We want to keep our servers clean, and remove any unused websites and memberships. This helps us to provide you with a better and faster service, as our servers will have more power available for our genuine active members.
+**Ce se întâmplă dacă nu intru în cont cel puțin 3 luni?**
 
-The only thing that we ask of you as a member with a free website is to log in to your account at least once every 3 months. This lets us know you are still actively involved with your Cabanova website(s). If you don't log in at least once every 3 months, your published website(s) will be temporarily suspended, until you log in again. If you don't log in for 6 months, your membership gets automatically deleted. You will however receive reminders from us via email, so you don't get caught off guard!
+Mulți oameni se înregistrează și nu își fac niciodată site-ul. Vrem să ținem serverele curate și să ștergem site-urile și conturile nefolosite, ca serverele să aibă mai multe resurse pentru membrii activi.
 
-**What will happen to my free Website if I upgrade it to a paid package?**
+Singurul lucru pe care ți-l cerem, dacă ai un site gratuit, e să intri în cont cel puțin o dată la 3 luni. Așa știm că încă folosești site-ul Cabanova. Dacă nu intri cel puțin o dată la 3 luni, site-ul publicat se suspendă temporar, până intri din nou. Dacă nu intri 6 luni, contul se șterge automat. Primești însă remindere pe email, ca să nu fii luat prin surprindere.
 
-We recommend you to first build your website in the free package, and if the website builder meets or exceed your expectations then you can upgrade to a premium website package. Your entire website will be transferred automatically, so you don't need to build it again.
+**Ce se întâmplă cu site-ul gratuit dacă trec la un pachet plătit?**
 
-**Premium Websites and DomainsCan I allow other people to edit my website by adding logins?**
+Îți recomandăm să construiești întâi site-ul în pachetul gratuit, iar dacă editorul te mulțumește, să treci la un pachet premium. Tot site-ul se transferă automat, nu trebuie să-l refaci.
 
-If you join the Cabanova VIP Reseller Club, you'll be able to create a login and password for each person you want to give Website builder access to.
+## Site-uri premium și domenii
 
-Each collaborator you add for a given Website will have the following rights:
+**Pot da altor persoane acces de editare la site?**
 
-- They will have access to the Website builder only, and nothing else.
+Dacă te înscrii în Cabanova VIP Reseller Club, poți crea un utilizator și o parolă pentru fiecare persoană căreia vrei să-i dai acces la editor.
 
-- They will be able to edit the Website template and all content pages.
+Fiecare colaborator adăugat la un site are următoarele drepturi:
 
-- They will not be able to manage their domain or email accounts.
+- are acces doar la editor, la nimic altceva;
+- poate edita șablonul și toate paginile site-ului;
+- nu poate administra domeniile sau conturile de email;
+- nu vede nicio altă parte a contului tău Cabanova, inclusiv secțiunea „My Sites”.
 
-- They will not be able to see any other parts of your Cabanova account, including your "My Sites" section.
+Funcția e gândită mai ales pentru reseller-ii Cabanova. Colaboratorii nu se conectează pe [**www.cabanova.com**](https://www.cabanova.com/p/en/), ci pe [**sitebuilder.1editor.com/login/en**](https://sitebuilder.1editor.com/login/en), unde văd o versiune a editorului fără marca Cabanova. Nu văd nici prețurile sau alte detalii despre abonament.
 
-This feature is primarily intended for use if you are a Cabanova Reseller. Any collaborators you add for a Website will not be able to login at [**www.cabanova.com**](https://www.cabanova.com/p/en/), but instead at [**sitebuilder.1editor.com/login/en**](https://sitebuilder.1editor.com/login/en) where they will see only a de-branded version of the website builder. They will also not see any information regarding the pricing and other details regarding their subscription.
+Dacă ai deja cont Cabanova VIP Reseller, poți folosi funcția imediat.
 
-If you already registered for a Cabanova VIP Reseller account, you can start using this feature right away.
+Vezi [**aici**](../tips-tricks/) cum o folosești.
 
-To find out how to use it, [**please follow this link**](../tips-tricks/).
+Dacă nu ai încă cont Cabanova VIP Reseller, îl activezi din contul Cabanova, secțiunea „Reseller”.
 
-If yet you did not register for a Cabanova VIP Reseller account, you can do so by logging into your Cabanova account and going to the "Reseller" secction.
+Avantajele Cabanova VIP Reseller Club le găsești [**aici**](https://www.cabanova.com/p/en/vip-reseller.html).
 
-To find out more about the advantages you'll have access to by joining the Cabanova VIP Reseller Club, [**please follow this link**](https://www.cabanova.com/p/en/vip-reseller.html).
+**Cum devin reseller Cabanova?**
 
-**How can I become a reseller of Cabanova?**
+Oricine poate deveni reseller Cabanova. Poți crea oricâte site-uri în cont, așa că dacă vrei să faci un site pentru altcineva (și să câștigi bani din asta), intri în cont și adaugi un site nou.
 
-Anyone can become a Cabanova reseller. Because you can create as many websites as you want in your account, if you want to build a website for someone else (and earn money by doing it), it's just a matter of logging in to your Cabanova account and adding a new website.
+**Cum îmi prelungesc abonamentul?**
 
-**How do I extend my subscription?**
-
-To extend any subscription, log in to your account and you will be presented with an overview of all your websites and any domains you have attached to these websites. In this overview you will also find links to extend your subscriptions, right next to the product names. For example:
+Intră în cont: vezi o listă cu toate site-urile tale și domeniile atașate. Linkurile de prelungire sunt chiar lângă numele produselor. De exemplu:
 
 ![extend subscription](legacy/iulv-22idjfrkvh70-n4ztt.jpg)
 
-**I have a discount cupon code. Where do I apply the code?**
+**Am un cod de reducere. Unde îl folosesc?**
 
-If you have a discount coupon code for a Cabanova premium website or domain purchase, you can enter it directly on the checkout page on the order process, directly underneath the overview of the items in your shopping basket.
+Codul de reducere pentru un site premium sau un domeniu îl introduci în pagina de finalizare a comenzii, sub lista produselor din coș.
 
-**If I choose to upgrade my already paid package to a higher one before it expires, do I get a refund for the lost prepaid months?**
+**Dacă trec pe un pachet superior înainte să-mi expire cel plătit, primesc banii pe lunile rămase?**
 
-Yes, you will get a prorate discount to the value of any unused months left over in your previous website package. This discount will be listed on the checkout page in your shopping cart overview.
+Da, primești o reducere proporțională cu lunile nefolosite din pachetul anterior. Reducerea apare în coș, în pagina de finalizare a comenzii.
 
-**What are the differences between the website packages?**
+**Care sunt diferențele dintre pachete?**
 
-The main difference between the Free and premium packages, is that we do not display any banner advertising on the published premium websites. Aside from that, there are differences:
+Principala diferență dintre pachetul gratuit și cele premium e că pe site-urile premium publicate nu afișăm reclame. Pe lângă asta, pachetele diferă prin:
 
-- in the number of pages you can build
+- numărul de pagini pe care le poți crea;
+- spațiul web disponibil;
+- domeniul personalizat gratuit;
+- modulul de magazin online.
 
-- in the amount of web space available
+Comparația completă o găsești pe pagina de prețuri.
 
-- in getting a free personalized domain
+**Ce se întâmplă dacă nu îmi prelungesc domeniul?**
 
-- in the availability of an e-commerce shop module
+Dacă nu prelungești domeniul, acesta se șterge automat în ultima zi a perioadei plătite. Îl poți prelungi oricând, cel târziu cu o zi înainte să expire.
 
-You will find an easy-to-read comparison chart on our pricing page
+**Ce metode de plată sunt disponibile?**
 
-**What happens if I don't extend my domain subscription?**
+Depinde de țara în care ești:
 
-If you don't extend your domain subscription it will automatically be deleted on the last day of your prepaid subscription period. You can extend your subscription anytime up to 1 day before it expires.
+- **Visa și Mastercard** (pentru toată lumea);
+- **PayPal** (pentru toată lumea);
+- **transfer bancar** (țările cu moneda euro);
+- **Sofort Überweisung** (doar Germania).
 
-**What will happen to my free Website if I upgrade it to a paid package?**
+**Abonamentul se prelungește automat la sfârșitul perioadei plătite?**
 
-We recommend you to first build your website in the free package, and if the website builder meets or exceed your expectations then you can upgrade to a premium website package. Your entire website will be transfered automatically, so you don't need to build it again.
+Nu, abonamentul nu se prelungește automat. Îți amintim însă din timp, înainte să expire, să-l prelungești.
 
-**Which methods of payment are available?**
-
-There are different methods of payment available, depending on what country you are in:
-
-- **Visa and Mastercard**  (available for everyone)
-
-- **Paypal**  (available for everyone)
-
-- **Bank wire transfer**  (countries with EURO as currency)
-
-- **Sofort Überweisung**  (Germany only)
-
-**Will my subscription get extended automatically after the end of the prepaid period?**
-
-No, your subscription will not get extended automatically at the end of your prepaid subscription period. We will however, remind you well before any subscription expires, to extend it.
-
-We do this because we know how easy it is to forget to cancel an active subscription. Then all of a sudden you get a new invoice that you have to pay even though you haven't used the service for months. We don't like this way of doing business - that's why we don't have automatic subscription extensions.
+Facem așa pentru că știm cât de ușor uiți să anulezi un abonament activ, iar apoi primești o factură pentru un serviciu pe care nu l-ai mai folosit de luni de zile. Nu ne place acest mod de a face afaceri, de aceea nu avem prelungiri automate.

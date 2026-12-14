@@ -1,15 +1,16 @@
 ---
-title: "Copy"
-group: "Create a website"
+title: "Copiere"
+group: "Creează un site"
 weight: 31
 legacy: true
+translationKey: "editorul-clasic/copy"
 ---
-There are two ways to "**Copy** " an element, first select it and:
+Un element se poate copia (**Copy**) în două feluri. Selectează-l întâi, apoi:
 
-**1.**  Go to "**Edit** " **[1]**  ribbon, and click on "**Copy** " **[2]** .
+**1.** Deschide fila **Edit** **[1]** și apasă **Copy** **[2]**.
 
 ![Copy 1](legacy/iulv-1em5l488x73h-zrjkq.jpg)
 
-**2.**  Right-click the selected element and click on "**Copy** " **[3]** .
+**2.** Sau dă click dreapta pe element și alege **Copy** **[3]**.
 
 ![copy-object](legacy/iulv-3b7vmmkwlfrf-bqzkj.jpg)

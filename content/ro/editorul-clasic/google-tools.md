@@ -1,21 +1,22 @@
 ---
-title: "Google Tools"
-group: "Manage my website"
+title: "Instrumente Google"
+group: "Administrează site-ul"
 weight: 54
 legacy: true
+translationKey: "editorul-clasic/google-tools"
 ---
-The google tools are found on **SEO [1]**  ribbon, they are **Google Analytics [2]** , **Google Webmaster Tools [3]**  and **Google Sitemap [4]** .
+Instrumentele Google sunt în fila **SEO [1]**: **Google Analytics [2]**, **Google Webmaster Tools [3]** și **Google Sitemap [4]**.
 
 ![analytics-webmaster-und-sitemap](legacy/iulv-2s3dzrtyyu8y-nybew.jpg)
 
-If you click on **Google Analytics**  a window named **Google Analytics [1]**  will open. To setup your google analytics follow the steps in the screenshot below:
+Dacă apeși **Google Analytics**, se deschide fereastra **Google Analytics [1]**. Configurarea o faci urmând pașii din captura de mai jos:
 
 ![webmaster tool 1](legacy/iulv-1brnjs8y0ysj-kjaea.jpg)
 
-If you click on **Google Webmaster Tools**  a window named **Google Webmaster Tools [2]**  will open. To setup your google webmaster tools follow the steps in the screenshot below:
+Dacă apeși **Google Webmaster Tools**, se deschide fereastra **Google Webmaster Tools [2]**. Configurarea o faci urmând pașii din captura de mai jos:
 
 ![webmaster tool 2](legacy/iulv-1nsceb5lki77-rfpxh.jpg)
 
-If you click on **Google Sitemap**  a window named **Google Sitemap [3]**  will open. To setup your google sitemap follow the steps in the screenshot below:
+Dacă apeși **Google Sitemap**, se deschide fereastra **Google Sitemap [3]**. Configurarea o faci urmând pașii din captura de mai jos:
 
 ![webmaster tool 3](legacy/iulv-1ub5gbpu9x5v-uyma3.jpg)

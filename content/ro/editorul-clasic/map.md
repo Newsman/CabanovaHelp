@@ -1,13 +1,14 @@
 ---
-title: "Map"
-group: "Create a website"
+title: "Hartă"
+group: "Creează un site"
 weight: 25
 legacy: true
+translationKey: "editorul-clasic/map"
 ---
-You have the option to add a **Google Map**  on your website. To do that go to **Insert [1]**  ribbon and click on **Map [2]** .
+Poți adăuga o **hartă Google** pe site. Deschide fila **Insert [1]** și apasă **Map [2]**.
 
 ![Map](legacy/iulv-3vqw1u3nhxna-dtpkm.jpg)
 
-You can select a place to be **pined**  on the map by clicking on the **Map Settings [1]**  in the editing tool bar and entering the **address [2]**  of your **location** .
+Ca să marchezi un loc pe hartă, apasă **Map Settings [1]** în bara de editare și scrie **adresa [2]** locației.
 
 ![map settings](legacy/iulv-3y2cwa51ue1i-enyy7.jpg)

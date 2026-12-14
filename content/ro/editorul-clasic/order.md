@@ -1,11 +1,12 @@
 ---
-title: "Order"
-group: "Create a website"
+title: "Ordinea elementelor"
+group: "Creează un site"
 weight: 37
 legacy: true
+translationKey: "editorul-clasic/order"
 ---
-In **Edit [1]**  ribbon you have **Order [2]**  option. Order "**To Front** " **[3]**  will put your element the last on the page and it will be on top of every other element. Order "**To Back** " **[4]**  will move your element to first position witch will move your element under every other element. Order "**Step Up** " **[5]**  will move your element one position down in the "List of page elements" while order "**Step Down** " **[6]**  will move your element one position up.
+În fila **Edit [1]** găsești opțiunea **Order [2]**. **To Front** **[3]** aduce elementul deasupra tuturor celorlalte. **To Back** **[4]** îl trimite sub toate celelalte. **Step Up** **[5]** îl ridică o poziție, iar **Step Down** **[6]** îl coboară o poziție.
 
 ![Order](legacy/iulv-5ue1dmvjz73l-19xkw.jpg)
 
-**Note: Please remember that in the list of Page Content the elements on the buttom are the last ones added so they will be on top of the previous added elements.**
+**Notă: în lista elementelor paginii, elementele de la final sunt cele adăugate ultimele, deci apar deasupra celor adăugate înainte.**

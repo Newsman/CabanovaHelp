@@ -1,19 +1,20 @@
 ---
-title: "Edit my pages"
-group: "Create a website"
+title: "Adaugă și șterge pagini"
+group: "Creează un site"
 weight: 7
 legacy: true
+translationKey: "editorul-clasic/edit-my-pages"
 ---
-To add a page go to hamburer menu ( ) and click on "**Add a new page** "**[1]**  and select the **type of page [2]**  you want.
+Ca să adaugi o pagină, deschide meniul cu trei linii, apasă **Add a new page** **[1]** și alege **tipul paginii [2]**.
 
 ![image02](legacy/iulv-64v5y7d8wasr-z8z.jpg)
 
 ![add-page](legacy/iulv-3lzfxscpouk6-tyqk3.jpg)
 
-In order to create a childpage(subpage) under a specific page, select the **desired page [1]**  and click on "**Add Child Page** " **[2]** .
+Ca să creezi o subpagină sub o anumită pagină, alege **pagina [1]** și apasă **Add Child Page** **[2]**.
 
-![childpage](legacy/iulv-4yfi7wq5ocwv-n6p19.jpg)
+![child page](legacy/iulv-4yfi7wq5ocwv-n6p19.jpg)
 
-To **Remove**  a page or a childpage(subpage) **select [1]**  the unwanted page, go to options and select "**Delete Page** " **[2]** .
+Ca să ștergi o pagină sau o subpagină, **selecteaz-o [1]**, deschide opțiunile și alege **Delete Page** **[2]**.
 
 ![deletepage](legacy/iulv-53g8vmpnsuhr-hrjl0.jpg)

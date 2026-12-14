@@ -1,9 +1,10 @@
 ---
-title: "Undo, Redo"
-group: "Create a website"
+title: "Anulează și refă"
+group: "Creează un site"
 weight: 36
 legacy: true
+translationKey: "editorul-clasic/undo-redo"
 ---
-In the **Edit [1]**  ribbon there are the **Undo [2]**  and **Redo [3]**  buttons, they are also permanent in the editing tool bar: the **undo**  is an **arrow to left [4]**  and **redo**  is the **arrow to right [5]** . The **Undo**  button will move back an action and the **Redo**  button will restore your "**Undo** " actions.
+În fila **Edit [1]** găsești butoanele **Undo [2]** și **Redo [3]**. Sunt mereu și în bara de editare: **Undo** e **săgeata spre stânga [4]**, iar **Redo** e **săgeata spre dreapta [5]**. **Undo** anulează ultima acțiune, iar **Redo** reface ce ai anulat.
 
 ![redo-undo](legacy/iulv-22kn2ge44fk0-7en87.jpg)

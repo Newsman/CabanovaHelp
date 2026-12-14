@@ -1,11 +1,12 @@
 ---
-title: "Download Link"
-group: "Create a website"
+title: "Link de descărcare"
+group: "Creează un site"
 weight: 48
 legacy: true
+translationKey: "editorul-clasic/download-link"
 ---
-You can have a **download link**  where to upload your files for other people to see and/or download. To do that select the element you want to link, click on the **link icon [1]** , select **Download Link [2]** , select what **the link will do [3]**  (start the download when someone clicks on it or open the file in new window). You can add **Protected Downloads [4]**  (remember if you want to have a protected file you must select Protected Downloads when you add a file). To add a file click on **Add File [5]** , you can **Delete File [6]**  if you no longer need it and you can **Open File [7]**  to see it.
+Poți pune un **link de descărcare** către fișiere pe care alții să le vadă sau să le descarce. Selectează elementul, apasă **iconița de link [1]**, alege **Download Link [2]** și alege **ce face linkul [3]**: pornește descărcarea la click sau deschide fișierul într-o fereastră nouă. Poți folosi **Protected Downloads [4]** (dacă vrei un fișier protejat, alege Protected Downloads când îl adaugi). Adaugi un fișier cu **Add File [5]**, îl ștergi cu **Delete File [6]** și îl deschizi cu **Open File [7]**.
 
 ![download-link](legacy/iulv-5mqzyfwwthx0-7gcps.jpg)
 
-**Note:**  The files will be uploaded on the site, so you can acces them from any element with **Download Link** .
+**Notă:** fișierele se încarcă în site, așa că le poți folosi din orice element cu **Download Link**.

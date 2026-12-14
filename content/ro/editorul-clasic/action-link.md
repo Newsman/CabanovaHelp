@@ -1,33 +1,34 @@
 ---
-title: "Action Link"
-group: "Create a website"
+title: "Link de acțiune"
+group: "Creează un site"
 weight: 49
 legacy: true
+translationKey: "editorul-clasic/action-link"
 ---
-You can make your element do certain action when you click on them. To do that select the element you want, click on **link icon [1]** , select **Action [2]**  and select from the **dropdown [3]**  the action you want.
+Poți face ca un element să declanșeze o acțiune când se dă click pe el. Selectează elementul, apasă **iconița de link [1]**, alege **Action [2]** și alege acțiunea dorită din **lista [3]**.
 
 ![action-link](legacy/iulv-4styx3f66r0m-cftff.jpg)
 
-The available actions are:
+Acțiunile disponibile:
 
-**Switch to mobile version -**  this will switch your site to the mobile version of the site (you must have the mobile version already created on your site).
+**Switch to mobile version** – trece site-ul pe versiunea de mobil (versiunea de mobil trebuie să fie deja creată).
 
-**Call Phone -**  you can insert a **phone number [1]**  and make calls by clicking on the linked element.
+**Call Phone** – introduci un **număr de telefon [1]**, iar vizitatorul sună la el când dă click pe element.
 
 ![call phone](legacy/iulv-rmpny6dhvcj-vvtuu.jpg)
 
-**Submit Form -**  this will submit your form.
+**Submit Form** – trimite formularul.
 
-**Scroll to element -**  you can link an element to scroll your page to a desired element (mostly used to go back to top on long pages). To do that select the element you want to **scroll to [2]** .
+**Scroll to element** – pagina derulează până la elementul ales (folosit mai ales pentru „înapoi sus” pe paginile lungi). Alege elementul la care să **deruleze [2]**.
 
 ![scroll to element](legacy/iulv-udzsgfi5fxv-2i2sf.jpg)
 
-**Show/Hide elements -**  you can show or hide elements. When you select this option you have **two lists [3]**  Elements to hide and Elements to show. All elements are visible by default.
+**Show/Hide elements** – afișează sau ascunde elemente. Ai **două liste [3]**: elementele de ascuns și elementele de afișat. Implicit, toate elementele sunt vizibile.
 
 ![showhide elements](legacy/iulv-11dpgzwj8b8z-qx2bh.jpg)
 
-**JavaScript action -**  you can insert your JavaScript in the **text field [4]**  and it will execute when you click on the element linked.
+**JavaScript action** – scrii codul JavaScript în **câmpul de text [4]**, iar el rulează când se dă click pe element.
 
 ![java script action](legacy/iulv-165mvokdkjqr-whmxk.jpg)
 
-**Switch state -**  you can switch from a state to another.
+**Switch state** – trece de la o stare la alta.

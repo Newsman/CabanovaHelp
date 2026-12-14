@@ -1,13 +1,14 @@
 ---
-title: "Rename your pages"
-group: "Create a website"
+title: "Redenumește paginile"
+group: "Creează un site"
 weight: 9
 legacy: true
+translationKey: "editorul-clasic/rename-your-pages"
 ---
-You can rename your page in 2 ways. Go to **page option [1]**  and select **Rename page [2]** .
+O pagină se poate redenumi în 2 feluri. Deschide **opțiunile paginii [1]** și alege **Rename page [2]**.
 
 ![rename-page](legacy/iulv-omqjjerbabk-9b9w6.jpg)
 
-Or just double click on the page you want to rename.
+Sau dă dublu click pe pagina pe care vrei s-o redenumești.
 
 ![2click](legacy/iulv-43ne4agdyl54-bpc9d.jpg)

@@ -1,13 +1,14 @@
 ---
-title: "Page password"
-group: "Create a website"
+title: "Parolă pe pagină"
+group: "Creează un site"
 weight: 43
 legacy: true
+translationKey: "editorul-clasic/page-password"
 ---
-In the **Page**  ribbon **[1]**  you can find **Page password [2]** .
+În fila **Page [1]** găsești **Page password [2]**.
 
 ![page-password](legacy/iulv-1nev4lbmhrm1-9dajo.jpg)
 
-If you click on it a window named **Page password**  will open. You can put a password on your page if you want only certain people to see that page.
+Dacă o apeși, se deschide fereastra **Page password**. Pui o parolă pe pagină când vrei ca doar anumite persoane s-o vadă.
 
 ![choose password](legacy/iulv-7c5dyfxi39r9-1mxk8.jpg)

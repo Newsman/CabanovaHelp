@@ -1,10 +1,11 @@
 ---
-title: "Move up/down element"
-group: "Website Mobile Version"
+title: "Mută elementele în sus sau în jos"
+group: "Versiunea de mobil"
 weight: 60
 legacy: true
+translationKey: "editorul-clasic/move-up-down-element"
 ---
-Once you have inserted more elements you can arrange them by moving them individualy up or down to make your site look as you like. To do that select the element you want to move and click on one of these icons ( ) or ( ) to move your element **up [1]**  or **down [2]** .
+Când ai mai multe elemente, le poți aranja mutându-le pe rând în sus sau în jos. Selectează elementul și apasă săgeata **în sus [1]** sau **în jos [2]**.
 
 ![move element up](legacy/iulv-6ggij6yjmw30-li2qa.jpg)
 

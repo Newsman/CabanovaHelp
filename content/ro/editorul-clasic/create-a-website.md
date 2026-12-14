@@ -1,283 +1,269 @@
 ---
-title: "Create a website"
-group: "Create a website"
+title: "Creează un site"
+group: "Creează un site"
 weight: 1
 legacy: true
+translationKey: "editorul-clasic/create-a-website"
 ---
-**Introduction to Cabanova Touch**
-
 ![image06](legacy/iulv-3cf6l7sqw32d-4t7jn.jpg)
 
-Welcome to the brand new Cabanova Touch website editor. This document lists all the features available, and where you can find them.
+Bun venit în editorul Cabanova Touch. Aici găsești toate funcțiile disponibile și locul fiecăreia în editor.
 
-Have fun building your website!
+Spor la construit site-ul!
 
-[Basic Editor Layout](javascript:CB5.action_scroll("iulv-8kofdanedr-3nf8s")) [File menu](javascript:CB5.action_scroll("iulv-8koffpucli-ld7nt")) [Edit menu](javascript:CB5.action_scroll("iulv-8kofhbjky5-8wi1r")) [Template menu](javascript:CB5.action_scroll("iulv-8kofjrnohi-vyfdq")) [Insert menu](javascript:CB5.action_scroll("iulv-8kofkyovb7-3qr6o")) [Page menu](javascript:CB5.action_scroll("iulv-8kofmpxtq0-hby7")) [SEO menu](javascript:CB5.action_scroll("iulv-8kofnxo1wt-acr4g"))
-
-[View menu](javascript:CB5.action_scroll("iulv-8kofo19ctrx-1hxwb")) [Mobile menu](javascript:CB5.action_scroll("iulv-8kofqek56e-kcio0")) [Page Manager](javascript:CB5.action_scroll("iulv-8kofx16lxvz-zggch"))
-
-**Basic Editor Layout**
+## Structura editorului
 
 ![image05](legacy/iulv-42apzmr8yaw-qfd61.jpg)
 
-**The website editor has four areas:**
+**Editorul are patru zone:**
 
-- Main menu
+- Meniul principal
+- Bara de formatare
+- Managerul de pagini
+- Vizualizarea site-ului
 
-- Format bar
+### Meniul principal
 
-- Pages manager
+Aici găsești majoritatea funcțiilor editorului. Detaliile sunt în paginile următoare.
 
-- Website view
+### Bara de formatare
 
-**Main menu**
+Fiecare element are opțiuni și setări proprii. Selectează un element și le găsești în bara de formatare.
 
-This is the area where you will find most of the features available in the website builder. You will find more details in the following pages.
+### Managerul de pagini
 
-**Format bar**
+Aici administrezi structura site-ului: muți, duplici, redenumești pagini și altele.
 
-Every element has individual options and customization settings. Select any element, and you will find the controls for these options and settings in the format bar.
+### Vizualizarea site-ului
 
-**Pages manager**
+Este zona de editare WYSIWYG („ce vezi e ce obții”), cu tragere și plasare. Aici selectezi, editezi, muți și redimensionezi toate elementele site-ului.
 
-Here you can manage your website structure and move, duplicate, rename pages and more.
-
-**Website view**
-
-This is the WYSIWYG (what you see is what you get) drag and drop editing environment. You can select, edit, move, scale (and much more) all the elements in your website here.
-
-**File menu**
+## Meniul File
 
 ![image11](legacy/iulv-70oauxsjvp0k-un9tg.jpg)
 
-**Save draft**
+### Save draft
 
-Saves your website, but does not publish it online. This is useful when you are in the process of making changes, but are not ready to publish them online yet.
+Salvează site-ul fără să-l publice. E util când lucrezi la modificări pe care nu vrei încă să le publici.
 
-**Publish online**
+### Publish online
 
-Saves your website, and publishes the changes directly online on your webspace and or domain.
+Salvează site-ul și publică modificările direct online, pe spațiul web și pe domeniul tău.
 
-**Download all my files**
+### Download all my files
 
-Saves a backup of all the files you uploaded into your website, for example images and PDF downloads.
+Descarcă o copie a tuturor fișierelor încărcate în site, de exemplu imagini și PDF-uri.
 
-**Export site / Import site**
+### Export site / Import site
 
-Saves a backup copy of your website in the Cabanova format, on your local computer. “Export” saves a copy on your device, and “Import” lets you load it back into Cabanova, replacing the current website you have.
+„Export” salvează pe calculatorul tău o copie a site-ului în formatul Cabanova. „Import” o încarcă înapoi în Cabanova și înlocuiește site-ul actual.
 
-**Collaborate**
+### Collaborate
 
-Feature is currently not active.
+Funcția nu este activă momentan.
 
-**Close editor / Logout**
+### Close editor / Logout
 
-Choosing “Close editor” will take you back to the “My Cabanova” dashboard, while “Logout” will log you out of your account completely.
+„Close editor” te duce înapoi în panoul „My Cabanova”, iar „Logout” te deconectează complet din cont.
 
-**Edit menu**
+## Meniul Edit
 
 ![image04](legacy/iulv-6uceac6nw2m1-ucwy9.jpg)
 
-**Undo / Redo**
+### Undo / Redo
 
-No matter what you do, you can always undo it in in case you change your mind. The number of steps you can undo is unlimited from the time you load the editor until you close the editor again.
+Orice faci poți anula, dacă te răzgândești. Numărul de pași pe care îi poți anula e nelimitat, de când deschizi editorul până îl închizi.
 
-**Delete, Cut, copy, paste**
+### Delete, Cut, Copy, Paste
 
-Basic editing options for any element
+Opțiunile de bază de editare, pentru orice element.
 
-**Duplicate**
+### Duplicate
 
-Copies and pastes the currently selected element.
+Copiază și lipește elementul selectat.
 
-**Select all**
+### Select all
 
-When editing pages: Selects all the elements on your page, excluding the elements in your template.
+Când editezi pagini: selectează toate elementele de pe pagină, fără cele din șablon.
 
-When editing template: Selects all the items in your template
+Când editezi șablonul: selectează toate elementele din șablon.
 
-**Deselect**
+### Deselect
 
-Deselects and elements you have currently selected.
+Anulează selecția curentă.
 
-**Order**
+### Order
 
-Move elements to the front or back, or move them one step at a time.
+Mută elementele în față sau în spate, dintr-odată sau câte un pas.
 
-**Template menu**
+## Meniul Template
 
 ![image08](legacy/iulv-d6vr5e5k8ge-wce8c.jpg)
 
-**Edit template**
+### Edit template
 
-This starts the template editing mode. Any changes you make will be visible on every page.
+Pornește modul de editare a șablonului. Orice modificare se vede pe toate paginile.
 
-**Change template**
+### Change template
 
-You can choose a new template from the library at any time. Doing so will replace your current template completely, but will not affect any of the content in your individual pages.
+Poți alege oricând un șablon nou din bibliotecă. Șablonul actual se înlocuiește complet, dar conținutul paginilor rămâne neschimbat.
 
-**Choose template color**
+### Choose template color
 
-here you will find various color schemes for your selected template.
+Aici găsești mai multe combinații de culori pentru șablonul ales.
 
-**Add predefined pages**
+### Add predefined pages
 
-Every template comes with a number of pages containing predefined content. You can add these pages to your website.
+Fiecare șablon vine cu pagini cu conținut predefinit, pe care le poți adăuga în site.
 
-**Favicon**
+### Favicon
 
-This is the little icon that appears in the browser tab when someone visits your website. You can upload a JPG or PNG file here to set it as your favicon.
+Este iconița mică din fila browserului. Poți încărca un fișier JPG sau PNG ca favicon.
 
-**Insert menu**
+## Meniul Insert
 
 ![image01](legacy/iulv-2j0cm2sabat6-lfyfy.jpg)
 
-This is the menu where you can find all the elements available for you to add to your template and pages.
+Aici găsești toate elementele pe care le poți adăuga în șablon și în pagini.
 
-**Generic**
+### Generic
 
-Text, image, button, table
+Text, imagine, buton, tabel.
 
-**Media**
+### Media
 
-Gallery, video, sound
+Galerie, video, sunet.
 
-**Social media**
+### Social media
 
-Facebook, Twitter, Google+
+Facebook, Twitter, Google+.
 
-**Forms**
+### Forms
 
-Predefined forms, e.g. basic and advanced contact forms
+Formulare predefinite, de exemplu formulare de contact simple și avansate.
 
-Individual form elements: Single line field, multiline field, date, check box, radio button, dropdown menu, file upload, submit button.
+Elemente de formular: câmp pe un rând, câmp pe mai multe rânduri, dată, căsuță de bifat, buton radio, listă derulantă, încărcare de fișier, buton de trimitere.
 
-**Shapes**
+### Shapes
 
-Circle, rectangle, rounded rectangle, polygon, star, wedge, gear
+Cerc, dreptunghi, dreptunghi rotunjit, poligon, stea, sector de cerc, roată dințată.
 
-**More elements**
+### More elements
 
-Poll guestbook, counter, navigation, Google map, custom HTML, external content, search.
+Sondaj, carte de oaspeți, contor, navigare, hartă Google, HTML personalizat, conținut extern, căutare.
 
-**Page menu**
+## Meniul Page
 
 ![image03](legacy/iulv-7b8v52oagb21-j3lq9.jpg)
 
-**List page content**
+### List page content
 
-Opens a list with all the elements you have on your page.
+Deschide lista tuturor elementelor de pe pagină.
 
-**Page background**
+### Page background
 
-This is the background behind your website. When editing your template, the background you set will be visible on all your pages by default. You can also set a different background for any selected page.
+Fundalul din spatele site-ului. Când editezi șablonul, fundalul ales apare implicit pe toate paginile. Poți seta și un fundal diferit pentru o anumită pagină.
 
-As a background you can set a solid color, gradient or upload an image.
+Ca fundal poți folosi o culoare, un gradient sau o imagine.
 
-**Page HTML**
+### Page HTML
 
-Use this feature to insert custom HTML source code above or below your currently selected page.
+Inserezi cod HTML personalizat deasupra sau dedesubtul paginii selectate.
 
-**Hide this page in navigation**
+### Hide this page in navigation
 
-You can create pages that are not listed in your website navigation.
+Poți crea pagini care nu apar în meniul de navigare al site-ului.
 
-**Hide navigation on this page**
+### Hide navigation on this page
 
-You can use this option to remove the navigation element from your currently selected page.
+Elimină meniul de navigare de pe pagina selectată.
 
-**Page password**
+### Page password
 
-You can password-protect a page here.
+Pui o parolă pe pagină.
 
-**SEO menu**
+## Meniul SEO
 
 ![image07](legacy/iulv-51yci9tpzfjj-31h12.jpg)
 
-**Page metadata**
+### Page metadata
 
-Set page titles, descriptions and keywords here.
+Setezi titlul, descrierea și cuvintele cheie ale paginilor.
 
-**Page images**
+### Page images
 
-Set alt-texts for the images on your pages.
+Setezi textele alternative (alt) pentru imaginile de pe pagini.
 
-**Google analytics**
+### Google analytics
 
-Connect your website with your Google analytics account.
+Conectezi site-ul la contul tău Google Analytics.
 
-**Google webmaster tools**
+### Google webmaster tools
 
-Connect your website with your Google Webmaster Tools account.
+Conectezi site-ul la contul tău Google Webmaster Tools.
 
-**Google sitemap**
+### Google sitemap
 
-Here you will find the URL of a sitemap that Cabanova created for your website. You need this when setting up your Google Webmaster Tools.
+Aici găsești adresa hărții site-ului (sitemap) creată de Cabanova. Îți trebuie când configurezi Google Webmaster Tools.
 
-**Robots**
+### Robots
 
-Here you can upload a robots.txt file. This file informs search engines about the pages you don’t want to be indexed.
+Încarci un fișier robots.txt, care le spune motoarelor de căutare ce pagini nu vrei să fie indexate.
 
-**View menu**
+## Meniul View
 
 ![image00](legacy/iulv-40d1duol9hpq-qsigy.jpg)
 
-**View draft site**
+### View draft site
 
-View the last saved draft version of your website.
+Vezi ultima variantă salvată (ciornă) a site-ului.
 
-**View published sites**
+### View published sites
 
-View your published website live online.
+Vezi site-ul publicat, online.
 
-**Selection info**
+### Selection info
 
-Displays information about the currently selected element.
+Afișează informații despre elementul selectat.
 
-**Zoom 50 - 110%**
+### Zoom 50 - 110%
 
-If you load the editor on mobile devices with small screens, you can zoom in the editor menus.
+Dacă deschizi editorul pe un dispozitiv cu ecran mic, poți mări meniurile editorului.
 
-**Enter full screen**
+### Enter full screen
 
-To maximize your screen real estate, you can take the website editor fullscreen.
+Pune editorul pe tot ecranul, ca să ai mai mult spațiu de lucru.
 
-**Translation**
+### Translation
 
-This is where the various language versions are managed. This feature is not available for regular end-users.
+Aici se administrează versiunile în alte limbi. Funcția nu e disponibilă pentru utilizatorii obișnuiți.
 
-**Mobile menu**
+## Meniul Mobile
 
 ![image10](legacy/iulv-34tqy1wz1lr5-j0lyg.jpg)
 
-**Mobile panel**
+### Mobile panel
 
-Here you can manage the responsive design mobile version of your website. When people visiting your published website are using a mobile device with a small screen, they will see this one-column optimized version. You can set the general style of your mobile version, and choose which elements from your regular website you want to have displayed in your mobile pages.
+Aici administrezi versiunea de mobil a site-ului. Vizitatorii care intră de pe un telefon cu ecran mic văd această versiune optimizată, pe o singură coloană. Setezi stilul general al versiunii de mobil și alegi ce elemente din site apar pe paginile de mobil.
 
-Whenever you add new elements in your website, be sure to open the Mobile Panel and add them to your mobile version also.
+Când adaugi elemente noi în site, deschide Mobile Panel și adaugă-le și în versiunea de mobil.
 
-**Pages Manager**
+## Managerul de pagini
 
 ![image09](legacy/iulv-5yuredjw1hgr-7ys1a.jpg)
 
-This is where you manage the pages in your website.
+Aici administrezi paginile site-ului.
 
-To open the pages manager, hit the grey hamburger menu ( ) at the top left of the page.
+Ca să-l deschizi, apasă meniul gri cu trei linii din stânga sus.
 
-**You can do the following to your pages:**
+**Ce poți face cu paginile:**
 
-- Add a new page
-
-- Duplicate
-
-- Delete
-
-- Link
-
-- Move
-
-- Rename
-
-- Hide page in navigation
+- adaugi o pagină nouă;
+- duplici;
+- ștergi;
+- legi (link);
+- muți;
+- redenumești;
+- ascunzi pagina din navigare.
 
 ![image02](legacy/iulv-64v5y7d8wasr-z8z.jpg)

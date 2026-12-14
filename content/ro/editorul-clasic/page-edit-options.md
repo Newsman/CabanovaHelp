@@ -1,9 +1,10 @@
 ---
-title: "Page Edit Options"
-group: "Create a website"
+title: "Lista elementelor de pe pagină"
+group: "Creează un site"
 weight: 39
 legacy: true
+translationKey: "editorul-clasic/page-edit-options"
 ---
-In the **Page**  ribbon **[1]**  you can find **List page content [2]** . If you click on it it will open a window name **Page content [3]**  and here you have a list with all the elements in your page.
+În fila **Page [1]** găsești **List page content [2]**. Dacă o apeși, se deschide fereastra **Page content [3]**, cu lista tuturor elementelor de pe pagină.
 
 ![listpage](legacy/iulv-4ya4ofvjdni3-xxlxh.jpg)

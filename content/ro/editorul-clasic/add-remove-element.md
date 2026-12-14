@@ -1,16 +1,17 @@
 ---
-title: "Add/Remove element"
-group: "Website Mobile Version"
+title: "Adaugă sau elimină un element"
+group: "Versiunea de mobil"
 weight: 59
 legacy: true
+translationKey: "editorul-clasic/add-remove-element"
 ---
 ![mobile icon](legacy/iulv-43fen676ad56-hcxmf.jpg)
 
-When you have the **Mobile Panel** open, click on an element and this icon ( ) will appear in bottom right of it, next click on that **icon [1]**  and the element will apear in the Mobile Panel.
+Cu **Mobile Panel** deschis, dă click pe un element: în colțul din dreapta jos apare iconița de mai sus. Apasă **iconița [1]**, iar elementul apare în Mobile Panel.
 
 ![mobile-version-add-remove-element](legacy/iulv-416upyrpcb13-a01rf.jpg)
 
-To remove an element, left click on it on Moblie Panel and pres the ( ) **icon [2]** .
+Ca să elimini un element, dă click pe el în Mobile Panel și apasă **iconița [2]** de mai jos.
 
 ![redx](legacy/iulv-3qp7d2bncph7-ior9t.jpg)
 

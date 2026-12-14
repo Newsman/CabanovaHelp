@@ -1,15 +1,16 @@
 ---
-title: "Duplicate your page/s"
-group: "Create a website"
+title: "Duplică pagini"
+group: "Creează un site"
 weight: 12
 legacy: true
+translationKey: "editorul-clasic/duplicate-your-page-s"
 ---
-This tool is useful when you want to keep the structure of certain pages of your site.
+E util când vrei să păstrezi structura unor pagini din site.
 
-To **Duplicate**  a page, go to **page options [1]**  select the page you want to copy and select "**Duplicate Page** " **[2]** .
+Ca să duplici o pagină, deschide **opțiunile paginii [1]**, alege pagina și apasă **Duplicate Page** **[2]**.
 
 ![dupli](legacy/iulv-2xd8w49c7y0n-tsjgj.jpg)
 
-Another page with the same content will apear on your site, it will have the same name as the original plus the word "**Copy** " **[3]**  next to it.
+În site apare o pagină nouă cu același conținut și același nume ca originalul, urmat de cuvântul **Copy** **[3]**.
 
 ![dupli copy](legacy/iulv-4hbgs0ii9an3-vd4qp.jpg)

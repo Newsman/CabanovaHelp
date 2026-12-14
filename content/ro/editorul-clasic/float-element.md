@@ -1,9 +1,10 @@
 ---
-title: "Float element"
-group: "Website Mobile Version"
+title: "Aliniază un element la stânga sau la dreapta"
+group: "Versiunea de mobil"
 weight: 62
 legacy: true
+translationKey: "editorul-clasic/float-element"
 ---
-In the **Mobile Panel**  you have the option to **Float**  an element to **left**  or **right** . To do that click on **Float icon [1]**  and click on **Float element to the left [2]**  or **Float element to the right [3]** , you can also remove the floating by clicking on **Remove float [4]** . Here is an example of a **floated image [5]**  to the left.
+În **Mobile Panel** poți alinia un element la **stânga** sau la **dreapta** (**Float**). Apasă **iconița Float [1]** și alege **Float element to the left [2]** sau **Float element to the right [3]**. Alinierea o anulezi cu **Remove float [4]**. Mai jos e un exemplu de **imagine aliniată [5]** la stânga.
 
 ![mobile-version-float-element](legacy/iulv-nt99asq47tm-e45xz.jpg)

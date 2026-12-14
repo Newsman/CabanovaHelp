@@ -1,11 +1,12 @@
 ---
-title: "Counter"
-group: "Create a website"
+title: "Contor de vizitatori"
+group: "Creează un site"
 weight: 23
 legacy: true
+translationKey: "editorul-clasic/counter"
 ---
-This will help you keep track of how many **visitors**  you site have.
+Contorul îți arată câți **vizitatori** are site-ul.
 
-There are **2 designs**  for counters. Both can have any number of digits and you can change the current value from the **editing tool bar** .
+Există **două modele** de contor. Amândouă pot avea oricâte cifre, iar valoarea curentă o schimbi din **bara de editare**.
 
 ![counters](legacy/iulv-3astn5l9pgdn-wcn3i.jpg)

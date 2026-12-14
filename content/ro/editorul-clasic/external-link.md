@@ -1,9 +1,10 @@
 ---
-title: "External Link"
-group: "Create a website"
+title: "Link extern"
+group: "Creează un site"
 weight: 45
 legacy: true
+translationKey: "editorul-clasic/external-link"
 ---
-To insert an **External Link** , select the element you want to link, click on the **link icon [1]** , select **External Link [2]** , insert your link in **Location (URL) [3]**  and choose how will the**link open [4]** , in the same window or in a new one.
+Ca să adaugi un **link extern**, selectează elementul, apasă **iconița de link [1]**, alege **External Link [2]**, scrie adresa în **Location (URL) [3]** și alege cum **se deschide linkul [4]**: în aceeași fereastră sau în una nouă.
 
 ![external-link](legacy/iulv-7b9cid1y13gq-dfm9g.jpg)

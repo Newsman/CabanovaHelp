@@ -1,13 +1,14 @@
 ---
-title: "Robots"
-group: "Manage my website"
+title: "Fișierul robots.txt"
+group: "Administrează site-ul"
 weight: 55
 legacy: true
+translationKey: "editorul-clasic/robots"
 ---
-In the **SEO [1]**  ribbon you have **Robots [2]** . "**Robots** " or "**crawlers** " are the names for what search engine uses to find information about your page, the **robots.txt**  file will help search engines find content on your site easier, or will tell them not to look at some parts of your site if you so choose.
+În fila **SEO [1]** găsești **Robots [2]**. „Roboții” sau „crawlerele” sunt programele cu care motoarele de căutare citesc paginile. Fișierul **robots.txt** le ajută să găsească mai ușor conținutul site-ului sau le spune ce părți ale site-ului să nu citească, dacă vrei asta.
 
 ![robots](legacy/iulv-o7lpzcvho8c-iaqy2.jpg)
 
-If you click on **Robots** , a window name **Robots [3]**  will open. Here you can **Upload [4]** , **Remove [5]**  or **Download [6]**  your robots.txt file. You can aslo see the **content [7]**  of your file.
+Dacă apeși **Robots**, se deschide fereastra **Robots [3]**. Aici poți **încărca [4]**, **șterge [5]** sau **descărca [6]** fișierul robots.txt și îi vezi **conținutul [7]**.
 
 ![robots](legacy/iulv-8on583drpkl-rg4hp.jpg)

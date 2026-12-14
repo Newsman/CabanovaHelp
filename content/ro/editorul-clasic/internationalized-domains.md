@@ -1,37 +1,38 @@
 ---
-title: "Internationalized Domains"
-group: "Domains and emails"
+title: "Domenii cu diacritice (IDN)"
+group: "Domenii și email"
 weight: 68
 legacy: true
+translationKey: "editorul-clasic/internationalized-domains"
 ---
-An **internationalized domain name (IDN)**  is an Internet domain name that contains at least one character that is in a language-specific alphabet, e.g. umlauts. At Cabanova we allow the registration of domains with characters "ü", "ö" and "ä" (umlauts) from the German alphabet.
+Un **nume de domeniu internaționalizat (IDN)** conține cel puțin un caracter dintr-un alfabet specific unei limbi, de exemplu umlauturi. La Cabanova poți înregistra domenii cu caracterele „ü”, „ö” și „ä” (umlauturi) din alfabetul german.
 
-**Not all applications such as browsers and email clients are able to deal with domains that contain umlauts properly.**
+**Nu toate aplicațiile, cum ar fi browserele și programele de email, lucrează corect cu domeniile care conțin umlauturi.**
 
-For example, some email clients will not be able to send/receive emails to/from accounts that contain language-specific characters. Some older browsers may not be able to display websites with domain names containing umlauts.
+De exemplu, unele programe de email nu pot trimite sau primi mesaje la adrese cu caractere specifice unei limbi. Unele browsere mai vechi nu pot afișa site-uri cu umlauturi în nume.
 
-We recommend you to only use an internationalized domain as a secondary domain that redirects to your priimary domain, and to use a standard domain name as your primary domain.
+Îți recomandăm să folosești domeniul internaționalizat doar ca domeniu secundar, care trimite la domeniul principal, iar ca domeniu principal să folosești un nume standard.
 
-**Example:**
+**Exemplu:**
 
-Set **buecher.de**  as primary domain
+Setează **buecher.de** ca domeniu principal.
 
-Set **bücher.de**  to redirect to the primary domain
+Setează **bücher.de** să trimită la domeniul principal.
 
-Check out our article [**how to set up your primary domain**](../primary-domain/).
+Vezi și [**cum setezi domeniul principal**](../primary-domain/).
 
-**Here are some technical details**
+**Câteva detalii tehnice**
 
-The standard way domain names are encoded is in ASCII, the "American Standard Code for Information Interchange". Special characters such as umlauts are not used in the english language, so they are also not a part of the ASCII format. This would normally mean that domains cannot contain special characters. To solve this problem there is a standard called IDN, or "Internationalizing Domain names". IDN works by translating domain names that don't conform to the ASCII standard, into "ACE-Strings", which can in turn be interpreted in ASCII.
+Numele de domenii se codifică standard în ASCII („American Standard Code for Information Interchange”). Caracterele speciale, cum ar fi umlauturile, nu se folosesc în engleză, deci nu fac parte din ASCII. Asta ar însemna că domeniile nu pot conține caractere speciale. Problema o rezolvă standardul IDN („Internationalizing Domain Names”): domeniile care nu respectă standardul ASCII sunt transformate în „șiruri ACE”, care pot fi interpretate în ASCII.
 
-**Consequences:**
+**Consecințe:**
 
-The domain name and the entry in the DNS are two different things with IDN.
+La IDN, numele domeniului și înregistrarea din DNS sunt două lucruri diferite.
 
-**bücher.de**  is the domain name,
+**bücher.de** este numele domeniului,
 
-**xn--bcher-kva.de**  is the ACE string, and it is this string that is entered in the DNS.
+**xn--bcher-kva.de** este șirul ACE, iar acesta e trecut în DNS.
 
-For technical reasons, the character string that has been processed by the algorithm is several characters longer than the domain name itself. The domain name `www.buecher.ch` is seven characters long. The corresponding ACE string, however, is 13 characters long. IDN domains can be up to 63 characters long.
+Din motive tehnice, șirul rezultat e cu câteva caractere mai lung decât numele domeniului. Numele `www.buecher.ch` are șapte caractere, dar șirul ACE corespunzător are 13. Domeniile IDN pot avea cel mult 63 de caractere.
 
-Cabanova does not guarantee that internationalized domain names (IDN) are suitable for use in conjuntion with programs such as browsers and email applications and does not accept any liability in this respect.
+Cabanova nu garantează că domeniile IDN funcționează corect cu programe precum browserele și aplicațiile de email și nu își asumă nicio răspundere în această privință.

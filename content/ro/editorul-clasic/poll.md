@@ -1,16 +1,17 @@
 ---
-title: "Poll"
-group: "Create a website"
+title: "Sondaj"
+group: "Creează un site"
 weight: 21
 legacy: true
+translationKey: "editorul-clasic/poll"
 ---
-You can create a **Poll**  to ask people their opinion about anything you want. To add a poll go to **Insert [1]**  ribbon and select **Poll [2]** .
+Cu un **sondaj** (Poll) îi întrebi pe vizitatori ce părere au despre orice vrei. Ca să-l adaugi, deschide fila **Insert [1]** și alege **Poll [2]**.
 
-You can add multiple polls each with it's own question and answers.
+Poți adăuga mai multe sondaje, fiecare cu întrebarea și răspunsurile lui.
 
 ![poll insert](legacy/iulv-64mhntk43sp7-b763u.jpg)
 
-In the **Poll Settings**  menu, you can edit your **question [1]**  and **answers [2]** . There is no limit for how many answers you can have but it's recommended to keep it short and accurate.
+În meniul **Poll Settings** editezi **întrebarea [1]** și **răspunsurile [2]**. Nu există limită de răspunsuri, dar e bine să rămână puține și clare.
 
 ![Poll settings](legacy/iulv-6cldv6kksuh1-oel3u.jpg)
 
