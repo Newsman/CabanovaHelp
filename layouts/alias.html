@@ -1,0 +1,7 @@
+{{- $target := .Permalink -}}
+<!doctype html><html lang="{{ site.Language.Lang }}"><head><title>{{ $target }}</title><link rel="canonical" href="{{ $target }}"><meta charset="utf-8"><meta name="robots" content="noindex">
+{{- if and .Page .Page.IsHome (eq .Page.Language.Lang "ro") }}
+{{- /* Rădăcina help.cabanova.com: trimite vizitatorul la help-ul în limba browserului (ro dacă o are printre limbi, altfel prima limbă disponibilă, altfel en). */ -}}
+<script>(function(){var A=["ro","en","de","fr","pt"],n=navigator.languages||[navigator.language||""],c=[];for(var i=0;i<n.length;i++)c.push(String(n[i]).slice(0,2).toLowerCase());var t=c.indexOf("ro")>-1?"ro":"en";for(i=0;i<c.length;i++)if(A.indexOf(c[i])>-1){if(c.indexOf("ro")<0)t=c[i];break}location.replace({{ strings.TrimSuffix "ro/" $target }}+t+"/"+location.search+location.hash)})()</script>
+{{- end }}
+<meta http-equiv="refresh" content="0; url={{ $target }}"></head></html>

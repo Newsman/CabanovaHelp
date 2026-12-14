@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="hero"><div class="wrap narrow"><p class="eyebrow">404</p><h1>{{ i18n "nf_title" }}</h1>{{ partial "search.html" . }}</div></section>
+<section class="wrap narrow sec"><p class="lead">{{ i18n "nf_text" }} <a href="{{ site.Home.RelPermalink }}">{{ i18n "nf_link" }}</a>.</p></section>
+{{/* Vechile adrese /<slug>.html (help-ul vechi) duc la articolul din editorul clasic, în limba browserului (ro dacă o are, altfel prima disponibilă, altfel en). Cheia e slug-ul vechi, păstrat în translationKey. */}}
+{{ $map := dict }}{{ with site.GetPage "/editorul-clasic" }}{{ range .RegularPages }}{{ $t := dict }}{{ range .AllTranslations }}{{ $t = merge $t (dict .Language.Lang .RelPermalink) }}{{ end }}{{ $map = merge $map (dict (path.Base .Params.translationKey) $t) }}{{ end }}{{ end }}
+<script>(function(){var m=location.pathname.match(/\/([\w-]+)\.html$/),a=m&&{{ $map }}[m[1]];if(!a)return;var l=(navigator.languages||[navigator.language||""]).map(function(x){return String(x).slice(0,2).toLowerCase()}),k=l.indexOf("ro")>-1?"ro":"en";if(k!=="ro")for(var i=0;i<l.length;i++)if(a[l[i]]){k=l[i];break}location.replace(a[k]||a.ro)})();</script>
+{{ end }}

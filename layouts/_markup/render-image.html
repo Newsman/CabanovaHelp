@@ -1,0 +1,2 @@
+{{- /* În .md, pozele se scriu /static/... ca să apară și pe GitHub; pe site, /static/ dispare. */ -}}
+<img src="{{ strings.TrimPrefix "/static/" .Destination | relURL }}" alt="{{ .Text }}" loading="lazy" decoding="async">

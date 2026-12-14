@@ -1,0 +1,12 @@
+{{- /* Bara de cookie-uri: Google Tag Manager se încarcă doar după Accept. Alegerea se ține 6 luni în cookie-ul cb_consent (pe .cabanova.com). */ -}}
+{{- with partial "gtm-id.html" . }}
+<div class="ck" id="ck" role="region" aria-label="Cookie" hidden>
+  <p>{{ i18n "ck_text" }} <a href="{{ partial "main-url.html" "privacy" }}">{{ i18n "privacy" }}</a></p>
+  <div class="ck-b"><button type="button" class="ck-no" data-ck="denied">{{ i18n "ck_decline" }}</button><button type="button" class="ck-ok" data-ck="granted">{{ i18n "ck_accept" }}</button></div>
+</div>
+<script>(function(){var b=document.getElementById('ck');function has(){return /(?:^|; )cb_consent=(granted|denied)/.test(document.cookie)}
+function set(v){var d=/(^|\.)cabanova\.com$/.test(location.hostname)?'; domain=.cabanova.com':'';document.cookie='cb_consent='+v+'; max-age=15552000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+d}
+if(!has())b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute('data-ck');if(!v)return;set(v);b.hidden=true;if(v==='granted'&&window.cbGtm)window.cbGtm()});
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-ck-open]')){e.preventDefault();b.hidden=false}})})();</script>
+{{- end }}

@@ -1,0 +1,56 @@
+# La fiecare push pe main: Hugo construiește site-ul, Pagefind face indexul de căutare, GitHub Pages îl publică.
+name: Publicare
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.169.0"
+          extended: true
+      - id: pages
+        uses: actions/configure-pages@v5
+      # help.cabanova.com e servit prin reverse proxy către GitHub Pages
+      - run: hugo --minify --gc --baseURL "https://help.cabanova.com/"
+      - run: cp public/ro/404.html public/404.html && npx -y pagefind@1.6.0 --site public
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  curatenie:
+    # Păstrează doar ultimul deployment și ultimele 5 rulări din Actions (istoria modificărilor e în commit-uri).
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      deployments: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - run: |
+          for id in $(gh api "repos/$R/deployments?per_page=100" -q '.[1:][].id'); do
+            gh api -X POST "repos/$R/deployments/$id/statuses" -f state=inactive >/dev/null || true
+            gh api -X DELETE "repos/$R/deployments/$id" >/dev/null || true
+          done
+          for id in $(gh api "repos/$R/actions/runs?per_page=100&status=completed" -q '.workflow_runs[5:][].id'); do gh api -X DELETE "repos/$R/actions/runs/$id" >/dev/null || true; done

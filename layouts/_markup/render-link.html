@@ -1,0 +1,8 @@
+{{- $u := .Destination -}}
+{{- if strings.HasPrefix $u "main:" }}{{ $u = partial "main-url.html" (strings.TrimPrefix "main:" $u) }}{{ end -}}
+{{- if not (or (strings.Contains $u ":") (strings.HasPrefix $u "#") (strings.HasPrefix $u ".") (strings.HasPrefix $u "/")) -}}
+  {{- $p := cond (strings.Contains $u "/") (site.GetPage (printf "/%s" $u)) (.Page.CurrentSection.GetPage $u) -}}
+  {{- with $p }}{{ $u = .RelPermalink }}{{ else }}{{ errorf "Link inexistent %q în %s" $u $.Page.File.Path }}{{ end -}}
+{{- end -}}
+<a href="{{ $u }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix $u "http" }} rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /**/ -}}
