@@ -14,7 +14,7 @@ We recommend you to only use an internationalized domain as a secondary domain t
 
 **Example:**
 
-Set **buecher.de**  as primary romain
+Set **buecher.de**  as primary domain
 
 Set **bücher.de**  to redirect to the primary domain
 
@@ -32,6 +32,6 @@ The domain name and the entry in the DNS are two different things with IDN.
 
 **xn--bcher-kva.de**  is the ACE string, and it is this string that is entered in the DNS.
 
-For technical reasons, the character string that has been processed by the algorithm is several characters longer than the domain name itself. The domain name "www.buecher.ch" is seven characters long. The corresponding ACE string, however, is 13 characters long. IDN domains can be up to 63 characters long.
+For technical reasons, the character string that has been processed by the algorithm is several characters longer than the domain name itself. The domain name `www.buecher.ch` is seven characters long. The corresponding ACE string, however, is 13 characters long. IDN domains can be up to 63 characters long.
 
 Cabanova does not guarantee that internationalized domain names (IDN) are suitable for use in conjuntion with programs such as browsers and email applications and does not accept any liability in this respect.

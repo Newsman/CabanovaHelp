@@ -34,7 +34,7 @@ Please contact your current hosting provider and retrieve the "Auth-Code" for th
 
 **.RO**
 
-After ordering your domain, you'll need to log into your [**ROTLD**](http://rotld.ro/) account and set up the domain with the following Nameservers:
+After ordering your domain, you'll need to log into your [**ROTLD**](https://www.rotld.ro/) account and set up the domain with the following Nameservers:
 
 Primary Nameserver: ns1.ns-serve.net
 
@@ -48,7 +48,7 @@ Please contact your current hosting provider and:
 
 **2.**  Send us a confirmation email once the IPSTAG change is done to support@cabanova.com
 
-**.BE1.**  Go to http://www.dns.be/whois/
+**.BE1.**  Go to https://www.dnsbelgium.be/
 
 **2.**  At the WHOIS section, enter your domain and hit "Whois"
 

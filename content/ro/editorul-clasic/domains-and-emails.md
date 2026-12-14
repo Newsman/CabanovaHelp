@@ -16,7 +16,7 @@ If you have several domains registered with Cabanova, you may associate them all
 
 ![select domain](legacy/iulv-2zaa3172p64i-tc6ad.jpg)
 
-By doing so, all your domains' URLs (http://www.yourdomain.com/) will be displaying your Website online.
+By doing so, all your domains' URLs (`www.yourdomain.com`) will be displaying your Website online.
 
 Associating several domains with one Website is generally recommended for **SEO**  (Search Engine Optimization)
 
