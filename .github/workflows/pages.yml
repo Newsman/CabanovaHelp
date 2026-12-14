@@ -1,5 +1,6 @@
 # La fiecare push pe main: Hugo construiește site-ul, Pagefind face indexul de căutare, GitHub Pages îl publică.
 name: Publicare
+run-name: help.cabanova.com
 on:
   push:
     branches: [main]
