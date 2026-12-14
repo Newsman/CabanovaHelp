@@ -46,7 +46,7 @@ Each collaborator you add for a given Website will have the following rights:
 
 - They will not be able to see any other parts of your Cabanova account, including your "My Sites" section.
 
-This feature is primarily intended for use if you are a Cabanova Reseller. Any collaborators you add for a Website will not be able to login at [**www.cabanova.com**](https://www.cabanova.com/p/en/), but instead at [**http://sitebuilder.1editor.com/login/en**](http://sitebuilder.1editor.com/login/en) where they will see only a de-branded version of the website builder. They will also not see any information regarding the pricing and other details regarding their subscription.
+This feature is primarily intended for use if you are a Cabanova Reseller. Any collaborators you add for a Website will not be able to login at [**www.cabanova.com**](https://www.cabanova.com/p/en/), but instead at [**sitebuilder.1editor.com/login/en**](https://sitebuilder.1editor.com/login/en) where they will see only a de-branded version of the website builder. They will also not see any information regarding the pricing and other details regarding their subscription.
 
 If you already registered for a Cabanova VIP Reseller account, you can start using this feature right away.
 

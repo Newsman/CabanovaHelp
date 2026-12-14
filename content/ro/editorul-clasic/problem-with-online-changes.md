@@ -64,7 +64,7 @@ If after updating and republishing your Website, you can not view the changes on
 
 **If clearing your Internet browser cache doesn't solve the issue, please follow these instructions:**
 
-- Download and install the CCleaner Tool by [**clicking here**](http://www.piriform.com/ccleaner/download/standard)
+- Download and install the CCleaner Tool by [**clicking here**](https://www.ccleaner.com/ccleaner/download/standard)
 
 - Once the download is finished, close your Internet browser
 

@@ -14,7 +14,7 @@ It is possible to download all images and any other files you have inserted into
 
 **3.**  When the download is complete, you can locate it in the Downloads folder on your local hard drive.
 
-**4.**  To retrieve the files you must unzip the file you downloaded. If your computer does not recognize the file type when you try to open it, you can [**download this free**](http://www.jzip.com/) tool and install it on your computer.
+**4.**  To retrieve the files you must unzip the file you downloaded. If your computer does not recognize the file type when you try to open it, you can [**download this free**](https://www.7-zip.org/) tool and install it on your computer.
 
 ![Download-My-Files](legacy/iulv-2w7domifvabq-xff9z.jpg)
 
@@ -28,7 +28,7 @@ First go to "**File** " **[1]**  then hit "**Collaborate** " **[2]** .
 
 ![Collaborate](legacy/iulv-2zri1wsfzgii-989nv.jpg)
 
-A window with three sections will open. The first one is **Information [3]** , here you have the link **[4]**  "[**http://sitebuilder.1editor.com/login/en**](http://sitebuilder.1editor.com/login/en)" to the debranded version of the sitebuilder.
+A window with three sections will open. The first one is **Information [3]** , here you have the link **[4]**  "[**sitebuilder.1editor.com/login/en**](https://sitebuilder.1editor.com/login/en)" to the debranded version of the sitebuilder.
 
 ![collaborator information](legacy/iulv-5065pqknolxb-mglr6.jpg)
 
