@@ -1,18 +1,19 @@
 ---
-title: "Guestbook"
-group: "Create a website"
+title: "Carte de oaspeți"
+group: "Creează un site"
 weight: 22
 legacy: true
+translationKey: "editorul-clasic/guestbook"
 ---
-Here you can create a **Guestbook**  to let people share their opinion about your site. To insert a guestbook, go to **Insert [1]**  ribbon and click on **Guestbook [2]** .
+Cu o **carte de oaspeți** (Guestbook) vizitatorii își pot spune părerea despre site. Ca s-o adaugi, deschide fila **Insert [1]** și apasă **Guestbook [2]**.
 
 ![guestbook insert](legacy/iulv-72vg3c0pc18i-325cl.jpg)
 
-You can select the **email address**  where you'd like to receive notifications, by default is the account email address, you can choose if you want to see the **entries**  to approve them or not, and you can change the **Sign Guestbook Button** .
+Poți alege **adresa de email** la care primești notificări (implicit, adresa contului), dacă vrei să aprobi **mesajele** înainte să apară și poți schimba butonul **Sign Guestbook**.
 
 ![guestbook new](legacy/iulv-61fjknzvpev0-ea6uk.jpg)
 
-You can remove entries at any time from your guest book, go to **Setting** , **Entries**  and pres the button for the unwanted comment.
+Poți șterge oricând mesaje: deschide **Setting**, apoi **Entries**, și apasă iconița de mai jos în dreptul mesajului nedorit.
 
 ![redx](legacy/iulv-3qp7d2bncph7-ior9t.jpg)
 

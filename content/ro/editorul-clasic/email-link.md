@@ -1,9 +1,10 @@
 ---
-title: "Email Link"
-group: "Create a website"
+title: "Link de email"
+group: "Creează un site"
 weight: 47
 legacy: true
+translationKey: "editorul-clasic/email-link"
 ---
-To link an element to an email, select the element you want to link, clik on **link icon [1]** , select **Email Link [2]** , insert the **email address [3]**  (you can insert your account email by clicking on the **Default address [4]** ). Also you can insert a predefined **Subject [5]**  and predefined **Initial content [6]** , both of them are optional.
+Ca să legi un element de o adresă de email, selectează elementul, apasă **iconița de link [1]**, alege **Email Link [2]** și scrie **adresa de email [3]** (adresa contului o pui cu **Default address [4]**). Poți completa și un **Subject [5]** și un **Initial content [6]** predefinite, amândouă opționale.
 
 ![email-link](legacy/iulv-5n2w5ngb6lr7-tg309.jpg)

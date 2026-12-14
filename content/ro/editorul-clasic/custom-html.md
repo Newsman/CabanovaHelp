@@ -1,13 +1,14 @@
 ---
-title: "Custom HTML"
-group: "Create a website"
+title: "HTML personalizat"
+group: "Creează un site"
 weight: 26
 legacy: true
+translationKey: "editorul-clasic/custom-html"
 ---
-Here you can enter your **custom HTML code** . For example, banner codes and embed codes for widgets from other websites should be entered here. This content will be displayed in your **published website only** . To insert a custom HTML go to Insert ribbon and click on Custom HTML.
+Aici introduci **cod HTML personalizat**, de exemplu coduri de bannere sau coduri de încorporare pentru widgeturi de pe alte site-uri. Conținutul apare **doar pe site-ul publicat**. Ca să-l adaugi, deschide fila **Insert** și apasă **Custom HTML**.
 
 ![custom html](legacy/iulv-4q142u3gcssu-hrazg.jpg)
 
-To do that go to **Configure [1]**  in editing tool bar and enter your in HTML code in the "**Custom html** " **[2]**  box.
+Apoi apasă **Configure [1]** în bara de editare și scrie codul HTML în câmpul **Custom html** **[2]**.
 
 ![HTML content](legacy/iulv-4slcr9vtrh72-ojl9o.jpg)

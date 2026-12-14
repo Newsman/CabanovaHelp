@@ -1,11 +1,12 @@
 ---
-title: "Template Library"
-group: "Create a website"
+title: "Biblioteca de șabloane"
+group: "Creează un site"
 weight: 4
 legacy: true
+translationKey: "editorul-clasic/template-library"
 ---
-If you don't have a picture of how you want your site to look like, we have more than 300 templates for you to choose and edit them as you like.
+Dacă nu știi încă cum vrei să arate site-ul, ai la dispoziție peste 300 de șabloane, pe care le alegi și le editezi cum vrei.
 
 ![template library](legacy/iulv-39vqz6ak7fcj-5hniy.jpg)
 
-**Note:**  You don't have to use a template if you don't want, you can build your site from scratch. To do that just close the pop-up window "**Templates** " and you will get a blank page.
+**Notă:** nu ești obligat să folosești un șablon; poți construi site-ul de la zero. Închide fereastra **Templates** și pornești de la o pagină goală.

@@ -1,15 +1,16 @@
 ---
-title: "External Content"
-group: "Create a website"
+title: "Conținut extern"
+group: "Creează un site"
 weight: 27
 legacy: true
+translationKey: "editorul-clasic/external-content"
 ---
-You can add **entire HTML pages**  within your site with the **External Content**  element. To do that go to **Insert [1]**  ribbon and click on **External Content [2]** .
+Cu elementul **External Content** poți afișa **pagini HTML întregi** în site. Deschide fila **Insert [1]** și apasă **External Content [2]**.
 
 ![External content](legacy/iulv-5q1m9f848pyv-j74ju.jpg)
 
-To edit the page you want to display go to **Configure [1]**  in the editing tool bar and insert the URL to your **external content [2]** .
+Ca să alegi pagina afișată, apasă **Configure [1]** în bara de editare și scrie adresa (URL-ul) **conținutului extern [2]**.
 
 ![external editing](legacy/iulv-pzuzua6wq1f-sf8cv.jpg)
 
-**NOTE: Very immportant, make sure you are not breaking any copyrights when you are doing so.**
+**Important: asigură-te că nu încalci drepturile de autor ale nimănui.**

@@ -101,3 +101,4 @@ h1,h2,h3,.card-t,.cta-q{font-family:"Plus Jakarta Sans",Figtree,sans-serif;color
 .ck p{margin:0;flex:1}.ck a{color:#fff;text-decoration:underline}.ck-b{display:flex;gap:10px;flex:none}
 .ck button{font:inherit;font-weight:700;padding:10px 20px;border-radius:10px;cursor:pointer;border:1px solid rgba(255,255,255,.55)}.ck-no{background:transparent;color:#fff}.ck-ok{background:#fff;color:#154168;border-color:#fff}.ck button:hover{opacity:.9}
 @media (max-width:640px){.ck{flex-direction:column;align-items:stretch;gap:12px;padding:14px 16px}.ck-b button{flex:1}}
+@media (max-width:360px){.logo-img{width:92px;height:27px}.hd-in{gap:8px}.hd-nav{gap:6px}.hd-btn{padding:0 10px;gap:6px;font-size:13px}.lng summary{padding:0 9px;gap:5px}.logo-tag{display:none}}

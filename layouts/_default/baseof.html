@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 {{ with partial "gtm-id.html" . }}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.cbGtm=function(){if(window.cbGtmOn)return;window.cbGtmOn=1;dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id={{ . }}';document.head.appendChild(j)};if(/(?:^|; )cb_consent=granted/.test(document.cookie))window.cbGtm();</script>{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ i18n "home_title" }}{{ else }}{{ .Title }} | {{ i18n "help" }} Cabanova{{ end }}</title>
+<title>{{ if .IsHome }}{{ i18n "home_title" }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 155 }}{{ end }}">
 {{ if site.Params.noindex }}<meta name="robots" content="noindex, nofollow">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
@@ -15,7 +15,7 @@
 {{ with resources.Get "help.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
 {{ $desc := .Description | default (.Summary | plainify | truncate 155) }}{{ $title := cond .IsHome (i18n "home_title") .Title }}
 {{ $img := "img/og.png" | absURL }}{{ with findRESubmatch `<img src="([^"]+)"` .Content 1 }}{{ $img = index (index . 0) 1 | absURL }}{{ end }}
-<meta property="og:site_name" content="{{ i18n "help" }} Cabanova"><meta property="og:locale" content="{{ i18n "locale" }}">
+<meta property="og:site_name" content="{{ site.Title }}"><meta property="og:locale" content="{{ i18n "locale" }}">
 <meta property="og:title" content="{{ $title }}"><meta property="og:description" content="{{ $desc }}"><meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}"><meta property="og:url" content="{{ .Permalink }}"><meta property="og:image" content="{{ $img }}">
 <meta name="twitter:card" content="summary_large_image">
 {{ partial "schema.html" . }}

@@ -1,9 +1,10 @@
 ---
-title: "Edit title and navigation style"
-group: "Website Mobile Version"
+title: "Titlul și stilul navigării pe mobil"
+group: "Versiunea de mobil"
 weight: 64
 legacy: true
+translationKey: "editorul-clasic/edit-title-and-navigation-style"
 ---
-You can edit your mobile title and navigation, in Mobile Panel click on **Settings [1]**  and a window named **Mobile Site Settings [2]**  will open. Here you have a **Text box [3]**  with the mobile site name, you can Align the **Top bar [4]**  in 6 different ways, you can change the background of the **Content and Navigation [5]** , and you can also edit the text style of the **Title [6]**  and **Navigation [7]** . The text in content area keeps the configuration from the website.
+Titlul și navigarea de pe mobil le editezi din Mobile Panel: apasă **Settings [1]** și se deschide fereastra **Mobile Site Settings [2]**. Aici ai un **câmp de text [3]** cu numele site-ului pe mobil, poți alinia **bara de sus [4]** în 6 feluri, poți schimba fundalul pentru **Content and Navigation [5]** și poți edita stilul textului pentru **Title [6]** și **Navigation [7]**. Textul din zona de conținut păstrează formatarea din site.
 
 ![mobile settings](legacy/iulv-yprv7hsagm5-7rm0r.jpg)

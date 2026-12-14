@@ -1,25 +1,25 @@
 ---
-title: "Domains and emails"
-group: "Domains and emails"
+title: "Domenii și email"
+group: "Domenii și email"
 weight: 65
 legacy: true
+translationKey: "editorul-clasic/domains-and-emails"
 ---
-You may attach as many domains as you wish to your Website.
+Poți atașa oricâte domenii vrei la site.
 
-If you have several domains registered with Cabanova, you may associate them all with one single Website if you wish to.
+Dacă ai mai multe domenii înregistrate la Cabanova, le poți asocia pe toate cu același site.
 
-**To do so, follow these instructions:**
+**Pașii:**
 
-- Log into your Cabanova account and go to 'My Domains' **[1]**
-
-- Then from each 'Attached to Website' dropdown list next to each domain, select the site name you wish to associate the domains with **[2]**
+- Intră în contul Cabanova și deschide **My Domains** **[1]**.
+- În lista **Attached to Website** din dreptul fiecărui domeniu, alege site-ul cu care vrei să-l asociezi **[2]**.
 
 ![select domain](legacy/iulv-2zaa3172p64i-tc6ad.jpg)
 
-By doing so, all your domains' URLs (`www.yourdomain.com`) will be displaying your Website online.
+Astfel, toate domeniile tale (`www.domeniul-tau.ro`) vor afișa site-ul.
 
-Associating several domains with one Website is generally recommended for **SEO**  (Search Engine Optimization)
+Asocierea mai multor domenii cu un site e recomandată în general pentru **SEO** (optimizarea pentru motoarele de căutare).
 
-If you have just one single domain registered, no worry! You can still optimize your Website for Search Engines.
+Ai un singur domeniu? Nicio problemă, poți optimiza site-ul pentru motoarele de căutare și așa.
 
-Follow [**this link**](../../seo-statistici/) to find out how.
+Vezi [**aici**](../../seo-statistici/) cum.

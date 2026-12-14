@@ -1,47 +1,50 @@
 ---
-title: "Social Media Elements"
-group: "Create a website"
+title: "Rețele sociale"
+group: "Creează un site"
 weight: 18
 legacy: true
+translationKey: "editorul-clasic/social-media-elements"
 ---
-**Facebook** , **Twitter** , **Google Plus**  and **Share Page**  are the social media elements.
+Elementele pentru rețele sociale sunt **Facebook**, **Twitter**, **Google Plus** și **Share Page**.
 
-To insert facebook elements go to **Insert [1]**  ribbon and click on **Facebook [2]** . With **Facebook**  option you can add:
+Pentru Facebook, deschide fila **Insert [1]** și apasă **Facebook [2]**. Poți adăuga:
 
 ![social-media](legacy/iulv-21v1g0vq4sca-pictz.jpg)
 
-**Like Button**  - The Like button lets a user share your content with friends on Facebook.
+**Like Button** – vizitatorii pot distribui conținutul tău prietenilor de pe Facebook.
 
-**Like Box**  - The Like Box is a social plugin that enables Facebook Page owners to attract and gain Likes from their own website. Please note, this Like Box cannot be used for personal pages.
+**Like Box** – plugin cu care proprietarii de pagini de Facebook primesc aprecieri direct din site. Nu se poate folosi pentru profiluri personale.
 
-**Comments**  - The Comments Box easily enables your users to comment on your site's content.
+**Comments** – vizitatorii pot comenta conținutul site-ului.
 
-**Activity Feed**  - The Activity Feed plugin displays the most interesting recent activity taking place on your site.
+**Activity Feed** – afișează cea mai interesantă activitate recentă de pe site.
 
-**Facepile**  - The Facepile plugin displays the Facebook profile pictures of users who have liked your page.
+**Facepile** – afișează pozele de profil ale celor care au apreciat pagina.
 
-**Recommendatitons**  - The Recommendations plugin shows personalized recommendations to your users.
+**Recommendations** – afișează recomandări personalizate pentru vizitatori.
 
-To add twitter element go to **Insert [1]**  ribbon and click on **Twitter [2]** . With **Twitter**  option you can add:
+Pentru Twitter, deschide fila **Insert [1]** și apasă **Twitter [2]**. Poți adăuga:
 
 ![twitter](legacy/iulv-1jhw6abkh7h6-xghdf.jpg)
 
-**Tweet Button**  - Add this button to your website to let people share content on Twitter without having to leave the page.
+**Tweet Button** – vizitatorii pot distribui conținut pe Twitter fără să părăsească pagina.
 
-**Profile Widget**  - Display your most recent Twitter updates on any webpage.
+**Profile Widget** – afișează cele mai recente postări ale tale de pe Twitter.
 
-To add google plus element go to **Insert [1]**  ribbon and click on **Google Plus [2]** . With **Google Plus**  option you can add:
+Pentru Google Plus, deschide fila **Insert [1]** și apasă **Google Plus [2]**. Poți adăuga:
 
 ![Google Plus](legacy/iulv-3t1ic6tnq7a2-tzp87.jpg)
 
-**Google Plus One Button**  - Add this button to your website to let people share content on Google Plus without having to leave the page.
+**Google Plus One Button** – vizitatorii pot distribui conținut pe Google Plus fără să părăsească pagina.
 
-**Google Plus Profile Badge**  - The Google+ Profile Badge helps visitors to your web site connect with you on Google+.
+**Google Plus Profile Badge** – vizitatorii se pot conecta cu tine pe Google+.
 
-**Google Plus Page Badge**  - The Google+ Page Badge helps you get more recommendations for your site in Google search and grow your audience on Google+.
+**Google Plus Page Badge** – te ajută să primești mai multe recomandări în căutările Google și să-ți crești publicul pe Google+.
 
-To add a share page element go to **Insert [1]**  ribbon and click on **Share Page [2]** . With **Share Page**  option you can share your page in the following social enviroments:
+Pentru distribuire, deschide fila **Insert [1]** și apasă **Share Page [2]**. Pagina se poate distribui pe:
 
-**Google+, Twitter, Formspring.me, Blogger, Facebook, MySpace, Digg, Linkedln, Delicious, Google Bookmarks, StumbleUpon**
+**Google+, Twitter, Formspring.me, Blogger, Facebook, MySpace, Digg, LinkedIn, Delicious, Google Bookmarks, StumbleUpon**
 
 ![share-page](legacy/iulv-1r1h6e72cavu-xc7wn.jpg)
+
+> Unele dintre aceste servicii (de exemplu Google+) nu mai există.

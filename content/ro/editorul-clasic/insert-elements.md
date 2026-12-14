@@ -1,11 +1,12 @@
 ---
-title: "Insert Elements"
-group: "Create a website"
+title: "Adaugă elemente"
+group: "Creează un site"
 weight: 15
 legacy: true
+translationKey: "editorul-clasic/insert-elements"
 ---
-Any element can be inserted both in template and in individual pages.
+Orice element se poate adăuga atât în șablon, cât și în pagini.
 
-To insert an element go to "**Insert** " **[1]**  in main menu and select the**element [2]** you need.
+Ca să adaugi un element, deschide **Insert** **[1]** în meniul principal și alege **elementul [2]** dorit.
 
 ![Insert](legacy/iulv-wfv0zni3bfy-gchrv.jpg)

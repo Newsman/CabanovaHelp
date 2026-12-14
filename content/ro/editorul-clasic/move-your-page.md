@@ -1,21 +1,22 @@
 ---
-title: "Move your page"
-group: "Create a website"
+title: "Mută paginile"
+group: "Creează un site"
 weight: 13
 legacy: true
+translationKey: "editorul-clasic/move-your-page"
 ---
-You can move your page in more ways, you can move it up and down in your page list, or you can make it a **child(subpag)**  from a **parrent(page)**  and the other way around.
+O pagină se poate muta în mai multe feluri: mai sus sau mai jos în lista de pagini, sau o poți face **subpagină** a altei pagini și invers.
 
-To move a page select the page and go to **page option [1]**  at "**Move page** " **[2]** .
+Selectează pagina, deschide **opțiunile paginii [1]** și alege **Move page** **[2]**.
 
-Here you have 2 sets of options, move **up [3]**  or move **down [4]** , and move **up a level [5]**  or move **down a level[6]** .
+Ai 2 seturi de opțiuni: **în sus [3]** sau **în jos [4]**, și **cu un nivel mai sus [5]** sau **cu un nivel mai jos [6]**.
 
 ![move page](legacy/iulv-38cphjquagr7-pwyk8.jpg)
 
-You cand add subpages to other **subpages**  making them **sub-subpages**  and so on.
+Poți adăuga subpagini și altor **subpagini**, pe mai multe niveluri.
 
 ![Sub-subpage](legacy/iulv-1mpfvut6y7kd-qgenx.jpg)
 
-You can also move your pages with "**drag and drop** " option. To do that just hold left click on a **page [1]**  and **move it where you want [2]** .
+Paginile se pot muta și prin **tragere și plasare**: ține apăsat butonul stâng al mouse-ului pe o **pagină [1]** și **mut-o unde vrei [2]**.
 
 ![drag and drop](legacy/iulv-3fd6goj3aez7-snpg4.jpg)

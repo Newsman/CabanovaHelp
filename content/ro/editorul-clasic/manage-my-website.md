@@ -1,9 +1,10 @@
 ---
-title: "Manage my website"
-group: "Manage my website"
+title: "Salvează și publică site-ul"
+group: "Administrează site-ul"
 weight: 50
 legacy: true
+translationKey: "editorul-clasic/manage-my-website"
 ---
-In order to keep your changes on your website you need the save button. In the **File [1]**  ribbon you can **Save draft [2]** , witch will save all your changes but it will **not apply**  them to your online version of the site. Or you can **Publish online [3]**  to make your site live and let others see it, the publish online button will **save and apply**  your changes.
+Ca să-ți păstrezi modificările, trebuie să salvezi. În fila **File [1]** ai **Save draft [2]**, care salvează modificările fără să le **aplice** pe site-ul online, și **Publish online [3]**, care **salvează și publică** modificările, ca site-ul să fie vizibil pentru toată lumea.
 
 ![publish-website](legacy/iulv-1fd1n8e5v3k3-4ses4.jpg)

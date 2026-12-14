@@ -1,9 +1,10 @@
 ---
-title: "Link to page within this site"
-group: "Create a website"
+title: "Link către o pagină din site"
+group: "Creează un site"
 weight: 46
 legacy: true
+translationKey: "editorul-clasic/link-to-page-within-this-site"
 ---
-To link to a page within this site, select the elemen you want to link, click on the **link icon [1]** , select **Link to page within this site [2]**  and select the **page [3]**  you want to link.
+Ca să legi un element de o pagină din site, selectează elementul, apasă **iconița de link [1]**, alege **Link to page within this site [2]** și alege **pagina [3]**.
 
 ![internal-link](legacy/iulv-5os9y1tppe3-npuni.jpg)

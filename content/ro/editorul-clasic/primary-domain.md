@@ -1,23 +1,22 @@
 ---
-title: "Primary Domain"
-group: "Domains and emails"
+title: "Domeniul principal"
+group: "Domenii și email"
 weight: 67
 legacy: true
+translationKey: "editorul-clasic/primary-domain"
 ---
-If you have at least one custom domain attached to your website, then you can set it up as a Primary Domain to be indexed by Search Engines.
+Dacă ai cel puțin un domeniu propriu atașat la site, îl poți seta ca domeniu principal, cel indexat de motoarele de căutare.
 
-The domain you choose as your **primary domain [1]**  for search engines will be used for listing your website in search engine results. You can register more than one domain for your website, but you must choose a single domain as your primary domain. Any **other domains [2]**  that are attached to your website will autoatically redirect to your primary domain.
+**Domeniul principal [1]** e cel folosit pentru afișarea site-ului în rezultatele căutărilor. Poți avea mai multe domenii pentru site, dar doar unul e principal. Celelalte **domenii [2]** atașate site-ului trimit automat la domeniul principal.
 
 ![Custom Domain](legacy/iulv-njq4pqj4x97-rsunz.jpg)
 
-**To set up your primary domain, please log in to your Cabanova account and go to "My Sites" to view a listing of your website(s).**
+**Ca să setezi domeniul principal, intră în contul Cabanova și deschide „My Sites”, unde vezi lista site-urilor tale.**
 
-1. Click on "**change** "
-
-2. Click on "**set as primary domain** " next to the domain you'd like Search Engines to Index
+1. Apasă **change**.
+2. Apasă **set as primary domain** în dreptul domeniului pe care vrei să-l indexeze motoarele de căutare.
 
 ![set-primary-domain](legacy/iulv-xd42o4esp5n-xvwj.jpg)
 
-- If you do not have a custom domain then your Cabanova sub-domain (e.g. websitename.cabanova.com) will be your primary domain for search engines.
-
-- If you have one or more custom domains we recommend you to choose one of those to be your primary domain instead of your Cabanova sub-domain.
+- Dacă nu ai un domeniu propriu, subdomeniul Cabanova (de exemplu `numesite.cabanova.com`) e domeniul principal pentru motoarele de căutare.
+- Dacă ai unul sau mai multe domenii proprii, îți recomandăm să alegi unul dintre ele ca domeniu principal, în locul subdomeniului Cabanova.

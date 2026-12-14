@@ -1,10 +1,11 @@
 ---
-title: "Search for a page in your site"
-group: "Create a website"
+title: "Caută o pagină în site"
+group: "Creează un site"
 weight: 14
 legacy: true
+translationKey: "editorul-clasic/search-for-a-page-in-your-site"
 ---
-If your website gets bigger and bigger it will get harder to look for your pages. You can "**Search for a page** " **[2]**  by clicking on the magnifier in "**Pages menu** " **[1]** .
+Pe măsură ce site-ul crește, paginile sunt tot mai greu de găsit. Le poți căuta cu **Search for a page** **[2]**, apăsând lupa din **Pages menu** **[1]**.
 
 ![pages in website](legacy/iulv-24hw23wh72nj-58bmd.jpg)
 

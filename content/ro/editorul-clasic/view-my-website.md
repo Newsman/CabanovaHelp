@@ -1,15 +1,16 @@
 ---
-title: "View my website"
-group: "Manage my website"
+title: "Vezi site-ul"
+group: "Administrează site-ul"
 weight: 56
 legacy: true
+translationKey: "editorul-clasic/view-my-website"
 ---
-In **View [1]**  ribbon you have two options: **View draft site [2]**  and **View published site [3]** .
+În fila **View [1]** ai două opțiuni: **View draft site [2]** și **View published site [3]**.
 
 ![draft-view](legacy/iulv-3vtr79qqctw1-rktdr.jpg)
 
-The first one (**View draft site** ) will show a draft of your site with all your saved changes, and the second (**View published site** ) will display your live website. When you look in address bar you will notice that a draft site has "/draft" at the end while a live website doesn't.
+Prima (**View draft site**) îți arată ciorna site-ului, cu toate modificările salvate, iar a doua (**View published site**) site-ul online. În bara de adrese vezi diferența: adresa ciornei se termină cu „/draft”, a site-ului online nu.
 
 ![new draft](legacy/iulv-6m0uxxpx5iqq-mbixs.jpg)
 
-The difference is that you can edit your website in **draft** , make and save changes, and they will not be displayed in the live website until you **publish**  those changes. If you click on [**Publish website**](../manage-my-website/), all the changes up to that point will be saved and the site will go live.
+Ciorna o poți edita, iar modificările salvate nu apar pe site-ul online până nu le **publici**. Când apeși [**Publish online**](../manage-my-website/), toate modificările de până atunci se salvează și apar pe site.

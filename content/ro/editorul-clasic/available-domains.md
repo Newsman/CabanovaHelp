@@ -1,31 +1,30 @@
 ---
-title: "Available Domains"
-group: "Domains and emails"
+title: "Domenii disponibile"
+group: "Domenii și email"
 weight: 66
 legacy: true
+translationKey: "editorul-clasic/available-domains"
 ---
-Any of the following extensions can be registered with Cabanova:
+Poți înregistra la Cabanova oricare dintre extensiile următoare:
 
 ![list of domains](legacy/iulv-75ek09jd3auq-njb47.jpg)
 
-To check the availability of the domain of your choice and place an order for it:
+Ca să verifici dacă domeniul dorit e liber și să-l comanzi:
 
-- Log into your Cabanova account
-
-- Click on '**Add a custom Domain** ' **[1]**  at the Website package section level you'd like to associate the domain with
+- Intră în contul Cabanova.
+- Apasă **Add a custom Domain** **[1]** în dreptul pachetului de site cu care vrei să asociezi domeniul.
 
 ![domain-email](legacy/iulv-6qjdtxiv9lam-dp34d.jpg)
 
-- Enter the domain **[2]**  you wish to register - without the extension 'www.' in the 'www.' Field
-
-- Then select the extension **[3]**  of your choice ('com','net',...) from the available dropdown list and click on 'Check domain' **[4]**
+- Scrie domeniul **[2]** pe care vrei să-l înregistrezi, fără „www.”, în câmpul „www.”.
+- Alege extensia **[3]** dorită (.com, .net…) din listă și apasă **Check domain** **[4]**.
 
 ![enter domain](legacy/iulv-2hk45bfmyf1v-l1cay.jpg)
 
-- If the domain is available, hit '**Regiser Domain** ' **[1]** , choose registration duration for it (1, 2 or 5 Years) **[2]**  then follow the instructions on the screen to complete the order.
+- Dacă domeniul e liber, apasă **Register Domain** **[1]**, alege perioada de înregistrare (1, 2 sau 5 ani) **[2]** și urmează instrucțiunile de pe ecran ca să finalizezi comanda.
 
 ![select](legacy/iulv-4rvswncbuvis-t9ksp.jpg)
 
 ![Untitled](legacy/iulv-587nuqwm2t5g-g85ol.jpg)
 
-The domain will be registered and activated within maximum 48 hours.
+Domeniul se înregistrează și se activează în cel mult 48 de ore.

@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ partial "hero.html" . }}
 <section class="wrap narrow sec">
-  <article class="art" data-pagefind-body data-pagefind-meta="cat:{{ if .Params.legacy }}{{ i18n "legacy_badge" }}{{ else }}{{ .CurrentSection.Title }}{{ end }}"{{ if .Params.legacy }} lang="en"{{ end }}>
+  <article class="art" data-pagefind-body data-pagefind-meta="cat:{{ if .Params.legacy }}{{ i18n "legacy_badge" }}{{ else }}{{ .CurrentSection.Title }}{{ end }}">
     {{ if .Params.legacy }}<span hidden data-pagefind-meta="legacy:1"></span>{{ end }}
     {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
     {{ .Content }}

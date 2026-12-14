@@ -1,55 +1,48 @@
 ---
-title: "Emails"
-group: "Domains and emails"
+title: "Emailul în Gmail"
+group: "Domenii și email"
 weight: 70
 legacy: true
+translationKey: "editorul-clasic/emails"
 ---
-To set up correctly your e-mail account within the Google Mail Client, please follow the steps below:
+Ca să configurezi corect adresa de email în Gmail, urmează pașii:
 
-- Log into your Gmail account and go to "Settings"
+- Intră în contul Gmail și deschide **Settings**.
 
 ![website-email-google-settings](legacy/iulv-4wvajqc1c0xc-oray4.jpg)
 
-- Then go to "Accounts and Import" section **[a]**
-
-- Click on "Add POP3 email account" **[b]**
+- Deschide secțiunea **Accounts and Import** **[a]**.
+- Apasă **Add POP3 email account** **[b]**.
 
 ![website-email-google-add-pop](legacy/iulv-55ydp89c65dc-lzwsv.jpg)
 
-- Enter the email address of the Webmail account you'd like to set up in Google Mail in the "Email address" field **[a]**  and click on "Next Step" **[b]**
+- Scrie adresa de email pe care vrei s-o adaugi în Gmail în câmpul **Email address** **[a]** și apasă **Next Step** **[b]**.
 
 ![website-email-google-add-mail](legacy/iulv-5ctb3yexecog-st381.jpg)
 
-- Enter the full email address as a username within the "Username" field **[a]**
-
-- Enter the password associated with the entered email address in the "Password field" **[b]**
-
-- In the "POP Server" field, type: pop.cabanova.com **[c]**  and select port 995 **[d]**  from the "Port" dropdown list
-
-- Check all the available check-boxes **[e]**  and click on "Next Step" **[f]**
+- În câmpul **Username** scrie adresa de email completă **[a]**.
+- În câmpul **Password** scrie parola adresei de email **[b]**.
+- În câmpul **POP Server** scrie `pop.cabanova.com` **[c]** și alege portul **995** **[d]** din lista **Port**.
+- Bifează toate căsuțele disponibile **[e]** și apasă **Next Step** **[f]**.
 
 ![website-email-google-pop](legacy/iulv-5g6sx4rduy0g-bvxq9.jpg)
 
-- Select the first option "Yes, I want to be able to send mail as ..." **[a]**  and click on "Next Step" **[b]**
+- Alege prima opțiune, **Yes, I want to be able to send mail as…** **[a]**, și apasă **Next Step** **[b]**.
 
 ![website-email-google-send-mail-as](legacy/iulv-5kvu43or1ynk-ppv83.jpg)
 
-- Enter your name in the "Name" field **[a]**  and click on "Next Step" **[b]**
+- Scrie-ți numele în câmpul **Name** **[a]** și apasă **Next Step** **[b]**.
 
 ![website-email-google-other-mail](legacy/iulv-5po86junw1ww-avre8.jpg)
 
-- Select "Send through cabanova.com SMTP servers" **[a]**
-
-- In the "SMTP Server" field, type: smtp.cabanova.com **[b]**  and select port 465 **[c]**  from dropdown list
-
-- Enter the full email address in the "Username" field **[d]**
-
-- Enter the password associated with the email address in the "Password" field **[e]**
-
-- Check "Always use a secure connection (SSL) when sending" **[f]**  and click on "Add Account" **[g]**
+- Alege **Send through cabanova.com SMTP servers** **[a]**.
+- În câmpul **SMTP Server** scrie `smtp.cabanova.com` **[b]** și alege portul **465** **[c]** din listă.
+- În câmpul **Username** scrie adresa de email completă **[d]**.
+- În câmpul **Password** scrie parola adresei de email **[e]**.
+- Bifează **Always use a secure connection (SSL) when sending** **[f]** și apasă **Add Account** **[g]**.
 
 ![website-email-google-smtp](legacy/iulv-5tn97w4lon8w-fej2f.jpg)
 
-- Follow the instructions within the displayed window for validation
+- Urmează instrucțiunile din fereastra afișată, ca să confirmi adresa.
 
 ![website-email-google-verify](legacy/iulv-5z0tr41tcgq8-n6w5f.jpg)

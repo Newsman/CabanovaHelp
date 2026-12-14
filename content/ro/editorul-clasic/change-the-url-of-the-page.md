@@ -1,15 +1,16 @@
 ---
-title: "Change the URL of the page"
-group: "Create a website"
+title: "Schimbă adresa (URL-ul) paginii"
+group: "Creează un site"
 weight: 10
 legacy: true
+translationKey: "editorul-clasic/change-the-url-of-the-page"
 ---
-First, why would you want to change the **URL of your page** ? That's helping with the **SEO**  score and will make your page easier to find in search engines.
+De ce ai schimba **adresa paginii**? Ajută la **SEO** și face pagina mai ușor de găsit în motoarele de căutare.
 
-To change the URL of the page, go to **page option [1]**  and select "**Page URL** " **[2]** .
+Ca să schimbi adresa, deschide **opțiunile paginii [1]** și alege **Page URL** **[2]**.
 
 ![page-url](legacy/iulv-tz34eiok64g-8qj4s.jpg)
 
-There you will have a pop-up window with a field to change from "**undefined.html** " **[3]**  to your desired name (please keep in mind that this affects your SEO, choose a URL name that matches the content of the page).
+Se deschide o fereastră în care schimbi „**undefined.html**” **[3]** cu numele dorit. Adresa contează pentru SEO, așa că alege un nume care se potrivește cu conținutul paginii.
 
 ![pop-up](legacy/iulv-6x6dw3p69mlr-swq12.jpg)

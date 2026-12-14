@@ -1,6 +1,8 @@
 {{ define "main" }}
 <section class="hero"><div class="wrap narrow"><p class="eyebrow">404</p><h1>{{ i18n "nf_title" }}</h1>{{ partial "search.html" . }}</div></section>
 <section class="wrap narrow sec"><p class="lead">{{ i18n "nf_text" }} <a href="{{ site.Home.RelPermalink }}">{{ i18n "nf_link" }}</a>.</p></section>
-{{ $old := slice }}{{ range (site.GetPage "/editorul-clasic").RegularPages }}{{ $old = $old | append .File.ContentBaseName }}{{ end }}
-<script>(function(){var m=location.pathname.match(/\/([\w-]+)\.html$/),o={{ $old }};if(m&&o.indexOf(m[1])>=0)location.replace({{ (site.GetPage "/editorul-clasic").RelPermalink }}+m[1]+'/')})();</script>
+{{/* Vechile adrese /<slug>.html (help-ul vechi) duc la articolul din editorul clasic, în limba browserului (ro dacă o are, altfel prima disponibilă, altfel en). */}}
+{{ $old := slice }}{{ with site.GetPage "/editorul-clasic" }}{{ range .RegularPages }}{{ $old = $old | append .File.ContentBaseName }}{{ end }}{{ end }}
+{{ $map := dict }}{{ with site.GetPage "/editorul-clasic" }}{{ range .AllTranslations }}{{ $map = merge $map (dict .Language.Lang .RelPermalink) }}{{ end }}{{ end }}
+<script>(function(){var m=location.pathname.match(/\/([\w-]+)\.html$/),o={{ $old }},s={{ $map }};if(!m||o.indexOf(m[1])<0)return;var l=(navigator.languages||[navigator.language||""]).map(function(x){return String(x).slice(0,2).toLowerCase()}),k=l.indexOf("ro")>-1?"ro":"en";if(k!=="ro")for(var i=0;i<l.length;i++)if(s[l[i]]){k=l[i];break}location.replace((s[k]||s.ro)+m[1]+"/")})();</script>
 {{ end }}

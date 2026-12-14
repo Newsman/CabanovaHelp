@@ -21,7 +21,7 @@ Lucrăm cu Cosmin (Florian Cosmin Mircea), care scrie cu AI. Cătălin e șeful;
 - Toate URL-urile se fac prin `relURL`/`RelPermalink`.
 - Verificare după orice schimbare de server:
   - `help.cabanova.com` → limba browserului;
-  - `/page-password.html` → `/ro/editorul-clasic/page-password/`;
+  - `/page-password.html` → `/<limbă>/…/page-password/` (de ex. `/ro/editorul-clasic/page-password/`);
   - căutarea funcționează;
   - bara de cookie-uri și GTM apar după Accept;
   - în pagini nu apare `newsman.github.io`.
@@ -41,7 +41,14 @@ Lucrăm cu Cosmin (Florian Cosmin Mircea), care scrie cu AI. Cătălin e șeful;
   - butonul de limbă (cu steaguri, `static/img/flags/`) duce la traducerea paginii;
   - orice articol RO nou sau modificat se traduce în toate cele 4 limbi.
 - **Categorii** (ordinea = `weight` din `_index.md`): primii pași, editorul PRO, magazin online, SEO și statistici, domenii, email, cont și plăți.
-- `editorul-clasic/` are 77 de articole vechi, în engleză, importate de pe vechiul help. Există doar sub `/ro/`, au `legacy: true` și la căutare apar după cele PRO. Numele „Editorul clasic” e decizia lui Cătălin; nu mai folosim „editorul vechi”.
+- **Editorul clasic** (Cabanova Touch, vechiul editor): 76 de articole importate de pe vechiul help, în toate cele 5 limbi:
+  - folderele sunt `ro/editorul-clasic`, `en/classic-editor` (originalul), `de/klassischer-editor`, `fr/editeur-classique` și `pt/editor-classico`;
+  - slug-urile rămân în engleză în toate limbile, ca să meargă redirecturile vechilor `/<slug>.html`;
+  - capturile sunt doar în engleză (`static/legacy/`), deci butoanele se citează în engleză, ca în capturi;
+  - articolele au `legacy: true` și la căutare apar după cele PRO;
+  - grupurile vin din `group` (tradus) și sunt ordonate după `weight`.
+
+  Numele „Editorul clasic” e decizia lui Cătălin; nu mai folosim „editorul vechi”.
 - Ce acoperă help-ul și de unde vin textele:
   - editorul PRO: rescris din FAQ-ul furnizorului, fără numele lui;
   - domenii, cont, plăți: din cabanova.com și vechiul help;
@@ -80,8 +87,8 @@ Lucrăm cu Cosmin (Florian Cosmin Mircea), care scrie cu AI. Cătălin e șeful;
 ## Tehnic
 
 - **Căutare**: Pagefind (`assets/help.js`); se indexează doar `<article data-pagefind-body>`.
-- **Rădăcina**: `layouts/alias.html` trimite la limba browserului: ro dacă o are, altfel prima limbă disponibilă, altfel en.
-- **404**: `layouts/404.html`, copiat la rădăcină în CI. Trimite vechile `/<slug>.html` la `/ro/editorul-clasic/<slug>/`.
+- **Rădăcina**: `layouts/alias.html` trimite la limba browserului: ro dacă româna e oriunde în lista de limbi a browserului (Chrome: Settings → Languages), altfel prima limbă din listă pe care o avem, altfel en. Limba de afișare a Chrome nu contează.
+- **404**: `layouts/404.html`, copiat la rădăcină în CI. Trimite vechile `/<slug>.html` la articolul din editorul clasic, în limba browserului (aceeași regulă ca la rădăcină).
 - **Google Tag Manager**:
   - `params.gtm = GTM-TJWN5GZ`, același container ca pe cabanova.com (GA4 `G-VW98BCLH35`, fără filtru de hostname);
   - e activ doar dacă baseURL e help.cabanova.com (`partials/gtm-id.html`);
@@ -93,5 +100,7 @@ Lucrăm cu Cosmin (Florian Cosmin Mircea), care scrie cu AI. Cătălin e șeful;
   - hreflang, JSON-LD (`partials/schema.html`);
   - `robots.txt` cu sitemap când noindex e false.
 - **Design** la fel ca site-ul nou: Figtree, Plus Jakarta Sans, #4376AB, hero #F2F6FB, bara de cookie-uri #154168, header și footer minimale.
+- **Mobil**: la ≤360 px header-ul se strânge (fără eticheta „Ajutor”, logo mai mic); se verifică la 320, 390 și 1440 px.
 - **Test local**: `hugo --minify -b http://localhost:8099/ -d /tmp/hp && cp /tmp/hp/ro/404.html /tmp/hp/ && npx pagefind --site /tmp/hp`, apoi Playwright (Chrome desktop și mobil 390 px). Verifici linkurile interne și white label-ul. Faci capturi doar când contează aspectul.
+- **Curățenie**: după fiecare publicare, jobul `curatenie` din `pages.yml` păstrează doar ultimul deployment și ultimele 5 rulări din Actions. Istoria modificărilor rămâne în commit-uri.
 - `.github/banner.png` e imaginea din README (captura paginii RO în fereastră de browser). Refă-o dacă prima pagină se schimbă vizibil.

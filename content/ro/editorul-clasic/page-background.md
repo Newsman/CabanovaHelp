@@ -1,11 +1,12 @@
 ---
-title: "Page Background"
-group: "Create a website"
+title: "Fundalul paginii"
+group: "Creează un site"
 weight: 40
 legacy: true
+translationKey: "editorul-clasic/page-background"
 ---
-In the **Page**  ribbon **[1]**  you have the **Page Background [2]**  option. If you click on it, a window named **Color Styles [3]**  will open.
+În fila **Page [1]** găsești opțiunea **Page Background [2]**. Dacă o apeși, se deschide fereastra **Color Styles [3]**.
 
-If you already set up a background in template mode it will be visible on all pages. If you set in a certain page a background it will be visible only for that page.
+Fundalul setat în modul șablon apare pe toate paginile. Fundalul setat pe o anumită pagină apare doar pe ea.
 
 ![page background](legacy/iulv-7drd2tsefmly-csq80.jpg)

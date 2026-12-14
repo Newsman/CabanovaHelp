@@ -1,9 +1,10 @@
 ---
-title: "Set Padding"
-group: "Website Mobile Version"
+title: "Spațiere interioară (padding)"
+group: "Versiunea de mobil"
 weight: 61
 legacy: true
+translationKey: "editorul-clasic/set-padding"
 ---
-In the **Mobile Panel** , you have the option to set the **padding**  of an element. This is useful when you want to arrange your elements. To acces **padding** click on the **padding icon [1]**  and a window named **Padding [2]**  will open. Here you can set the **Top** , **Bottom** , **Right**  and **Left**  padding.
+În **Mobile Panel** poți seta **spațierea interioară** (padding) a unui element, utilă la aranjarea elementelor. Apasă **iconița padding [1]** și se deschide fereastra **Padding [2]**, în care setezi spațierea **Top**, **Bottom**, **Right** și **Left**.
 
 ![mobile-version-padding](legacy/iulv-3s0z94ftck5a-z09aq.jpg)

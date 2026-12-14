@@ -1,13 +1,14 @@
 ---
-title: "Hide page, Hide navigation"
-group: "Create a website"
+title: "Ascunde pagina sau navigarea"
+group: "Creează un site"
 weight: 42
 legacy: true
+translationKey: "editorul-clasic/hide-page-hide-navigation"
 ---
-In the **Page**  ribbon **[1]**  you can find **Hide this page in navigation [2]**  and **Hide navigation on this page [3]** .
+În fila **Page [1]** găsești **Hide this page in navigation [2]** și **Hide navigation on this page [3]**.
 
 ![hide-page](legacy/iulv-2mof4i0dmj73-fqs6i.jpg)
 
-You can use **Hide this page in navigation [2]**  to remove a page from the navigation bar.
+Cu **Hide this page in navigation [2]** scoți o pagină din meniul de navigare.
 
-And you can use **Hide navigation on this page [3]**  if you don't want the navigaton bar to be diplayed on a certain page.
+Cu **Hide navigation on this page [3]** ascunzi meniul de navigare pe o anumită pagină.

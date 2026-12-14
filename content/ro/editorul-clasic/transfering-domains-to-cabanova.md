@@ -1,61 +1,66 @@
 ---
-title: "Transfering Domains to Cabanova"
-group: "Domains and emails"
+title: "Transferă un domeniu la Cabanova"
+group: "Domenii și email"
 weight: 69
 legacy: true
+translationKey: "editorul-clasic/transfering-domains-to-cabanova"
 ---
-If you already own a domain and it is hosted at a different provider, you can transfer it to Cabanova. Our regular [**domain subscription fees**](https://www.cabanova.com/p/en/domains.html) apply, but the actual transfer of your domain to Cabanova is FREE of charge.
+Dacă ai deja un domeniu găzduit la alt furnizor, îl poți transfera la Cabanova. Se aplică [**prețurile obișnuite pentru domenii**](https://www.cabanova.com/p/en/domains.html), dar transferul în sine e GRATUIT.
 
-**Before you order your domain transfer, please check below to see what you need prepare..COM / .NET / .ORG / .INFO / .BIZ / .ASIA / .NAME / .MOBI**
+**Înainte să comanzi transferul, verifică mai jos ce trebuie să pregătești.**
 
-The domain must have been registered at or transferred to your current provider at least 60 days before you can transfer it to Cabanova.
+**.COM / .NET / .ORG / .INFO / .BIZ / .ASIA / .NAME / .MOBI**
 
-Please contact your current hosting provider and:
+Domeniul trebuie să fie înregistrat sau transferat la furnizorul actual de cel puțin 60 de zile.
 
-**1.**  Request for the domain to be unlocked for transfer.
+Contactează furnizorul actual și:
 
-**2.**  Retrieve the "Auth-Code" for the domain. The auth-code is a key that will allow us to transfer your domain to Cabanova, and you will be asked to enter it in the transfer process.
+**1.** Cere deblocarea domeniului pentru transfer.
+
+**2.** Cere codul de autorizare („Auth-Code”) al domeniului. Cu el putem transfera domeniul la Cabanova; ți se va cere în timpul transferului.
 
 **.DE**
 
-Please contact your current hosting provider and retrieve the "Auth-Code" for the domain. The auth-code is a key that will allow us to transfer your domain to Cabanova, and you will be asked to enter it in the transfer process.
+Cere de la furnizorul actual codul de autorizare („Auth-Code”). Cu el putem transfera domeniul la Cabanova; ți se va cere în timpul transferului.
 
 **.AT**
 
-During the transfer process, you will recieve an email from NIC.AT which will allow you to validate the transfer.
+În timpul transferului primești un email de la NIC.AT prin care confirmi transferul.
 
 **.ES**
 
-During the transfer process, you will receive an email from NIC.ES which will allow you to validate the transfer.
+În timpul transferului primești un email de la NIC.ES prin care confirmi transferul.
 
 **.CH, .EU, .NL**
 
-Please contact your current hosting provider and retrieve the "Auth-Code" for the domain. The auth-code is a key that will allow us to transfer your domain to Cabanova, and you will be asked to enter it in the transfer process.
+Cere de la furnizorul actual codul de autorizare („Auth-Code”). Cu el putem transfera domeniul la Cabanova; ți se va cere în timpul transferului.
 
 **.RO**
 
-After ordering your domain, you'll need to log into your [**ROTLD**](https://www.rotld.ro/) account and set up the domain with the following Nameservers:
+După ce comanzi transferul, intră în contul tău [**ROTLD**](https://www.rotld.ro/) și setează pentru domeniu serverele de nume (nameservers):
 
-Primary Nameserver: ns1.ns-serve.net
+Nameserver principal: `ns1.ns-serve.net`
 
-Secondary Nameserver: ns2.ns-serve.net
+Nameserver secundar: `ns2.ns-serve.net`
 
 **.UK**
 
-Please contact your current hosting provider and:
+Contactează furnizorul actual și:
 
-**1.**  Request for your domain IPSTAG to be changed to ANTAGUS-DE
+**1.** Cere schimbarea IPSTAG-ului domeniului în `ANTAGUS-DE`.
 
-**2.**  Send us a confirmation email once the IPSTAG change is done to support@cabanova.com
+**2.** După schimbare, trimite-ne o confirmare pe email la support@cabanova.com.
 
-**.BE1.**  Go to https://www.dnsbelgium.be/
+**.BE**
 
-**2.**  At the WHOIS section, enter your domain and hit "Whois"
+**1.** Intră pe https://www.dnsbelgium.be/.
 
-**3.**  Click on "I Agree" and scroll down to the bottom of the page
+**2.** În secțiunea WHOIS, scrie domeniul și apasă **Whois**.
 
-**4.**  Click on "Yes" next to "Do you as a registrant of "yourdomain.de" wish to request a transfercode?"
+**3.** Apasă **I Agree** și derulează până jos.
 
-**5.** You'll receive an email with the "Auth code" of your domain on the email address your domain is associated with.
+**4.** Apasă **Yes** lângă întrebarea dacă, în calitate de titular al domeniului, vrei să ceri un cod de transfer.
 
-**6.**  The auth-code is a key that will allow us to transfer your domain to Cabanova, and you will be asked to enter it in the transfer process.
+**5.** Primești codul de autorizare („Auth code”) pe adresa de email asociată domeniului.
+
+**6.** Cu acest cod putem transfera domeniul la Cabanova; ți se va cere în timpul transferului.

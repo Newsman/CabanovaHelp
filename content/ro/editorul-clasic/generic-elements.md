@@ -1,123 +1,124 @@
 ---
-title: "Generic Elements"
-group: "Create a website"
+title: "Elemente de bază"
+group: "Creează un site"
 weight: 16
 legacy: true
+translationKey: "editorul-clasic/generic-elements"
 ---
-**Text, Image, Button, Table** , this are the generic elements, in other words the most used elements.
+**Text, imagine, buton, tabel**: acestea sunt elementele de bază, cele mai folosite.
 
-**Text:**  You can add a text by clicking on **Insert [1]**  and click on **Text [2]** . Its a text field, can have unlimited lines and can be edited from the "**Editing tool bar** ". You can select **Text Styles**  and predefine them to be used in the entire website, this is helpful when you want to change the format of the text in the entire site.
+**Text:** apasă **Insert [1]** și apoi **Text [2]**. Câmpul de text poate avea oricâte rânduri și se editează din **bara de editare**. Poți defini **Text Styles** (stiluri de text) folosite în tot site-ul; e util când vrei să schimbi formatarea textului peste tot deodată.
 
 ![text](legacy/iulv-63rqnf5xkoo5-iwpih.jpg)
 
-**Image:**  You cand add any **image [1]**  from **your Computer [2]** , or you can add them from our **Library [3]** , from **Flickr [4]** , **Dropbox [5]**  or **GoogleDrive [6]** .
+**Imagine:** poți adăuga orice **imagine [1]** de pe **calculator [2]**, din **biblioteca noastră [3]**, din **Flickr [4]**, **Dropbox [5]** sau **Google Drive [6]**.
 
 ![insert image](legacy/iulv-24xa3g6tqe9d-91b2k.jpg)
 
-**Button:**  We have a big list of buttons for you to choose from, **Rectangle, Rounded, Pill, Circle, Border, Glow, 3D, Glass, Push, Shiny, Drop Shadow, Lite, Glossy**  or **Beveled**  Buttons.
+**Buton:** ai o listă mare de butoane: **Rectangle, Rounded, Pill, Circle, Border, Glow, 3D, Glass, Push, Shiny, Drop Shadow, Lite, Glossy** sau **Beveled**.
 
-Also as text have **Text style** , button have **Button Style** , where you can edit your button as you like.
+Așa cum textul are **Text style**, butoanele au **Button Style**, din care le editezi cum vrei.
 
 ![Buttons](legacy/iulv-6q7tbtw03edp-t85wr.jpg)
 
 ![Button styles](legacy/iulv-6uet4rmu4lfx-sb0sa.jpg)
 
-**Table:**  To create a Table, go to Insert, click on table, then click on how many rows and columns you want to add. You can move the mouse up or down and left or right do increase or decrease the number of rows and columns, you can also edit that after you insert the table from the "**Editing tool bar** ".
+**Tabel:** deschide Insert, apasă Table și alege câte rânduri și coloane vrei. Mișcă mouse-ul în sus, în jos sau lateral ca să schimbi numărul de rânduri și coloane. Le poți modifica și după ce ai inserat tabelul, din **bara de editare**.
 
 ![Table](legacy/iulv-6w1fndh2eikt-lfqk7.jpg)
 
-**Editing tool bar**  is differen from element to element, and it contains all the possible editing option for the selected element. Each element has "**Undo** ", "**Redo** " and "**Delete** " as the first options. The "**Undo** " and "**Redo** " are global while "**Delete** " apears only when you sellect an item, when nothing is selected you can "**Insert new element** " from the same spot.
+**Bara de editare** diferă de la un element la altul și conține toate opțiunile pentru elementul selectat. Primele opțiuni sunt mereu **Undo**, **Redo** și **Delete**. **Undo** și **Redo** sunt globale, iar **Delete** apare doar când ai selectat un element; când nu e nimic selectat, în locul lui poți adăuga un element nou (**Insert new element**).
 
-- The **Text**  elment has the following options:
+- Elementul **Text** are opțiunile:
 
-Text Style - can edit the format of the text for the entire site.You have to create, and apply to your text the style you want in order to be modified later(if you so choose).
+**Text Style** – formatarea textului pentru tot site-ul. Creezi stilul și îl aplici textului, ca să-l poți modifica ulterior peste tot.
 
-**Font**  - Changes the font of the text.
+**Font** – schimbă fontul.
 
-**Size -**  Changes the size of the text.
+**Size** – schimbă mărimea textului.
 
-**Bold** ,Italic,Underline - Makes the text bold,italic or underlined.
+**Bold, Italic, Underline** – text îngroșat, înclinat sau subliniat.
 
-**Align -**  Aligns the text to left center or right.
+**Align** – aliniază textul la stânga, centru sau dreapta.
 
-**List -**  Creates a list.
+**List** – creează o listă.
 
-**Color -**  You can color the text and also the textfield and can add borders.
+**Color** – culoarea textului și a câmpului de text; poți adăuga și chenare.
 
-**Padding -**  Increase or decrease the margins.
+**Padding** – mărește sau micșorează marginile interioare.
 
-**Spacing -**  Increase or decrease the space between the lines.
+**Spacing** – mărește sau micșorează spațiul dintre rânduri.
 
-**Animation -**  Can add animation to your text field.
+**Animation** – adaugă animații.
 
-**Effects -**  You can add transparency, drop shadow or make your text hold it's position if you scroll down or up.
+**Effects** – transparență, umbră sau poziție fixă la derulare.
 
-**Link -**  you can link your text (or just a part of it) to an external link, to a page withing this site, to an email, to download a file, to an action.
+**Link** – legi textul (sau o parte din el) de un link extern, o pagină din site, o adresă de email, un fișier de descărcat sau o acțiune.
 
 ![text tool bar](legacy/iulv-6yivnpgoh1u5-rpy24.jpg)
 
-- **Image**  element has the following options:
+- Elementul **Imagine** are opțiunile:
 
-**Crop -**  You can crop your image inside our editor.
+**Crop** – decupezi imaginea direct în editor.
 
-**Frame -**  You can add frames to your image.
+**Frame** – adaugi rame.
 
-**Animation -**  Can add animation to your image.
+**Animation** – adaugă animații.
 
-**Effects -**  You can add transparency, drop shadow, reflection or make your image hold it's position if you scroll down or up.
+**Effects** – transparență, umbră, reflexie sau poziție fixă la derulare.
 
-**Link -**  you can link your image to an external link, to a page withing this site, to an email, to download a file, to an action.
+**Link** – legi imaginea de un link extern, o pagină din site, o adresă de email, un fișier de descărcat sau o acțiune.
 
 ![Image tool bar](legacy/iulv-7d1un8tjg9l9-6udoe.jpg)
 
-- **Button**  element has the following options:
+- Elementul **Buton** are opțiunile:
 
-**Button Style -**  can edit the format of the button for the entire site.You have to create, and apply to your button the style you want in order to be modified later(if you so choose).
+**Button Style** – formatarea butonului pentru tot site-ul. Creezi stilul și îl aplici butonului, ca să-l poți modifica ulterior peste tot.
 
-**Text Format -**  You can modify the format of the text inside the button.
+**Text Format** – formatarea textului din buton.
 
-**Color Styles -**  Here you can edit the color of the button, unlike the button style, this editing will only be applied only to the selected button.
+**Color Styles** – culorile butonului; spre deosebire de Button Style, se aplică doar butonului selectat.
 
-**Rounding -**  Makes the button sharper or smoother from 0%(sharp) to 100%(smooth)
+**Rounding** – colțuri mai ascuțite sau mai rotunjite, de la 0% (ascuțit) la 100% (rotunjit).
 
-**Label -**  This changes the text inside the button.
+**Label** – textul din buton.
 
-**Animation -**  Can add animation to your button.
+**Animation** – adaugă animații.
 
-**Effects -**  You can add transparency, drop shadow or make your button hold it's position if you scroll down or up.
+**Effects** – transparență, umbră sau poziție fixă la derulare.
 
-**Link -**  you can link your button to an external link, to a page withing this site, to an email, to download a file, to an action.
+**Link** – legi butonul de un link extern, o pagină din site, o adresă de email, un fișier de descărcat sau o acțiune.
 
 ![Button tool bar](legacy/iulv-7jram4phzrm5-bada7.jpg)
 
-- **Table**  element has the following options:
+- Elementul **Tabel** are opțiunile:
 
-**Padding -**  Increases or decreases the padding top and left, here you can also add or delete rows and columns.
+**Padding** – mărește sau micșorează spațiul interior sus și la stânga; tot aici adaugi sau ștergi rânduri și coloane.
 
-**Insert/Delete -**  You can insert/delete rows and columns.
+**Insert/Delete** – inserezi sau ștergi rânduri și coloane.
 
-**Font -**  Select the font of selected text.
+**Font** – fontul textului selectat.
 
-**Size -**  Select the size of selected text.
+**Size** – mărimea textului selectat.
 
-**Bold,Italic,Underline -**  Make the selected text bold,italic or underlined.
+**Bold, Italic, Underline** – text îngroșat, înclinat sau subliniat.
 
-**Align -**  Align the selected text to left center or right.
+**Align** – aliniază textul la stânga, centru sau dreapta.
 
-**Vertical align -**  Align the selected text up center or down.
+**Vertical align** – aliniază textul sus, la mijloc sau jos.
 
-**List -**  Create a list with the selected text.
+**List** – creează o listă din textul selectat.
 
-**Color -**  Color the selected text.
+**Color** – culoarea textului selectat.
 
-**Line color -**  Color the lines of the table.
+**Line color** – culoarea liniilor tabelului.
 
-**Fill -**  Fill the seleced table box.
+**Fill** – culoarea de fundal a celulei selectate.
 
-**Animation -**  Can add animation to your table.
+**Animation** – adaugă animații.
 
-**Effects -** You can add transparency, drop shadow or make your table hold it's position if you scroll down or up.
+**Effects** – transparență, umbră sau poziție fixă la derulare.
 
-**Link -**  you can link text in your table to an external link, to a page withing this site, to an email, to download a file, to an action.
+**Link** – legi textul din tabel de un link extern, o pagină din site, o adresă de email, un fișier de descărcat sau o acțiune.
 
 ![table  tool bar](legacy/iulv-czjo94cuaa6-rw3r6.jpg)

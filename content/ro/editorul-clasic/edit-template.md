@@ -1,21 +1,22 @@
 ---
-title: "Edit Template"
-group: "Create a website"
+title: "Editează șablonul"
+group: "Creează un site"
 weight: 2
 legacy: true
+translationKey: "editorul-clasic/edit-template"
 ---
-To edit the Template, go to "**Template** " **[1]**  and check the "**Edit Template** " **[2]**  box.
+Ca să editezi șablonul, deschide **Template** **[1]** și bifează **Edit Template** **[2]**.
 
 ![Edit Template](legacy/iulv-4fvuzycoo58h-js29d.jpg)
 
-Once you finish editing the **template [1]** , click on "**Close Template** " **[3]** , or click again the "**Edit Template** " **[2]**  box. Both methods go back to first page of your site.
+Când termini de editat **șablonul [1]**, apasă **Close Template** **[3]** sau debifează **Edit Template** **[2]**. În ambele cazuri revii la prima pagină a site-ului.
 
 ![Close](legacy/iulv-4iaic6jjejcx-f8fu8.jpg)
 
 ![Close template](legacy/iulv-4p6c05ir2xdt-u9ymw.jpg)
 
-Any element that is inserted in "**Template mode** " will be visible throughout the entire site.
+Orice element adăugat în modul **Template** apare pe tot site-ul.
 
-In template mode you can edit the [**width and hight**](../width-and-hight/) for your site, you can add [**predefined templates**](../template-library/) and [**predefined pages**](../predefined-pages/) and edit them as you like.
+În modul șablon poți schimba [**lățimea și înălțimea**](../width-and-hight/) site-ului și poți adăuga [**șabloane predefinite**](../template-library/) și [**pagini predefinite**](../predefined-pages/), pe care le editezi cum vrei.
 
-You can also add a "[**Favicon**](../favicon/)", a favicon is a special icon associated with your website, displayed in the browser's address bar.
+Poți adăuga și un [**favicon**](../favicon/), iconița site-ului afișată în bara de adrese a browserului.

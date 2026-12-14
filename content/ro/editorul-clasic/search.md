@@ -1,9 +1,10 @@
 ---
-title: "Search"
-group: "Create a website"
+title: "Căutare în site"
+group: "Creează un site"
 weight: 28
 legacy: true
+translationKey: "editorul-clasic/search"
 ---
-You can add a **Search box**  to make it easier to search your site using keywords. To insert a search box click on **Insert [1]**  ribbon and then click on **Search Box [2]**  .
+Poți adăuga o **casetă de căutare**, ca vizitatorii să caute mai ușor în site după cuvinte cheie. Deschide fila **Insert [1]** și apasă **Search Box [2]**.
 
 ![Search insert](legacy/iulv-2y1w4ql2ojri-wdf5p.jpg)

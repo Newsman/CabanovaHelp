@@ -1,27 +1,27 @@
 ---
-title: "Problem with receiving forms"
-group: "FAQs"
+title: "Nu primesc formularele trimise"
+group: "Întrebări frecvente"
 weight: 84
 legacy: true
+translationKey: "editorul-clasic/problem-with-receiving-forms"
 ---
-If you do not receive the submitted contact forms, please check the following:
+Dacă nu primești formularele de contact trimise de vizitatori, verifică următoarele:
 
-**1. Make sure the contact form is setup with a valid email address:**
+**1. Formularul are o adresă de email validă:**
 
-- Edit your Website and from '**Pages in your website** ' menu, select Webpage which contains the contact form **[1]**
+- Editează site-ul și, din meniul **Pages in your website**, alege pagina cu formularul **[1]**.
+- Dă click pe un **câmp al formularului** ca să-l editezi **[2]** și verifică în bara de editare că în câmpul **Sendto** e o adresă de email validă **[3]**.
 
-- Left-clicking on a **contact form field**  to edit it **[2]**  and at the Edit tool bar, make sure a valid email address is entered into the '**Sendto** ' field **[3]** .
-
-(If the entered email address is 'noreply@cabanova.com', make sure you replace it with your e-mail address)
+(Dacă adresa e `noreply@cabanova.com`, înlocuiește-o cu adresa ta.)
 
 ![mail form](legacy/iulv-1r62czk0524h-4rwau.jpg)
 
-**2. Make sure submitted forms are not routed to the Spam folder of your email account:**
+**2. Formularele nu ajung în folderul Spam:**
 
-When a form is submitted, it gets automatically compiled into an automatic email and sent from the routing alias 'cabanova-form@cabanova.com' to the email address your contact form is setup with.
+Când un vizitator trimite formularul, datele sunt puse automat într-un email trimis de la adresa `cabanova-form@cabanova.com` către adresa setată în formular.
 
-As the email is automatically generated, it's likely that it gets routed to the Spam folder of the email account/address your contact form is setup with.
+Fiind un email generat automat, poate ajunge în folderul Spam al adresei tale.
 
-Therefore, if the automatic emails containing the submitted forms data are not received in your INBOX, please check the SPAM/BULK folder for them.
+Dacă nu găsești emailurile cu formulare în Inbox, caută-le în folderul Spam.
 
-If it's the case and in order to receive the automatic emails directly in your INBOX, all you need to do is to authorize the alias 'cabanova-form@cabanova.com' at your Spam Filter settings level.
+Ca să le primești direct în Inbox, adaugă adresa `cabanova-form@cabanova.com` în lista de expeditori de încredere din setările filtrului de spam.

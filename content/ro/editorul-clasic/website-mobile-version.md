@@ -1,13 +1,14 @@
 ---
-title: "Website Mobile Version"
-group: "Website Mobile Version"
+title: "Versiunea de mobil a site-ului"
+group: "Versiunea de mobil"
 weight: 58
 legacy: true
+translationKey: "editorul-clasic/website-mobile-version"
 ---
-To acces **Moblie Panel**  go to **View [1]**  ribbon and click on the **Mobile Panel [2]**  checkbox.
+Ca să deschizi **Mobile Panel**, mergi în fila **View [1]** și bifează **Mobile Panel [2]**.
 
 ![mobile-version](legacy/iulv-2s6uev08f0al-6j9hd.jpg)
 
-Make sure you have **Mobile site enabled [3]**  box checked.
+Verifică să fie bifat **Mobile site enabled [3]**.
 
 ![mobile site enabled](legacy/iulv-4ffrftpzomn3-9tpoy.jpg)

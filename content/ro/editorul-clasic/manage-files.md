@@ -1,9 +1,10 @@
 ---
-title: "Manage Files"
-group: "Manage my website"
+title: "Fișierele site-ului"
+group: "Administrează site-ul"
 weight: 51
 legacy: true
+translationKey: "editorul-clasic/manage-files"
 ---
-In the **File [1]**  ribbon you have **Download my files [2]** , which will download all the files on your website. You also have **Export site [3]** , this will download your site in one file. And you have **Import site [4]**  which will insert a website from a file.cabanova type.
+În fila **File [1]** ai **Download my files [2]**, care descarcă toate fișierele din site, **Export site [3]**, care descarcă tot site-ul într-un singur fișier, și **Import site [4]**, care încarcă un site dintr-un fișier de tip .cabanova.
 
 ![backup-website](legacy/iulv-57c6ysuzfebm-j5b4h.jpg)
