@@ -38,7 +38,7 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
   curatenie:
-    # Păstrează doar ultimul deployment și ultimele 5 rulări din Actions (istoria modificărilor e în commit-uri).
+    # Păstrează doar ultimul deployment și ultima rulare din Actions.
     needs: deploy
     runs-on: ubuntu-latest
     permissions:
@@ -53,4 +53,4 @@ jobs:
             gh api -X POST "repos/$R/deployments/$id/statuses" -f state=inactive >/dev/null || true
             gh api -X DELETE "repos/$R/deployments/$id" >/dev/null || true
           done
-          for id in $(gh api "repos/$R/actions/runs?per_page=100&status=completed" -q '.workflow_runs[5:][].id'); do gh api -X DELETE "repos/$R/actions/runs/$id" >/dev/null || true; done
+          for id in $(gh api "repos/$R/actions/runs?per_page=100&status=completed" -q '.workflow_runs[].id'); do gh api -X DELETE "repos/$R/actions/runs/$id" >/dev/null || true; done
