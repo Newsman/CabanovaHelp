@@ -6,10 +6,8 @@ Sursa pentru **[help.cabanova.com](https://help.cabanova.com)** (RO, EN, DE, FR,
 
 ## Unde găsești lucrurile
 
-| | |
-|---|---|
-| Articolele | `content/<limbă>/` |
-| Pozele | `static/` |
-| Textele din meniu, butoane și footer | `i18n/` |
-| Limbile și linkurile spre cabanova.com | `hugo.toml` |
-| Aspectul site-ului | `layouts/`, `assets/` |
+- **Articolele:** `content/<limbă>/`
+- **Pozele:** `static/`
+- **Textele din meniu, butoane și footer:** `i18n/`
+- **Limbile și linkurile spre cabanova.com:** `hugo.toml`
+- **Aspectul site-ului:** `layouts/`, `assets/`
